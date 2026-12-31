@@ -6,15 +6,17 @@ DocuLens is a local-first document intelligence application. It reads invoices, 
 
 It runs on an ordinary laptop: no API key, no paid service, no graphics card. Documents are not sent to any outside service.
 
-![A scanned claim form next to the fields read from it. The selected amount is highlighted on the page.](docs/screenshots/review-claim.jpg)
+## Demo
 
-*The review screen with one of the fictional samples. The marked words are the evidence for the selected field.*
+![An invoice is uploaded, read, checked against the page, corrected and approved. A scan, an Arabic invoice and the export follow.](docs/demo/demo.gif)
+
+The application on one laptop, at normal speed, with fictional documents only. An invoice is uploaded and read. Choosing the total highlights it on the page, then a field is corrected and the document approved. A scanned claim form and an Arabic invoice, read beforehand, show the same, and the approved record is exported to Excel. [Try it with the samples](#try-the-samples).
 
 > **Status:** a portfolio project, version 1.0.0. It is built and tested for one person on one computer. It is not a production service: accuracy is [measured only for some kinds of documents](#results), and [several checks are still open](#still-to-be-verified).
 
 ## Contents
 
-[Engineering at a glance](#engineering-at-a-glance) · [Features](#features) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Results](#results) · [Architecture](#architecture) · [Configuration](#configuration) · [Demo](#demo) · [Testing](#testing) · [API](#api) · [Privacy and security](#privacy-and-security) · [Limitations](#known-limitations) · [Still to be verified](#still-to-be-verified) · [Roadmap](#roadmap) · [Screenshots](#screenshots) · [Licence](#licence)
+[Engineering at a glance](#engineering-at-a-glance) · [Features](#features) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Results](#results) · [Architecture](#architecture) · [Configuration](#configuration) · [Try the samples](#try-the-samples) · [Testing](#testing) · [API](#api) · [Privacy and security](#privacy-and-security) · [Limitations](#known-limitations) · [Still to be verified](#still-to-be-verified) · [Roadmap](#roadmap) · [Screenshots](#screenshots) · [Author](#author) · [Licence](#licence)
 
 | Read next | For |
 | --- | --- |
@@ -56,7 +58,7 @@ Small companies retype documents by hand. Most tools that automate this send eac
 
 ## Quick start
 
-You need macOS or Linux, Python 3.11 or newer, and Node.js 22.12 or newer. **It has only been run on Apple silicon Macs so far.** Linux and Intel Macs are supported by the script but not verified.
+You need macOS or Linux, Python 3.11 or newer, and Node.js 22.12 or newer. **The whole application has only been run on Apple silicon Macs so far.** Its API tests also run on Linux. Linux and Intel Macs are supported by the script but not verified.
 
 ```bash
 git clone https://github.com/soummarin/doculens.git && cd doculens
@@ -222,7 +224,7 @@ For PostgreSQL, install the driver with `backend/.venv/bin/pip install "psycopg[
 
 **Backup.** Stop DocuLens and copy the `data` folder. To restore, put it back.
 
-## Demo
+## Try the samples
 
 ```bash
 ./doculens demo
@@ -276,7 +278,7 @@ In Firefox:
 cd frontend && npx playwright install firefox && DOCULENS_E2E_DEVICE="Desktop Firefox" npx playwright test
 ```
 
-[`.github/workflows/ci.yml`](.github/workflows/ci.yml) is written to run these checks on Linux and macOS with Python 3.11 to 3.13. **No run of it exists at the time of writing**, so it is no evidence for Linux yet.
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs these checks on Linux and macOS with Python 3.11 to 3.13 after every push. The first run passed on macOS and failed on Linux. [What failed and what was changed](docs/FEATURE_VERIFICATION.md#compatibility).
 
 ## API
 
@@ -323,7 +325,7 @@ Errors always have the same form: `{"error": {"code": "...", "message": "...", "
 - **Accuracy varies a lot.** Even with the photo reader, about one value in three on photographed receipts is missed or wrong. See [Results](#results).
 - **Confidence scores are heuristics,** not calibrated probabilities. A high score was mostly right in the benchmark, but a wrong value can have a good score.
 - **OCR depends on the scan.** Handwriting is not supported. Strong blur and heavy grain leave fields empty with Tesseract.
-- **Arabic is basic.** The clean, printed sample works. Accuracy on real Arabic documents is not established, and Arabic receipt lines have many misread letters.
+- **Arabic is basic.** The clean, printed sample works with the Tesseract that `ocr-setup` installs. The one packaged by Ubuntu misread two words of its customer name. Accuracy on real Arabic documents is not established, and Arabic receipt lines have many misread letters.
 - **One file is one document.** Several receipts in one scan are not separated.
 - **No editing locks.** If two people change the same field at the same time, the last save wins. Both changes are in the history.
 - **Search ignores case but not spelling.** It finds text as printed or corrected, not similar words.
@@ -331,11 +333,12 @@ Errors always have the same form: `{"error": {"code": "...", "message": "...", "
 
 | Environment | State |
 | --- | --- |
-| macOS 14 on Apple silicon, Python 3.11, 3.13 and 3.14, Node.js 22 | Tested |
+| macOS on Apple silicon, Python 3.11 to 3.14, Node.js 22 | Tested |
 | Chromium and Firefox | Tested |
 | SQLite, PostgreSQL 14 and 17 | Tested |
 | Safari | Partly: some pages in its engine, by hand |
-| Python 3.12, Linux, Intel Macs | **Not tested** |
+| Linux (Ubuntu), Python 3.11 to 3.13 | Partly: the API tests ran on GitHub, the browser tests are not complete |
+| Intel Macs | **Not tested** |
 
 ## Still to be verified
 
@@ -345,7 +348,7 @@ None of these has been done. The [feature verification](docs/FEATURE_VERIFICATIO
 - [ ] **Screen readers.** The automated and keyboard checks pass, but nobody has used DocuLens with VoiceOver, NVDA or JAWS.
 - [ ] **Microsoft Excel.** An export was opened in LibreOffice and read back by a library, never in Excel itself.
 - [ ] **Accuracy on insurance claims, purchase orders and Arabic business documents.**
-- [ ] **Linux, Intel Macs, Python 3.12 and the automatic checks on GitHub.**
+- [ ] **Linux with the full browser tests, and Intel Macs.**
 - [ ] **Safari**, with the full browser tests.
 - [ ] **An independent security audit**, before anyone relies on it for more than local use.
 
@@ -371,6 +374,16 @@ Taken from the running application with the eight samples, three of them approve
 
 All documents shown are fictional.
 
+## Author
+
+**Inas Soummar**, [github.com/soummarin](https://github.com/soummarin)
+
+DocuLens builds on the work of others. Their software and datasets are credited in [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md).
+
 ## Licence
 
-**Not decided yet.** There is no licence file, so others may read this code but not reuse it. One dependency shapes the choice: PyMuPDF, which reads every PDF, is under the GNU AGPL 3.0 or a commercial licence. [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md) explains the options and lists all third-party software and datasets.
+Copyright (C) 2026 Inas Soummar
+
+DocuLens is free software under the [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`), without any warranty. In short: you may use, change and share it. Whoever passes it on, or lets others use a changed version over a network, must offer the source code under the same licence. The licence text decides, not this summary.
+
+PyMuPDF, which reads every PDF, is available under the same licence. [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md) explains the choice.

@@ -2,15 +2,32 @@
 
 DocuLens is built from the packages below. They are installed by `./doculens setup` and `./doculens ocr-setup` and are not copied into this repository, with one exception: [Swagger UI](https://github.com/swagger-api/swagger-ui) (Apache-2.0) is included in `backend/app/static/api-docs`, with its licence, so that the API reference opens without contacting another server.
 
-## The licence of DocuLens is not decided yet
+## The licence of DocuLens
 
-This repository has **no licence file**. Until its owner adds one, the code may be read, but nobody else has permission to copy, change or distribute it. On GitHub, other users can view and fork a public repository under GitHub's own terms, and nothing more.
+Copyright (C) 2026 Inas Soummar
+
+DocuLens is free software under the **GNU Affero General Public License v3.0** (`AGPL-3.0-only`). The full text is in [LICENSE](../LICENSE). It comes without any warranty.
 
 This page is a summary by a developer, not legal advice.
 
-### Why PyMuPDF matters
+### What it means for you
 
-[PyMuPDF](https://github.com/pymupdf/PyMuPDF) is offered under the **GNU AGPL 3.0 or a commercial licence from Artifex**. The installed version, 2.3, states both and brings the AGPL text with it. DocuLens cannot work without it:
+| Situation | Obligation |
+| --- | --- |
+| Using DocuLens yourself, changed or not | None |
+| Giving someone a copy, changed or not, also as an installer or a container image | Pass it on under the same licence, with its complete source code |
+| Letting others use a **changed** version over a network | Offer these users the complete source of that version (section 13) |
+
+Selling it is allowed under the same conditions. DocuLens listens only on the user's own computer, so the third case arises only when somebody hosts a changed version.
+
+### What it does not cover
+
+- The packages below, and Swagger UI in `backend/app/static/api-docs`. They keep their own licences.
+- The labelled values from public datasets in `evaluation/results`. See [Benchmark documents](#benchmark-documents).
+
+### Why this licence
+
+[PyMuPDF](https://github.com/pymupdf/PyMuPDF) is offered under the **GNU AGPL 3.0 or a commercial licence from Artifex**, and DocuLens cannot work without it:
 
 | Where | What PyMuPDF does there |
 | --- | --- |
@@ -18,39 +35,9 @@ This page is a summary by a developer, not legal advice.
 | `backend/app/services/ingestion/validation.py` | Opens an uploaded PDF to check it: damage, password, pages, scripts |
 | `samples/generate.py`, `backend/tests`, `evaluation` | Makes sample and test documents, reads benchmark files |
 
-PyMuPDF is imported as a library, unchanged. It is not copied into this repository: `./doculens setup` installs it from PyPI.
+It is imported as a library, unchanged, and is not copied into this repository: `./doculens setup` installs it from PyPI. With the same licence for DocuLens, one set of terms holds for the code and for the running program. A permissive licence such as MIT would have been possible for DocuLens's own code, but whoever passes on the working application would still have to follow the AGPL, which a visitor who only sees “MIT” would not expect.
 
-### What the AGPL asks
-
-| Situation | Obligation |
-| --- | --- |
-| Using DocuLens yourself, changed or not | None |
-| Giving someone a copy that contains PyMuPDF, such as an installer or a container image | The whole program must be under the AGPL, with its complete source code |
-| Letting others use a **changed** version over a network | These users must be offered the complete source of that version (section 13) |
-| Publishing only this source code, without PyMuPDF inside | Less clear. The cautious reading, and that of the Free Software Foundation, is that a program built on a library forms one work with it, so its licence must at least be compatible with the AGPL |
-
-DocuLens listens only on the user's own computer, so the third case does not arise in normal use. It would as soon as somebody hosts a changed version.
-
-### The options
-
-| Option | Possible? | What it means |
-| --- | --- | --- |
-| **AGPL 3.0** | Yes. **Recommended** if the project should be open source | One clear licence for the code and for the running program. Anyone may use, change and even sell it, but must pass on the source under the same licence, also when offering a changed version over a network. Some companies avoid AGPL code |
-| MIT or Apache 2.0 for DocuLens's own code | Yes, with a clear notice | These licences are compatible with the AGPL. But whoever distributes the working application must still follow the AGPL because of PyMuPDF, which a visitor who only sees “MIT” will not expect |
-| Closed or proprietary | Only with a commercial licence from Artifex | Costs money. The terms come from Artifex |
-| Another PDF library first, then any licence | Yes, but it is real work | The two modules above would be rewritten for a permissively licensed library such as pypdfium2, and every accuracy figure would have to be measured again. Nothing of this has been tried |
-| No licence | Yes, the present state | Visitors can read the code. Nobody can reuse it |
-
-The other packages below do not stand in the way of the AGPL: their licences are permissive, or (MPL 2.0, LGPL) compatible with it.
-
-### What only the owner can decide
-
-1. **Do you hold all rights?** If the project was made for a school, an employer or with others, they may have a say. A licence is only valid from the holder of the rights.
-2. **Which option?** A licence cannot be taken back for copies that people already have. The owner can still offer their own code under other terms as well, but not PyMuPDF.
-3. **With the AGPL: “version 3 only” or “version 3 or later”?**
-4. **Which name and year** belong in the copyright notice?
-
-To carry it out for the AGPL: save the [official text](https://www.gnu.org/licenses/agpl-3.0.txt) unchanged as `LICENSE`, add the copyright notice to the README, and replace this section.
+The other packages below do not stand in the way: their licences are permissive, or (MPL 2.0, LGPL) compatible with the AGPL.
 
 ## Installed by `setup`
 
