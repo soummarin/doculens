@@ -58,7 +58,7 @@ Small companies retype documents by hand. Most tools that automate this send eac
 
 ## Quick start
 
-You need macOS or Linux, Python 3.11 or newer, and Node.js 22.12 or newer. **The whole application has only been run on Apple silicon Macs so far.** Its API tests also run on Linux. Linux and Intel Macs are supported by the script but not verified.
+You need macOS or Linux, Python 3.11 or newer, and Node.js 22.12 or newer. It is developed on an Apple silicon Mac. On Linux (Ubuntu) the installation and the tests run automatically on GitHub, but nobody has used it there by hand yet. Intel Macs are supported by the script but not verified.
 
 ```bash
 git clone https://github.com/soummarin/doculens.git && cd doculens
@@ -278,7 +278,7 @@ In Firefox:
 cd frontend && npx playwright install firefox && DOCULENS_E2E_DEVICE="Desktop Firefox" npx playwright test
 ```
 
-[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs these checks on Linux and macOS with Python 3.11 to 3.13 after every push. The first run passed on macOS and failed on Linux. [What failed and what was changed](docs/FEATURE_VERIFICATION.md#compatibility).
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs after every push: the API tests on Linux and macOS with Python 3.11 to 3.13 and on PostgreSQL, and the interface and browser tests on Linux. [All of them passed](https://github.com/soummarin/doculens/actions/runs/53053217330) on 1 January 2027. One browser test, which blocks the network, needs macOS and is skipped there. An experimental job on Windows fails, as Windows is not supported.
 
 ## API
 
@@ -337,7 +337,7 @@ Errors always have the same form: `{"error": {"code": "...", "message": "...", "
 | Chromium and Firefox | Tested |
 | SQLite, PostgreSQL 14 and 17 | Tested |
 | Safari | Partly: some pages in its engine, by hand |
-| Linux (Ubuntu), Python 3.11 to 3.13 | Partly: the API tests ran on GitHub, the browser tests are not complete |
+| Linux (Ubuntu), Python 3.11 to 3.13 | Tested automatically on GitHub, not by hand |
 | Intel Macs | **Not tested** |
 
 ## Still to be verified
@@ -348,7 +348,7 @@ None of these has been done. The [feature verification](docs/FEATURE_VERIFICATIO
 - [ ] **Screen readers.** The automated and keyboard checks pass, but nobody has used DocuLens with VoiceOver, NVDA or JAWS.
 - [ ] **Microsoft Excel.** An export was opened in LibreOffice and read back by a library, never in Excel itself.
 - [ ] **Accuracy on insurance claims, purchase orders and Arabic business documents.**
-- [ ] **Linux with the full browser tests, and Intel Macs.**
+- [ ] **Linux in daily use, and Intel Macs.**
 - [ ] **Safari**, with the full browser tests.
 - [ ] **An independent security audit**, before anyone relies on it for more than local use.
 
