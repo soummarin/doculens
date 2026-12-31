@@ -1,0 +1,38 @@
+# Local data and secrets
+/data/
+/data-demo/
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Playwright
+frontend/test-results/
+frontend/playwright-report/
+frontend/e2e/.data/
+
+# Project-local tools (Tesseract installed by ./doculens ocr-setup)
+/.tools/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Benchmark: downloaded documents, OCR cache and single runs stay on this computer
+/evaluation/data/
+/evaluation/cache/
+/evaluation/runs/

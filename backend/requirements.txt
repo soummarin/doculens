@@ -1,0 +1,15 @@
+fastapi==0.170.8
+uvicorn==0.58.0
+python-multipart==0.0.37
+SQLAlchemy==2.1.10
+alembic==1.20.1
+pydantic==2.14.4
+pydantic-settings==2.16.4
+PyMuPDF==2.3
+pytesseract==0.3.13
+pillow==13.0.0
+numpy==2.4.6
+openpyxl==3.1.5
+httpx==0.29.0
+# Used to generate the fictional sample documents.
+reportlab==5.2.0

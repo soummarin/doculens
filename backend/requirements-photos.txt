@@ -1,0 +1,6 @@
+# Optional. Installed by ./doculens ocr-setup --photos, never by ./doculens setup.
+# Reads photographs with PaddleOCR's models on the processor (Apache-2.0).
+rapidocr==3.10.1
+onnxruntime==1.32.0
+opencv-python-headless==4.14.0.94
+python-bidi==0.7.0
