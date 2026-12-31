@@ -1,0 +1,313 @@
+#!/usr/bin/env bash
+# DocuLens: set up, run and test everything from one place. Run ./doculens help for the list.
+# Written for the bash 3.2 that ships with macOS.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+BACKEND="$ROOT/backend"
+FRONTEND="$ROOT/frontend"
+PYTHON="$BACKEND/.venv/bin/python"
+TESSERACT_HOME="$ROOT/.tools/tesseract"
+
+say() { printf '%s\n' "$*"; }
+fail() {
+  printf '%s\n' "$*" >&2
+  exit 1
+}
+
+usage() {
+  cat <<'TEXT'
+DocuLens. Turn documents into decisions.
+
+  ./doculens setup       Install everything, build the interface and create the database
+  ./doculens ocr-setup   Install Tesseract with English, French and Arabic inside this folder
+                         With --photos: also the optional reader for photos of receipts
+  ./doculens demo        Add eight fictional documents and read them
+  ./doculens start       Run DocuLens on http://127.0.0.1:8000
+
+  ./doculens dev         Run with live reload on http://localhost:5173
+  ./doculens worker      Run only the document worker
+  ./doculens migrate     Bring the database up to date
+  ./doculens samples     Create the fictional sample files again
+  ./doculens test        Run the checks, the API tests and the interface tests
+  ./doculens e2e         Run the browser tests against the real application
+  ./doculens screenshots Take the pictures in docs/screenshots again
+  ./doculens benchmark   Measure accuracy on labelled public documents (see evaluation/README.md)
+TEXT
+}
+
+# Requirements ---------------------------------------------------------------
+
+find_python() {
+  local candidate
+  for candidate in python3.13 python3.12 python3.11 python3; do
+    if command -v "$candidate" >/dev/null 2>&1 &&
+      "$candidate" -c 'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null; then
+      say "$candidate"
+      return
+    fi
+  done
+  fail "DocuLens needs Python 3.11 or newer. On macOS: brew install python@3.13"
+}
+
+need_node() {
+  command -v node >/dev/null 2>&1 || fail "DocuLens needs Node.js 22.12 or newer. On macOS: brew install node"
+  node -e 'const [a, b] = process.versions.node.split(".").map(Number); process.exit(a > 22 || (a === 22 && b >= 12) ? 0 : 1)' ||
+    fail "DocuLens needs Node.js 22.12 or newer. This is $(node --version)."
+}
+
+need_setup() {
+  [ -x "$PYTHON" ] && [ -d "$FRONTEND/node_modules" ] || fail "DocuLens is not set up yet. Run: ./doculens setup"
+}
+
+setting() { (cd "$BACKEND" && "$PYTHON" -c "from app.core.config import get_settings; print(get_settings().$1)"); }
+
+# Commands ---------------------------------------------------------------------
+
+migrate() { (cd "$BACKEND" && "$PYTHON" -m alembic upgrade head); }
+
+build() { (cd "$FRONTEND" && npm run --silent build); }
+
+build_if_changed() {
+  local built="$FRONTEND/dist/index.html"
+  if [ ! -f "$built" ] ||
+    [ -n "$(find "$FRONTEND/src" "$FRONTEND/public" "$FRONTEND/index.html" "$FRONTEND/package-lock.json" -newer "$built" -print | head -n 1)" ]; then
+    say "Building the interface"
+    build
+  fi
+}
+
+setup() {
+  need_node
+  if [ ! -x "$PYTHON" ]; then
+    local base
+    base="$(find_python)"
+    say "Creating a Python environment with $("$base" --version)"
+    "$base" -m venv "$BACKEND/.venv"
+  fi
+  say "Installing Python packages"
+  "$PYTHON" -m pip install --quiet --disable-pip-version-check -r "$BACKEND/requirements-dev.txt"
+  say "Installing interface packages"
+  (cd "$FRONTEND" && npm ci --no-audit --no-fund --loglevel=error)
+  say "Building the interface"
+  build
+  say "Preparing the database"
+  migrate
+  say ""
+  if (cd "$BACKEND" && "$PYTHON" -c 'import sys; from app.services.ocr.engine import find_tesseract; sys.exit(find_tesseract() is None)'); then
+    say "Ready. Next: ./doculens start"
+  else
+    say "Ready. Digital PDFs can be read now. To read scans and photos: ./doculens ocr-setup"
+    say "Then: ./doculens start"
+  fi
+}
+
+checksum() {
+  if command -v shasum >/dev/null 2>&1; then shasum -a 256 "$1"; else sha256sum "$1"; fi | cut -d ' ' -f 1
+}
+
+# download <address> <file> <sha256>
+download() {
+  curl --fail --silent --show-error --location --output "$2" "$1" || fail "Could not download $1"
+  [ "$(checksum "$2")" = "$3" ] || {
+    rm -f "$2"
+    fail "The download from $1 is not the expected file, so it was removed."
+  }
+}
+
+# How many of the three languages DocuLens reads are installed.
+ocr_languages() {
+  "$TESSERACT_HOME/bin/tesseract" --list-langs 2>/dev/null | grep -cxE 'eng|fra|ara' || true
+}
+
+# The optional reader for photographs. Packages go into the Python environment, one model into .tools.
+photo_setup() {
+  need_setup
+  local folder="$ROOT/.tools/photo-ocr" model=arabic_PP-OCRv5_rec_mobile.onnx
+  local sum=c1192e632d0baa9146ae5b756a0e635e3dc63c1733737ebfd1629e87144e9295
+  say "Installing the photo reader (about 110 MB to download)"
+  "$PYTHON" -m pip install --quiet --disable-pip-version-check --only-binary :all: -r "$BACKEND/requirements-photos.txt" ||
+    fail "The photo reader could not be installed. DocuLens keeps working with Tesseract."
+  mkdir -p "$folder"
+  if [ ! -f "$folder/$model" ] || [ "$(checksum "$folder/$model")" != "$sum" ]; then
+    say "Downloading its Arabic model"
+    download "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv5/rec/$model" "$folder/$model" "$sum"
+  fi
+  (cd "$BACKEND" && "$PYTHON" -c 'import sys; from app.services.ocr.photo import check_photo_reader as check; s = check(); print(s.message or f"Installed RapidOCR {s.version}. Restart DocuLens if it is running."); sys.exit(not s.available)')
+}
+
+ocr_setup() {
+  case "${1:-}" in
+    "") ;;
+    --photos) ;;
+    *) fail "Unknown option: $1. Use: ./doculens ocr-setup [--photos]" ;;
+  esac
+  tesseract_setup
+  [ "${1:-}" != --photos ] || photo_setup
+}
+
+tesseract_setup() {
+  local tesseract="$TESSERACT_HOME/bin/tesseract"
+  if [ "$(ocr_languages)" = 3 ]; then
+    say "Tesseract is already installed: $("$tesseract" --version 2>/dev/null | head -n 1)"
+    return
+  fi
+
+  local release=https://github.com/mamba-org/micromamba-releases/releases/download/2.10.0-1
+  local platform sum
+  case "$(uname -s)-$(uname -m)" in
+    Darwin-arm64) platform=osx-arm64 sum=488515013ecdeb3756bb81439a58d612866abecd0b3f3bbbc69de5e31a04efff ;;
+    Darwin-x86_64) platform=osx-64 sum=0d6a447ffb45a422089b10da0ee284a975e3c511e8445d561ce527626c542324 ;;
+    Linux-x86_64) platform=linux-64 sum=73ffc9f5294c552c6abf3c647a014e3076a19e6dccd01286302e923a1cba9d1d ;;
+    Linux-aarch64) platform=linux-aarch64 sum=5f052d6b83c48b49cadd4a1819600835e8d9d33052879a9b68c9880de90e4b07 ;;
+    *) fail "There is no automatic install for this system. Install Tesseract 5 with eng, fra and ara yourself." ;;
+  esac
+
+  # The installer and its cache live in a temporary folder that is removed afterwards. HOME points
+  # there too, because the installer otherwise leaves files in the user's own home folder.
+  local work
+  mkdir -p "$ROOT/.tools"
+  work="$(mktemp -d "$ROOT/.tools/install.XXXXXX")"
+  # shellcheck disable=SC2064
+  trap "rm -rf '$work'" EXIT
+
+  say "Downloading the installer"
+  download "$release/micromamba-$platform" "$work/micromamba" "$sum"
+  chmod +x "$work/micromamba"
+
+  say "Installing Tesseract from conda-forge"
+  rm -rf "$TESSERACT_HOME"
+  HOME="$work" MAMBA_ROOT_PREFIX="$work/root" CONDA_PKGS_DIRS="$work/packages" \
+    "$work/micromamba" create --yes --quiet --no-rc --prefix "$TESSERACT_HOME" --channel conda-forge tesseract=5.5
+
+  # The package holds more than a hundred languages. Only the ones DocuLens reads are kept.
+  find "$TESSERACT_HOME/share/tessdata" -maxdepth 1 -name '*.traineddata' \
+    ! -name eng.traineddata ! -name fra.traineddata ! -name ara.traineddata ! -name osd.traineddata -delete
+
+  [ "$(ocr_languages)" = 3 ] || fail "Tesseract was installed but does not start or lacks a language."
+  say "Installed $("$tesseract" --version 2>/dev/null | head -n 1). Restart DocuLens if it is running."
+}
+
+demo() {
+  migrate
+  (cd "$BACKEND" && "$PYTHON" -m app.demo)
+}
+
+CHILDREN=""
+stop_children() {
+  trap - EXIT INT TERM
+  local child
+  for child in $CHILDREN; do kill "$child" 2>/dev/null || true; done
+  wait 2>/dev/null || true
+}
+
+# Runs until one of the programs ends or Ctrl+C is pressed, then stops the others.
+wait_for_children() {
+  local child
+  while true; do
+    for child in $CHILDREN; do
+      if ! kill -0 "$child" 2>/dev/null; then
+        say "One of the DocuLens programs stopped, so the others are being stopped too." >&2
+        exit 1
+      fi
+    done
+    sleep 1
+  done
+}
+
+port_is_free() { "$PYTHON" -c 'import socket, sys; s = socket.socket(); s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1); s.bind((sys.argv[1], int(sys.argv[2])))' "$1" "$2" 2>/dev/null; }
+
+run() { # run <start|dev>
+  local host port
+  host="$(setting host)"
+  port="$(setting port)"
+  port_is_free "$host" "$port" || fail "Port $port is in use. Stop the other program, or choose another: DOCULENS_PORT=8010 ./doculens $1"
+  migrate
+  [ "$1" = dev ] || build_if_changed
+
+  trap stop_children EXIT
+  trap 'exit 0' INT TERM
+  cd "$BACKEND"
+  if [ "$1" = dev ]; then
+    "$PYTHON" -m uvicorn app.main:app --host "$host" --port "$port" --reload --reload-dir app &
+  else
+    "$PYTHON" -m uvicorn app.main:app --host "$host" --port "$port" --log-level warning &
+  fi
+  CHILDREN="$!"
+  "$PYTHON" -m app.workers &
+  CHILDREN="$CHILDREN $!"
+  if [ "$1" = dev ]; then
+    cd "$FRONTEND"
+    DOCULENS_API_URL="http://$host:$port" node node_modules/vite/bin/vite.js &
+    CHILDREN="$CHILDREN $!"
+  else
+    say ""
+    say "DocuLens is running on http://$host:$port"
+    say "Press Ctrl+C to stop."
+  fi
+  wait_for_children
+}
+
+# Runs both suites side by side and prints each result when it is complete.
+run_tests() {
+  local logs failed=0 api web
+  logs="$(mktemp -d)"
+  # shellcheck disable=SC2064
+  trap "rm -rf '$logs'" EXIT
+  say "Running the API tests and the interface tests"
+  (cd "$BACKEND" && "$PYTHON" -m ruff check . ../evaluation ../samples && "$PYTHON" -m pytest -v --no-header --tb=short | tail -n 40 &&
+    cd "$ROOT" && PYTHONPATH="$BACKEND:$ROOT" "$PYTHON" -m pytest -q --no-header evaluation/tests) >"$logs/api" 2>&1 &
+  api=$!
+  (cd "$FRONTEND" && npm run --silent typecheck && npm run --silent lint && npm run --silent test) >"$logs/web" 2>&1 &
+  web=$!
+  wait "$web" || failed=1
+  cat "$logs/web"
+  wait "$api" || failed=1
+  tail -n 12 "$logs/api"
+  [ "$failed" = 0 ] || fail "Some checks failed."
+  say "All checks passed."
+}
+
+browser_tests() {
+  build_if_changed
+  cd "$FRONTEND"
+  npx playwright install chromium
+  npx playwright test "$@"
+}
+
+# On a temporary workspace with the eight samples. The user's own data is never touched.
+screenshots() {
+  build_if_changed
+  cd "$FRONTEND"
+  npx playwright install chromium
+  node e2e/screenshots.mjs
+}
+
+case "${1:-help}" in
+  setup) setup ;;
+  ocr-setup) ocr_setup "${2:-}" ;;
+  help | --help | -h) usage ;;
+  start | dev | worker | migrate | demo | samples | test | e2e | screenshots | benchmark)
+    need_setup
+    command="$1"
+    shift
+    case "$command" in
+      start | dev)
+        need_node
+        run "$command"
+        ;;
+      worker) cd "$BACKEND" && exec "$PYTHON" -m app.workers ;;
+      migrate) migrate && say "The database is up to date." ;;
+      demo) demo ;;
+      samples) "$PYTHON" "$ROOT/samples/generate.py" ;;
+      test) need_node && run_tests ;;
+      e2e) need_node && browser_tests "$@" ;;
+      screenshots) need_node && screenshots ;;
+      benchmark) cd "$ROOT" && PYTHONPATH="$BACKEND:$ROOT" exec "$PYTHON" -m evaluation "${@:---help}" ;;
+    esac
+    ;;
+  *)
+    usage >&2
+    fail "Unknown command: $1"
+    ;;
+esac
