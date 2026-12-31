@@ -255,10 +255,10 @@ run_tests() {
   # shellcheck disable=SC2064
   trap "rm -rf '$logs'" EXIT
   say "Running the API tests and the interface tests"
-  (cd "$BACKEND" && "$PYTHON" -m ruff check . ../evaluation ../samples && "$PYTHON" -m pytest -v --no-header --tb=short | tail -n 40 &&
+  (cd "$BACKEND" && "$PYTHON" -m ruff check . ../evaluation ../samples && "$PYTHON" -m ruff format --check . ../evaluation ../samples && "$PYTHON" -m pytest -v --no-header --tb=short | tail -n 40 &&
     cd "$ROOT" && PYTHONPATH="$BACKEND:$ROOT" "$PYTHON" -m pytest -q --no-header evaluation/tests) >"$logs/api" 2>&1 &
   api=$!
-  (cd "$FRONTEND" && npm run --silent typecheck && npm run --silent lint && npm run --silent test) >"$logs/web" 2>&1 &
+  (cd "$FRONTEND" && npm run --silent typecheck && npm run --silent lint && npx prettier --check --log-level warn . && npm run --silent test) >"$logs/web" 2>&1 &
   web=$!
   wait "$web" || failed=1
   cat "$logs/web"

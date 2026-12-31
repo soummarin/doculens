@@ -6,6 +6,9 @@ import { test as base, expect, type Page } from '@playwright/test'
 const here = path.dirname(fileURLToPath(import.meta.url))
 export const sample = (name: string) => path.join(here, '..', '..', 'samples', 'documents', name)
 
+/** How long a document may take to be read. The machines of GitHub need longer for scans. */
+export const READING = process.env.CI ? 150_000 : 30_000
+
 type Backend = { url: string; restart: (options?: { offline?: boolean }) => Promise<void> }
 
 /** Every test fails on a console error, a crash, or a request that leaves this computer. */

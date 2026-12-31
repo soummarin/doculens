@@ -1,5 +1,5 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, openDocument, test } from './helpers'
+import { READING, expect, openDocument, test } from './helpers'
 
 const PAGES = [
   '/',
@@ -25,7 +25,7 @@ test.beforeAll(async ({ server }) => {
   // The scan means little on empty pages, so the workspace is filled first.
   await fetch(`${server}/api/v1/documents/samples`, { method: 'POST' })
   await expect
-    .poll(async () => (await (await fetch(`${server}/api/v1/dashboard`)).json()).totals.needs_review, { timeout: 30_000 })
+    .poll(async () => (await (await fetch(`${server}/api/v1/dashboard`)).json()).totals.needs_review, { timeout: READING })
     .toBeGreaterThan(5)
   const { items } = await (await fetch(`${server}/api/v1/documents?q=halden`)).json()
   await fetch(`${server}/api/v1/review/${items[0].id}/approve`, {

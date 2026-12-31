@@ -108,12 +108,7 @@ export function Viewer({
         <IconButton icon={Plus} label="Zoom in" disabled={zoom === ZOOMS[ZOOMS.length - 1]} onClick={() => step(1)} />
         <IconButton icon={Maximize} label="Fit to width" disabled={zoom === 1} onClick={() => setZoom(1)} className="max-sm:hidden" />
         <span className="ml-auto flex items-center gap-1">
-          <IconButton
-            icon={Highlighter}
-            label="Show all evidence"
-            pressed={showAll}
-            onClick={() => setShowAll(!showAll)}
-          />
+          <IconButton icon={Highlighter} label="Show all evidence" pressed={showAll} onClick={() => setShowAll(!showAll)} />
           <IconButton
             icon={Download}
             label={fileAvailable ? 'Download original' : 'The original file was removed by the retention rule'}

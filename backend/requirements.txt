@@ -11,5 +11,7 @@ pillow==13.0.0
 numpy==2.4.6
 openpyxl==3.1.5
 httpx==0.29.0
+# Windows has no time zone data of its own. Other systems do.
+tzdata==2025.2; sys_platform == "win32"
 # Used to generate the fictional sample documents.
 reportlab==5.2.0

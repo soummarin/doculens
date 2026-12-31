@@ -45,8 +45,8 @@ F1 combines precision and recall on a scale from 0 to 1. Do not quote it as “p
 - Labels are matched against known wordings. A value under another wording is left empty or can be mistaken.
 - Confidence scores are heuristics, not calibrated probabilities.
 - No accounts and no use over a network. The security review is internal, not an independent audit.
-- Run on Apple silicon macOS only. No screen reader session yet, and no export opened in Microsoft Excel.
-- No licence chosen yet. See [THIRD_PARTY.md](THIRD_PARTY.md).
+- Fully tested on Apple silicon macOS only. No screen reader session yet, and no export opened in Microsoft Excel.
+- Under the AGPL 3.0, because of PyMuPDF. Whoever hosts a changed version must offer its source. See [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## Suggested CV bullet points
 

@@ -1,4 +1,4 @@
-import { expect, openDocument, sample, test, upload } from './helpers'
+import { READING, expect, openDocument, sample, test, upload } from './helpers'
 
 // Follows docs/DEMO_SCRIPT.md step by step, so that the script cannot fall behind the application.
 test.describe.configure({ mode: 'serial' })
@@ -8,7 +8,7 @@ test.beforeAll(async ({ server }) => {
   const load = () => fetch(`${server}/api/v1/documents/samples`, { method: 'POST' }).then((reply) => reply.json())
   expect((await load()).added).toBe(8)
   expect(await load()).toMatchObject({ added: 0, already_present: 8 })
-  await expect.poll(async () => (await (await fetch(`${server}/api/v1/dashboard`)).json()).totals.needs_review, { timeout: 30_000 }).toBe(8)
+  await expect.poll(async () => (await (await fetch(`${server}/api/v1/dashboard`)).json()).totals.needs_review, { timeout: READING }).toBe(8)
 })
 
 test('minute 1: eight documents wait, and an amount finds its invoice', async ({ page }) => {

@@ -10,7 +10,7 @@ Checked on 31 December 2026 on a MacBook Air M2 with 8 GB, macOS 14, Node.js 22.
 
 | | Command | Result |
 | --- | --- | --- |
-| **T** | `./doculens test` | Normal installation, Python 3.11: 434 API and pipeline tests passed and 7 skipped, because they need the photo reader. 34 benchmark tests and 57 interface tests passed. Types and lint without findings |
+| **T** | `./doculens test` | Normal installation, Python 3.11: 434 API and pipeline tests passed and 7 skipped, because they need the photo reader. 34 benchmark tests and 57 interface tests passed. Types, lint and format without findings |
 | **R** | The API and pipeline tests of T, with the photo reader, Python 3.13 | 441 passed, none skipped |
 | **V** | The API and pipeline tests of T, Python 3.14 | 434 passed, 7 skipped for the photo reader |
 | **E** | `./doculens e2e` | 46 browser tests passed in Chromium |
@@ -18,6 +18,7 @@ Checked on 31 December 2026 on a MacBook Air M2 with 8 GB, macOS 14, Node.js 22.
 | **P** | R against PostgreSQL 14.21, see the README | 440 passed, 1 skipped, about the files of SQLite |
 | **B** | `./doculens benchmark run --split test`, once with each reader | [Benchmark report](BENCHMARK_REPORT.md) |
 | **C** | Setup in an empty copy, see [Delivery](#delivery) | All commands worked |
+| **G** | The automatic checks on GitHub, first run | Passed on macOS, failed on Linux. See [Compatibility](#compatibility) |
 
 Tests named `test_…` are in `backend/tests`, those starting with a number in `frontend/e2e`, and `*.test.tsx` in `frontend/src`. Browser tests fail on any console error, any crash and any request to another host. The letter in brackets says which run contains the test.
 
@@ -105,7 +106,7 @@ Tests named `test_…` are in `backend/tests`, those starting with a number in `
 | No API key, no paid service, no graphics card | PASS | None is read or used anywhere in the code. All runs above are without them |
 | Documentation | PASS | Figures come from the runs above. The benchmark report is generated from result files |
 | Repository hygiene | PASS | No documents, keys, personal paths or build results among the files that would be committed. `.gitignore` covers data, tools and downloads |
-| Licence of the project | NOT IMPLEMENTED | The owner has to choose. See [THIRD_PARTY.md](THIRD_PARTY.md) |
+| Licence of the project | PASS | AGPL-3.0-only. [LICENSE](../LICENSE) is the unchanged official text. Reasons: [THIRD_PARTY.md](THIRD_PARTY.md) |
 
 ## Compatibility
 
@@ -114,15 +115,26 @@ Tests named `test_…` are in `backend/tests`, those starting with a number in `
 | macOS 14, Apple silicon, Python 3.11 | PASS: everything |
 | macOS 14, Apple silicon, Python 3.13 | PASS: everything, in the clean copy (R, P) |
 | macOS 14, Apple silicon, Python 3.14 | PASS: API and pipeline tests only (V) |
-| Python 3.12 | PARTIAL: not installed here, never run. The versions before and after it pass |
+| macOS on GitHub, Apple silicon, Python 3.11, 3.12 and 3.13 | PASS: API and pipeline tests (G) |
 | Node.js 22 | PASS |
 | PostgreSQL 14 and 17 | PASS: 14.21 with the final code (P). 17.12 with an earlier version of it |
 | Chromium, Firefox | PASS |
 | Safari | PARTIAL |
-| Linux, Intel Mac | PARTIAL: supported by the script, never run |
-| Windows | NOT IMPLEMENTED: the script needs a Unix shell. WSL may work, never tried |
+| Linux (Ubuntu 26.04 on GitHub), Python 3.11, 3.12 and 3.13 | PARTIAL: see the first run below (G) |
+| Intel Mac | PARTIAL: supported by the script, never run |
+| Windows | NOT IMPLEMENTED: the script needs a Unix shell. On GitHub part of the API tests fail (G). WSL may work, never tried |
 
-`.github/workflows/ci.yml` would test Linux, macOS, Python 3.11 to 3.13, PostgreSQL and both browsers. It has not run, so it proves nothing yet.
+(G) `.github/workflows/ci.yml` runs on every push. Its first run, on 31 December 2026, failed. It showed what one laptop could not:
+
+| Job | Result of the first run | What was changed afterwards |
+| --- | --- | --- |
+| API and pipeline on macOS | Passed on all three Python versions | Nothing |
+| API and pipeline on Linux, also on PostgreSQL | One test failed: the Tesseract of Ubuntu misread two of the three words of the customer name in the Arabic sample | The test asks that the line is found, not that every letter is right. The limit is in the README |
+| Browser tests on Linux | 22 passed, 2 failed and 21 were not reached. Four scans were read at once on a small machine, and one took over 30 seconds | Fewer at a time and longer waiting there. The browser jobs now install Tesseract with `./doculens ocr-setup` |
+| Interface | One file was not formatted | Formatted. `./doculens test` now checks the format too |
+| API on Windows, an experiment | Failed, mostly because Windows has no time zone data | The data is installed there. Other failures remain, and Windows stays unsupported |
+
+Whether these changes are enough on GitHub's machines is shown by the next run, on the Actions page of the repository.
 
 ## PARTIAL: what is missing
 

@@ -21,7 +21,8 @@ if (!existsSync(path.join(here, '..', 'dist', 'index.html'))) {
 
 const flags = process.argv.slice(4)
 if (!flags.includes('--keep')) rmSync(data, { recursive: true, force: true })
-const env = { ...process.env, DOCULENS_DATA_DIR: data, DOCULENS_PORT: port, DOCULENS_DATABASE_URL: '' }
+// Several workers read scans at the same time here, so each gets one thread.
+const env = { OMP_THREAD_LIMIT: '1', ...process.env, DOCULENS_DATA_DIR: data, DOCULENS_PORT: port, DOCULENS_DATABASE_URL: '' }
 const options = { cwd: backend, env, stdio: ['ignore', 'ignore', 'inherit'] }
 
 const migrated = spawnSync(python, ['-m', 'alembic', 'upgrade', 'head'], { ...options, stdio: ['ignore', 'ignore', 'pipe'] })

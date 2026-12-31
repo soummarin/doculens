@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises'
-import { expect, openDocument, sample, test, upload } from './helpers'
+import { READING, expect, openDocument, sample, test, upload } from './helpers'
 
 /** The smallest valid PDF with one empty page. */
 const BLANK = Buffer.from(
@@ -32,13 +32,13 @@ test('the same file twice is caught', async ({ page, guard }) => {
 
 test('a page with nothing on it fails visibly, and another attempt is recorded', async ({ page }) => {
   await upload(page, { name: 'blank.pdf', mimeType: 'application/pdf', buffer: BLANK })
-  await expect(page.getByRole('link', { name: 'Failed' })).toBeVisible({ timeout: 20_000 })
+  await expect(page.getByRole('link', { name: 'Failed' })).toBeVisible({ timeout: READING })
   await openDocument(page, 'blank.pdf')
   await expect(page.getByRole('heading', { name: 'This document could not be processed' })).toBeVisible()
   await expect(page.getByRole('region', { name: 'Processing attempts' }).getByRole('row')).toHaveCount(2)
   await page.getByRole('button', { name: 'Process again' }).click()
   await page.getByRole('dialog').getByRole('button', { name: 'Process again' }).click()
-  await expect(page.getByRole('region', { name: 'Processing attempts' }).getByRole('row')).toHaveCount(3, { timeout: 20_000 })
+  await expect(page.getByRole('region', { name: 'Processing attempts' }).getByRole('row')).toHaveCount(3, { timeout: READING })
 })
 
 test('a stopped server is explained, and the page recovers', async ({ page, guard }) => {

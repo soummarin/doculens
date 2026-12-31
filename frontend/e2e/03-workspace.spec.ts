@@ -1,4 +1,4 @@
-import { expect, openDocument, sample, test, upload } from './helpers'
+import { READING, expect, openDocument, sample, test, upload } from './helpers'
 
 test.use({ workspace: 'workspace' })
 
@@ -6,7 +6,7 @@ test('a tilted scan is read by text recognition, with evidence on the page image
   const status = await (await request.get('/api/v1/system/status')).json()
   test.skip(status.ocr.status !== 'ok', 'Tesseract is not installed')
   await upload(page, sample('claim-form-scan.pdf'))
-  await expect(page.getByText('Read as insurance claim')).toBeVisible({ timeout: 30_000 })
+  await expect(page.getByText('Read as insurance claim')).toBeVisible({ timeout: READING })
   await page.getByRole('link', { name: 'Review document' }).click()
   await expect(page.getByRole('textbox', { name: /^Claim reference/ })).toHaveValue('OM-2026-004417')
   await page.getByRole('textbox', { name: 'Amount claimed' }).click()
