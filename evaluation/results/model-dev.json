@@ -1,0 +1,28 @@
+{
+ "what": "gemma3:1b on 55 development documents, before and after the rule that a value must be inside the words the model quotes",
+ "before": {
+  "accepted": 109,
+  "added": 21,
+  "right": 9,
+  "wrong": 12,
+  "documents_with_rejections": 51,
+  "failed_documents": 0,
+  "types_changed": 3,
+  "seconds_rules": 0.004,
+  "seconds_model": 3.5,
+  "seconds_model_longest": 6.7
+ },
+ "after": {
+  "accepted": 15,
+  "added": 3,
+  "right": 2,
+  "wrong": 1,
+  "documents_with_rejections": 38,
+  "failed_documents": 1,
+  "types_changed": 1,
+  "seconds_rules": 0.004,
+  "seconds_model": 4.0,
+  "seconds_model_longest": 26.9
+ },
+ "documents": 55
+}

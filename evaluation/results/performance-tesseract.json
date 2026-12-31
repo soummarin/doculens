@@ -1,0 +1,83 @@
+{
+ "environment": {
+  "date": "2026-12-31",
+  "computer": "Apple M2, 8 cores, 8 GB",
+  "system": "Darwin 14.7 arm64",
+  "python": "3.11.14",
+  "tesseract": "5.5.6",
+  "ocr": "tesseract",
+  "code": "3ce948f25eee"
+ },
+ "documents": {
+  "Digital PDF, 1 page": {
+   "pages": 1,
+   "program_start_s": 0.553,
+   "first_run_s": 0.037,
+   "later_runs": 4,
+   "later_median_s": 0.032,
+   "later_longest_s": 0.033,
+   "read_median_s": 0.028,
+   "extract_median_s": 0.005,
+   "per_page_s": 0.032,
+   "memory_mb": 119,
+   "tesseract_mb": 12,
+   "measured_in_s": 0.8
+  },
+  "Scanned PDF, 1 page": {
+   "pages": 1,
+   "program_start_s": 0.392,
+   "first_run_s": 2.201,
+   "later_runs": 4,
+   "later_median_s": 2.213,
+   "later_longest_s": 2.232,
+   "read_median_s": 2.211,
+   "extract_median_s": 0.002,
+   "per_page_s": 2.213,
+   "memory_mb": 617,
+   "tesseract_mb": 126,
+   "measured_in_s": 11.6
+  },
+  "Photo of a receipt": {
+   "pages": 1,
+   "program_start_s": 0.421,
+   "first_run_s": 1.351,
+   "later_runs": 4,
+   "later_median_s": 1.357,
+   "later_longest_s": 1.367,
+   "read_median_s": 1.355,
+   "extract_median_s": 0.002,
+   "per_page_s": 1.357,
+   "memory_mb": 279,
+   "tesseract_mb": 100,
+   "measured_in_s": 7.3
+  },
+  "Arabic scan, 1 page": {
+   "pages": 1,
+   "program_start_s": 0.428,
+   "first_run_s": 1.225,
+   "later_runs": 4,
+   "later_median_s": 1.2,
+   "later_longest_s": 1.217,
+   "read_median_s": 1.198,
+   "extract_median_s": 0.002,
+   "per_page_s": 1.2,
+   "memory_mb": 327,
+   "tesseract_mb": 109,
+   "measured_in_s": 6.6
+  },
+  "Digital contract, 106 pages": {
+   "pages": 106,
+   "program_start_s": 0.44,
+   "first_run_s": 1.551,
+   "later_runs": 4,
+   "later_median_s": 1.562,
+   "later_longest_s": 1.58,
+   "read_median_s": 0.893,
+   "extract_median_s": 0.669,
+   "per_page_s": 0.015,
+   "memory_mb": 162,
+   "tesseract_mb": 12,
+   "measured_in_s": 8.4
+  }
+ }
+}

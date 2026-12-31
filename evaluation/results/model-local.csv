@@ -1,0 +1,525 @@
+id,source,split,category,document_type,predicted_type,language,field,outcome,truth,predicted,confidence,method,exact,close,supported,page_ok,inside,iou
+cuad-050,cuad,test,real_digital,contract,contract,en,contract_title,correct,Maintenance and Support Agreement,MAINTENANCE AND SUPPORT AGREEMENT,0.68,page_position,False,True,True,,,
+cuad-050,cuad,test,real_digital,contract,contract,en,parties (names),correct,"VerticalNet,Inc","VerticalNet, Inc.",0.8,sentence_pattern,False,True,,,,
+cuad-050,cuad,test,real_digital,contract,contract,en,parties (names),missed,"Vertical Enterprises LLC formerly known as Tradeum, Inc. which d/b/a VerticalNet Solutions (""VNE""",,0.8,sentence_pattern,,,,,,
+cuad-050,cuad,test,real_digital,contract,contract,en,parties (names),missed,"collectively with VNI, ""VERT"")",,0.8,sentence_pattern,,,,,,
+cuad-050,cuad,test,real_digital,contract,contract,en,parties (names),correct,"Converge, Inc","Converge, Inc.",0.8,sentence_pattern,False,True,,,,
+cuad-050,cuad,test,real_digital,contract,contract,en,parties (names),invented,,VerticalNet Enterprises LLC,0.8,sentence_pattern,,,,,,
+cuad-050,cuad,test,real_digital,contract,contract,en,effective_date,correct,2001-10-01,2001-10-01,0.94,sentence_pattern,True,True,True,,,
+cuad-050,cuad,test,real_digital,contract,contract,en,end_date,correct,2003-03-31,2003-03-31,0.88,sentence_pattern,True,True,True,,,
+cuad-050,cuad,test,real_digital,contract,contract,en,renewal_terms,correct,"Thereafter, this Agreement shall renew only upon the mutual written agreement of the parties for up to three additional renewal terms of one year each (each, a ""Renewal Term"").","Thereafter, this Agreement shall renew only upon the mutual written agreement of the parties for up to three additional renewal terms of one year each (each, a ""Renewal Term"").",0.72,sentence_pattern,True,True,True,,,
+cuad-051,cuad,test,real_digital,contract,contract,en,contract_title,correct,Outsourcing Agreement,OUTSOURCING AGREEMENT,0.82,page_position,False,True,True,,,
+cuad-051,cuad,test,real_digital,contract,contract,en,parties (names),correct,"Virtual Item Processing Systems, Inc","Virtual Item Processing Systems, Inc.",0.88,sentence_pattern,False,True,,,,
+cuad-051,cuad,test,real_digital,contract,contract,en,parties (names),correct,Brokers National Life Assurance Company,Brokers National Life Assurance Company,0.88,sentence_pattern,True,True,,,,
+cuad-051,cuad,test,real_digital,contract,contract,en,effective_date,correct,2006-05-01,2006-05-01,0.94,sentence_pattern,True,True,True,,,
+cuad-051,cuad,test,real_digital,contract,contract,en,renewal_terms,missed,"Unless either party gives written notice to terminate this Agreement at least six (6) months prior to the end of said Initial Term, this Agreement shall continue on a year to year basis (""Extended Term(s)"") until terminated by either party by giving written notice of termination thereof to the other party at least six (6) months prior to the end of the then current Extended Term.",,,,,,,,,
+cuad-052,cuad,test,real_digital,contract,contract,en,contract_title,correct,STRATEGIC ALLIANCE AGREEMENT,STRATEGIC ALLIANCE AGREEMENT,0.68,page_position,True,True,True,,,
+cuad-052,cuad,test,real_digital,contract,contract,en,parties (names),wrong,The University of Texas M. D. Anderson Cancer Center,The University of Texas M.,0.8,sentence_pattern,False,True,,,,
+cuad-052,cuad,test,real_digital,contract,contract,en,parties (names),correct,Adaptimmune LLC,Adaptimmune LLC,0.8,sentence_pattern,True,True,,,,
+cuad-052,cuad,test,real_digital,contract,contract,en,parties (names),correct,Adaptimmune Limited,Adaptimmune Limited,0.8,sentence_pattern,True,True,,,,
+cuad-052,cuad,test,real_digital,contract,contract,en,effective_date,correct,2016-09-23,2016-09-23,0.94,sentence_pattern,True,True,True,,,
+cuad-052,cuad,test,real_digital,contract,contract,en,renewal_terms,correctly_empty,,,,,,,,,,
+cuad-053,cuad,test,real_digital,contract,contract,en,contract_title,correct,Collaborative Development and Commercialization Agreement,COLLABORATIVE DEVELOPMENT AND COMMERCIALIZATION AGREEMENT,0.68,page_position,False,True,True,,,
+cuad-053,cuad,test,real_digital,contract,contract,en,parties (names),correct,Microgenics Corporation,Microgenics Corporation,0.88,sentence_pattern,True,True,,,,
+cuad-053,cuad,test,real_digital,contract,contract,en,parties (names),correct,Achaogen Inc,Achaogen Inc.,0.88,sentence_pattern,False,True,,,,
+cuad-053,cuad,test,real_digital,contract,contract,en,effective_date,correct,2016-04-26,2016-04-26,0.94,sentence_pattern,True,True,True,,,
+cuad-053,cuad,test,real_digital,contract,contract,en,renewal_terms,correctly_empty,,,,,,,,,,
+cuad-054,cuad,test,real_digital,contract,contract,en,contract_title,correct,CONSULTING AGREEMENT,CONSULTING AGREEMENT,0.68,page_position,True,True,True,,,
+cuad-054,cuad,test,real_digital,contract,contract,en,parties (names),correct,"Global Technologies, Ltd","Global Technologies, Ltd",0.8,sentence_pattern,True,True,,,,
+cuad-054,cuad,test,real_digital,contract,contract,en,parties (names),correct,Timothy Cabrera,Timothy Cabrera,0.8,sentence_pattern,True,True,,,,
+cuad-054,cuad,test,real_digital,contract,contract,en,parties (names),missed,"Company and Consultant (individually, a “Party”",,0.8,sentence_pattern,,,,,,
+cuad-054,cuad,test,real_digital,contract,contract,en,parties (names),missed,"collectively, the “Parties”)",,0.8,sentence_pattern,,,,,,
+cuad-054,cuad,test,real_digital,contract,contract,en,effective_date,correct,2020-01-02,2020-01-02,0.88,sentence_pattern,True,True,True,,,
+cuad-054,cuad,test,real_digital,contract,contract,en,renewal_terms,correctly_empty,,,,,,,,,,
+cuad-055,cuad,test,real_digital,contract,contract,en,contract_title,correct,DISTRIBUTOR AGREEMENT,DISTRIBUTOR AGREEMENT,0.68,page_position,True,True,True,,,
+cuad-055,cuad,test,real_digital,contract,contract,en,parties (names),correct,Wireless Links Inc,Wireless Links Inc,0.8,sentence_pattern,True,True,,,,
+cuad-055,cuad,test,real_digital,contract,contract,en,parties (names),wrong,"Jaguar Investments, Inc. and its affiliates","Jaguar Investments, Inc.",0.8,sentence_pattern,False,True,,,,
+cuad-055,cuad,test,real_digital,contract,contract,en,effective_date,correct,2003-04-07,2003-04-07,0.94,sentence_pattern,True,True,True,,,
+cuad-055,cuad,test,real_digital,contract,contract,en,renewal_terms,correct,"Unless otherwise terminated as provided herein, the initial term of this Agreement shall be three (3) years from the Effective Date and shall thereafter be automatically renewed for subsequent one (1) year periods unless either party notifies the other in writing of its election not to renew the Agreement at least one hundred twenty (120) days prior to the expiration of the then-current term.","Unless otherwise terminated as provided herein, the initial term of this Agreement shall be three (3) years from the Effective Date and shall thereafter be automatically renewed for subsequent one (1) year periods unless either party notifies the other in writing of its election not to renew the Agreement at least one hundred twenty (120) days prior to the expiration of the then-current term.",0.84,sentence_pattern,True,True,True,,,
+cuad-056,cuad,test,real_digital,contract,contract,en,contract_title,correct,Sponsorship Agreement,SPONSORSHIP AGREEMENT,0.68,page_position,False,True,True,,,
+cuad-056,cuad,test,real_digital,contract,contract,en,parties (names),correct,National Processing Company,National Processing Company,0.88,sentence_pattern,True,True,,,,
+cuad-056,cuad,test,real_digital,contract,contract,en,parties (names),correct,National City Bank of Kentucky,National City Bank of Kentucky,0.88,sentence_pattern,True,True,,,,
+cuad-056,cuad,test,real_digital,contract,contract,en,effective_date,correct,1996-06-30,1996-06-30,0.94,sentence_pattern,True,True,True,,,
+cuad-056,cuad,test,real_digital,contract,contract,en,renewal_terms,correct,This Agreement shall automatically renew for successive one-year terms unless one party gives the other party written notice of non-renewal at least six months prior to automatic renewal.,This Agreement shall automatically renew for successive one-year terms unless one party gives the other party written notice of non-renewal at least six months prior to automatic renewal.,0.84,sentence_pattern,True,True,True,,,
+cuad-057,cuad,test,real_digital,contract,contract,en,contract_title,wrong,"ASP and Outsourcing Agreement
+
+Order Form",OUTSOURCING AGREEMENT,0.68,page_position,False,True,True,,,
+cuad-057,cuad,test,real_digital,contract,contract,en,parties (names),correct,"E.PIPHANY, INC","E.PIPHANY, INC.",0.8,sentence_pattern,False,True,,,,
+cuad-057,cuad,test,real_digital,contract,contract,en,parties (names),correct,"HIGH SPEED NET SOLUTIONS, INC","HIGH SPEED NET SOLUTIONS, INC.",0.8,sentence_pattern,False,True,,,,
+cuad-057,cuad,test,real_digital,contract,contract,en,effective_date,correct,2000-07-31,2000-07-31,0.94,sentence_pattern,True,True,True,,,
+cuad-057,cuad,test,real_digital,contract,contract,en,renewal_terms,invented,,"This Agreement shall continue for a term set forth in Exhibit B, and may be renewed for successive one (1) year terms pursuant to mutual written agreement of the parties, unless terminated earlier pursuant to this Section 12.1.",0.84,sentence_pattern,,,,,,
+cuad-058,cuad,test,real_digital,contract,contract,en,contract_title,wrong,ENDORSEMENT AGREEMENT,CONFIDENTIAL TREATMENT REQUESTED,0.46,page_position,False,False,True,,,
+cuad-058,cuad,test,real_digital,contract,contract,en,parties (names),missed,TOM WATSON,,,,,,,,,
+cuad-058,cuad,test,real_digital,contract,contract,en,parties (names),missed,"ADAMS GOLF, LTD",,,,,,,,,
+cuad-058,cuad,test,real_digital,contract,contract,en,effective_date,correct,2004-09-01,2004-09-01,0.88,sentence_pattern,True,True,True,,,
+cuad-058,cuad,test,real_digital,contract,contract,en,renewal_terms,correctly_empty,,,,,,,,,,
+cuad-059,cuad,test,real_digital,contract,contract,en,contract_title,correct,LICENSING AND WEB SITE HOSTING AGREEMENT,LICENSING AND WEB SITE HOSTING AGREEMENT,0.68,page_position,True,True,True,,,
+cuad-059,cuad,test,real_digital,contract,contract,en,parties (names),correct,"Mortgage Logic.com, Inc","Mortgage Logic.com, Inc.",0.88,sentence_pattern,False,True,,,,
+cuad-059,cuad,test,real_digital,contract,contract,en,parties (names),correct,"TrueLink, Inc","TrueLink, Inc.",0.88,sentence_pattern,False,True,,,,
+cuad-059,cuad,test,real_digital,contract,contract,en,effective_date,correct,1999-02-26,1999-02-26,0.94,sentence_pattern,True,True,True,,,
+cuad-059,cuad,test,real_digital,contract,contract,en,renewal_terms,correct,This Agreement shall renew automatically thereafter for successive one year periods until terminated pursuant to Section 12 herein or unless either Client or TrueLink deliver to the other written notice of intent not to renew no later than thirty (30) days prior to the end of said year.,This Agreement shall renew automatically thereafter for successive one year periods until terminated pursuant to Section 12 herein or unless either Client or TrueLink deliver to the other written notice of intent not to renew no later than thirty (30) days prior to the end of said year.,0.84,sentence_pattern,True,True,True,,,
+cuad-060,cuad,test,real_digital,contract,contract,en,contract_title,wrong,Cooperation Agreement (2014 Amendment),COOPERATION AGREEMENT,0.68,page_position,False,True,True,,,
+cuad-060,cuad,test,real_digital,contract,contract,en,parties (names),correct,"Nanjing Tuniu Technology Co., Ltd","Nanjing Tuniu Technology Co., Ltd.",0.8,sentence_pattern,False,True,,,,
+cuad-060,cuad,test,real_digital,contract,contract,en,parties (names),correct,"Beijing Tuniu Technology Co., Ltd","Beijing Tuniu Technology Co., Ltd.",0.8,sentence_pattern,False,True,,,,
+cuad-060,cuad,test,real_digital,contract,contract,en,effective_date,correct,2014-01-24,2014-01-24,0.45,local_model,True,True,True,,,
+cuad-060,cuad,test,real_digital,contract,contract,en,renewal_terms,correctly_empty,,,,,,,,,,
+cuad-061,cuad,test,real_digital,contract,contract,en,contract_title,correct,CONSULTING AGREEMENT,CONSULTING AGREEMENT,0.68,page_position,True,True,True,,,
+cuad-061,cuad,test,real_digital,contract,contract,en,parties (names),correct,GROUPE PARAMEUS CORP,GROUPE PARAMEUS CORP,0.8,sentence_pattern,True,True,,,,
+cuad-061,cuad,test,real_digital,contract,contract,en,parties (names),correct,Sphere 3D Corp,Sphere 3D Corp.,0.8,sentence_pattern,False,True,,,,
+cuad-061,cuad,test,real_digital,contract,contract,en,effective_date,correct,2020-06-01,2020-06-01,0.94,sentence_pattern,True,True,True,,,
+cuad-061,cuad,test,real_digital,contract,contract,en,renewal_terms,missed,Without notification the contract will automatically extend for an additional month of service.,,,,,,,,,
+cuad-062,cuad,test,real_digital,contract,contract,en,contract_title,correct,"ELECTRONIC JOURNAL SOFT WARE DEVELOPMENT,                         HOSTING AND MANAGEMENT AGREEMENT","ELECTRONIC JOURNAL SOFT WARE DEVELOPMENT, HOSTING AND MANAGEMENT AGREEMENT",0.68,page_position,False,True,True,,,
+cuad-062,cuad,test,real_digital,contract,contract,en,parties (names),correct,HealthGate Data Corp,HealthGate Data Corp.,0.8,sentence_pattern,False,True,,,,
+cuad-062,cuad,test,real_digital,contract,contract,en,parties (names),correct,Blackwell Science Limited,Blackwell Science Limited,0.8,sentence_pattern,True,True,,,,
+cuad-062,cuad,test,real_digital,contract,contract,en,parties (names),correct,Munksgaard A/S,Munksgaard A/S,0.8,sentence_pattern,True,True,,,,
+cuad-062,cuad,test,real_digital,contract,contract,en,parties (names),missed,"together, Blackwell and Munksgaard shall be referred to as ""the Publishers"")",,0.8,sentence_pattern,,,,,,
+cuad-062,cuad,test,real_digital,contract,contract,en,effective_date,correct,1998-01-01,1998-01-01,0.88,sentence_pattern,True,True,True,,,
+cuad-062,cuad,test,real_digital,contract,contract,en,end_date,missed,2000-02-28,,,,,,,,,
+cuad-062,cuad,test,real_digital,contract,contract,en,renewal_terms,correct,"If the Publishers exercise their right to renew,             the term of the Services shall be extended by one further year, up             to and including 28 February 2001. If the Publishers exercise their right of renewal under Clause 17.1,             then the Publishers shall have a further right of renewal for each             of the subsequent three years, provided that the right to renew             shall be conditional upon the Publishers having exercised their             right in the previous year, and giving notice on or before the 30             September before the renewal is to take effect.","17.1 The Publishers shall have the right to renew the term of the Services by notice in writing to HealthGate to be given on or before 30 September 1999. If the Publishers exercise their right to renew, the term of the Services shall be extended by one further year, up to and including 28 February 2001.",0.84,sentence_pattern,False,True,True,,,
+cuad-063,cuad,test,real_digital,contract,contract,en,contract_title,correct,Franchise Agreement,FRANCHISE AGREEMENT,0.68,page_position,False,True,True,,,
+cuad-063,cuad,test,real_digital,contract,contract,en,parties (names),missed,"BW-3 FRANCHISE SYSTEMS, INC",,,,,,,,,
+cuad-063,cuad,test,real_digital,contract,contract,en,parties (names),missed,Franchisee,,,,,,,,,
+cuad-063,cuad,test,real_digital,contract,contract,en,effective_date,correctly_empty,,,,,,,,,,
+cuad-063,cuad,test,real_digital,contract,contract,en,renewal_terms,correct,"Within ninety (90) days of our receipt of your notice to renew, we will furnish you with written notice of:  (i) reasons which could cause us not to grant a renewal to you including but not limited to any deficiencies which require correction and a schedule for correction by you; and (ii) our then-current requirements relating to the image, appearance, decoration, furnishing, equipping and stocking of Buffalo Wild Wings businesses, and a schedule for effecting upgrading or modifications in order to bring the Franchised Restaurant in compliance, as a condition of renewal.  Renewal of the franchise shall be conditioned upon your compliance with such requirements and continued compliance with all the terms and conditions of this Agreement up to the date of termination of the initial term. You have the right to renew the franchise for two (2) successive terms equal to five (5) years each, providing you meet all of the following conditions:\n\n            1.    You have, during the entire term, complied with all the provisions of the Agreement;\n\n            2.    The premises of the Franchised Restaurant meet our then-current standards for Buffalo Wild Wings restaurants and you are able to maintain possession of the Franchised Restaurant.  Before the expiration date of this Agreement you must bring the Franchised Restaurant into full compliance with the specifications and standards then applicable for new or renewing Buffalo Wild Wings businesses and present us with evidence satisfactory that you have the right to remain in possession of the Franchised Restaurant premises for the duration of the renewal term.  In the event you are unable to maintain possession of the premises of the Franchised Restaurant or if the premises do not meet our then-current standards, you may secure substitute premises approved by us and provided that you have furnished, stocked and equipped such premises to bring the Franchised Restaurant at its substituted premises into full compliance with the then-current specifications and standards before the expiration date of this Agreement;\n\n            3.    You have given us written notice of your desire to renew at least six (6) months but not more than twelve (12) months prior to the end of the term;\n\n            4.    You have satisfied all of your monetary obligations to us and our affiliates and have timely met these obligations throughout the term of this Agreement;\n\n            5.    You have executed for the renewal term our then-current form of Franchise Agreement (with appropriate modifications to reflect the fact that the agreement relates to the grant of a renewal franchise), which shall supersede in all respects this Agreement, and the terms of which may differ from the terms of this Agreement, including, without limitation, a different percentage Continuing Fee and advertising contribution; provided, however, that the percentage Continuing Fee shall not exceed seven percent (7%) during any renewal period.  You will not be required to pay the then-current initial franchise fee or its equivalent;\n\n            6.    You have complied with our then-current qualification and training requirements; and\n\n            7.    You have executed a general release, in a form prescribed by us, of all claims against us and our affiliates, and respective officers, directors, agents, shareholders and employees.","You have the right to renew the franchise for two (2) successive terms equal to five (5) years each, providing you meet all of the following conditions:",0.72,sentence_pattern,False,True,True,,,
+cuad-064,cuad,test,real_digital,contract,contract,en,contract_title,wrong,RESELLER AGREEMENT,RESELLER AGREEMENT AGREEMENT NUMBER: 200-04-634-00,0.68,page_position,False,True,True,,,
+cuad-064,cuad,test,real_digital,contract,contract,en,parties (names),missed,McDATA Corporation,,,,,,,,,
+cuad-064,cuad,test,real_digital,contract,contract,en,parties (names),missed,MTI Technology Corporation,,,,,,,,,
+cuad-064,cuad,test,real_digital,contract,contract,en,effective_date,correct,2004-09-29,2004-09-29,0.78,sentence_pattern,True,True,True,,,
+cuad-064,cuad,test,real_digital,contract,contract,en,renewal_terms,correct,"Thereafter, this Agreement automatically renews for successive terms of one (1) year.","Thereafter, this Agreement automatically renews for successive terms of one (1) year.",0.84,sentence_pattern,True,True,True,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,contract_title,correct,AGENCY AGREEMENT,AGENCY AGREEMENT,0.68,page_position,True,True,True,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,parties (names),missed,"Blue Hills Bancorp, Inc",,,,,,,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,parties (names),missed,"Hyde Park Bancorp, MHC",,,,,,,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,parties (names),missed,"Hyde Park Bancorp, Inc",,,,,,,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,parties (names),missed,Blue Hills Bank,,,,,,,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,parties (names),missed,"Bruyette & Woods, Inc",,,,,,,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,effective_date,wrong,2014-05-14,2013-02-28,0.88,sentence_pattern,False,False,True,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,end_date,correctly_empty,,,,,,,,,,
+cuad-065,cuad,test,real_digital,contract,contract,en,renewal_terms,correctly_empty,,,,,,,,,,
+cuad-066,cuad,test,real_digital,contract,contract,en,contract_title,correct,NON COMPETITION AGREEMENT AND RIGHT OF FIRST OFFER,NON COMPETITION AGREEMENT AND RIGHT OF FIRST OFFER,0.68,page_position,True,True,True,,,
+cuad-066,cuad,test,real_digital,contract,contract,en,parties (names),wrong,Glamis Gold Ltd. and all of its subsidiaries and other Affiliates,GLAMIS GOLD LTD.,0.8,sentence_pattern,False,True,,,,
+cuad-066,cuad,test,real_digital,contract,contract,en,parties (names),wrong,Western Copper Corporation and all of its subsidiaries and other Affiliates,WESTERN COPPER CORPORATION,0.8,sentence_pattern,False,True,,,,
+cuad-066,cuad,test,real_digital,contract,contract,en,effective_date,wrong,2006-05-03,2006-02-23,0.88,sentence_pattern,False,False,True,,,
+cuad-066,cuad,test,real_digital,contract,contract,en,end_date,correctly_empty,,,,,,,,,,
+cuad-066,cuad,test,real_digital,contract,contract,en,renewal_terms,correctly_empty,,,,,,,,,,
+cuad-067,cuad,test,real_digital,contract,contract,en,contract_title,correct,Strategic Alliance Agreement,Strategic Alliance Agreement,0.68,page_position,True,True,True,,,
+cuad-067,cuad,test,real_digital,contract,contract,en,parties (names),correct,Cool Technologies Inc,Cool Technologies Inc..,0.72,sentence_pattern,False,True,,,,
+cuad-067,cuad,test,real_digital,contract,contract,en,parties (names),correct,"VETERAN TECHNOLOGY GROUP, LLC","VETERAN TECHNOLOGY GROUP, LLC",0.72,sentence_pattern,True,True,,,,
+cuad-067,cuad,test,real_digital,contract,contract,en,effective_date,correct,2017-05-26,2017-05-26,0.88,sentence_pattern,True,True,True,,,
+cuad-067,cuad,test,real_digital,contract,contract,en,renewal_terms,correct,This Agreement shall be automatically renewed for successive one year periods unless either party gives written notice of termination to the other party at least thirty (30) days prior to the date of expiration.,This Agreement shall be automatically renewed for successive one year periods unless either party gives written notice of termination to the other party at least thirty (30) days prior to the date of expiration.,0.84,sentence_pattern,True,True,True,,,
+cuad-068,cuad,test,real_digital,contract,other,en,contract_title,missed,Media Content and License Agreement,,,,,,,,,
+cuad-068,cuad,test,real_digital,contract,other,en,parties (names),missed,Watchit Media,,,,,,,,,
+cuad-068,cuad,test,real_digital,contract,other,en,parties (names),missed,Oceanic Time Warner Cable,,,,,,,,,
+cuad-068,cuad,test,real_digital,contract,other,en,effective_date,missed,2006-09-01,,,,,,,,,
+cuad-068,cuad,test,real_digital,contract,other,en,renewal_terms,correctly_empty,,,,,,,,,,
+cuad-069,cuad,test,real_digital,contract,contract,en,contract_title,correct,Strategic Alliance Agreement,STRATEGIC ALLIANCE AGREEMENT,0.68,page_position,False,True,True,,,
+cuad-069,cuad,test,real_digital,contract,contract,en,parties (names),correct,UTEK Corporation,UTEK Corporation,0.8,sentence_pattern,True,True,,,,
+cuad-069,cuad,test,real_digital,contract,contract,en,parties (names),correct,World Energy Solutions,World Energy Solutions,0.8,sentence_pattern,True,True,,,,
+cuad-069,cuad,test,real_digital,contract,contract,en,renewal_terms,correctly_empty,,,,,,,,,,
+cord-test-010,cord,test,real_photo,receipt,receipt,id,total_amount,missed,17000.0,,,,,,,,,
+cord-test-010,cord,test,real_photo,receipt,receipt,id,subtotal,missed,17000.0,,,,,,,,,
+cord-test-010,cord,test,real_photo,receipt,receipt,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-010,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-010,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,IDR,0.608,currency_symbol,,,,,,
+cord-test-011,cord,test,real_photo,receipt,receipt,id,total_amount,wrong,230000.0,230,0.568,label_beside,False,False,True,True,1.0,0.497
+cord-test-011,cord,test,real_photo,receipt,receipt,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-011,cord,test,real_photo,receipt,receipt,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-011,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-011,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,,,,,,,,,
+cord-test-012,cord,test,real_photo,receipt,other,id,total_amount,missed,120000.0,,,,,,,,,
+cord-test-012,cord,test,real_photo,receipt,other,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-012,cord,test,real_photo,receipt,other,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-012,cord,test,real_photo,receipt,other,id,currency,correctly_empty,,,,,,,,,,
+cord-test-013,cord,test,real_photo,receipt,other,id,total_amount,missed,51300.0,,,,,,,,,
+cord-test-013,cord,test,real_photo,receipt,other,id,subtotal,missed,4663646636.0,,,,,,,,,
+cord-test-013,cord,test,real_photo,receipt,other,id,tax_amount,missed,4664.0,,,,,,,,,
+cord-test-013,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-013,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-013,cord,test,real_photo,receipt,other,id,currency,correctly_empty,,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,total_amount,missed,281435.0,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,subtotal,missed,238000.0,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,tax_amount,missed,25585.0,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-014,cord,test,real_photo,receipt,other,id,currency,correctly_empty,,,,,,,,,,
+cord-test-015,cord,test,real_photo,receipt,invoice,id,total_amount,wrong,63000.0,3,0.301,label_beside,False,False,True,True,0.479,0.467
+cord-test-015,cord,test,real_photo,receipt,invoice,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-015,cord,test,real_photo,receipt,invoice,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-015,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-015,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-015,cord,test,real_photo,receipt,invoice,id,currency,invented,,GBP,0.315,currency_symbol,,,,,,
+cord-test-016,cord,test,real_photo,receipt,receipt,id,total_amount,correct,70000.0,70000,0.848,label_beside,False,True,True,True,1.0,0.778
+cord-test-016,cord,test,real_photo,receipt,receipt,id,subtotal,correct,63636.0,63636,0.906,label_beside,False,True,True,True,1.0,0.761
+cord-test-016,cord,test,real_photo,receipt,receipt,id,tax_amount,correct,6364.0,6364,0.897,label_beside,False,True,True,True,1.0,0.79
+cord-test-016,cord,test,real_photo,receipt,receipt,id,line_items (rows),correct,,,,receipt_lines,True,True,,,,
+cord-test-016,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,receipt_lines,,,,,,
+cord-test-016,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,total_amount,missed,91000.0,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,subtotal,correct,91000.0,91000,0.783,label_beside,False,True,True,True,1.0,0.652
+cord-test-017,cord,test,real_photo,receipt,invoice,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-017,cord,test,real_photo,receipt,invoice,id,currency,correctly_empty,,IDR,0.741,currency_symbol,,,,,,
+cord-test-018,cord,test,real_photo,receipt,invoice,id,total_amount,missed,156000.0,,,,,,,,,
+cord-test-018,cord,test,real_photo,receipt,invoice,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-018,cord,test,real_photo,receipt,invoice,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-018,cord,test,real_photo,receipt,invoice,id,line_items (rows),missed,,,,,,,,,,
+cord-test-018,cord,test,real_photo,receipt,invoice,id,currency,correctly_empty,,IDR,0.195,currency_symbol,,,,,,
+cord-test-019,cord,test,real_photo,receipt,other,id,total_amount,missed,176000.0,,,,,,,,,
+cord-test-019,cord,test,real_photo,receipt,other,id,subtotal,missed,160000.0,,,,,,,,,
+cord-test-019,cord,test,real_photo,receipt,other,id,tax_amount,missed,16000.0,,,,,,,,,
+cord-test-019,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-019,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-019,cord,test,real_photo,receipt,other,id,currency,correctly_empty,,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,total_amount,missed,377859.0,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,subtotal,missed,325600.0,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,tax_amount,missed,34351.0,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,line_items (rows),missed,,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,line_items (rows),missed,,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,line_items (rows),missed,,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,line_items (rows),missed,,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,line_items (rows),missed,,,,,,,,,,
+cord-test-020,cord,test,real_photo,receipt,,id,currency,correctly_empty,,,,,,,,,,
+cord-test-021,cord,test,real_photo,receipt,receipt,id,total_amount,missed,38000.0,,,,,,,,,
+cord-test-021,cord,test,real_photo,receipt,receipt,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-021,cord,test,real_photo,receipt,receipt,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-021,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-021,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-021,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,,,,,,,,,
+cord-test-022,cord,test,real_photo,receipt,receipt,id,total_amount,correct,40000.0,40000,0.539,label_beside,False,True,True,True,0.7,0.628
+cord-test-022,cord,test,real_photo,receipt,receipt,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-022,cord,test,real_photo,receipt,receipt,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-022,cord,test,real_photo,receipt,receipt,id,line_items (rows),correct,,,,receipt_lines,True,True,,,,
+cord-test-022,cord,test,real_photo,receipt,receipt,id,line_items (rows),correct,,,,receipt_lines,True,True,,,,
+cord-test-022,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,,,,,,,,,
+cord-test-023,cord,test,real_photo,receipt,other,id,total_amount,missed,63000.0,,,,,,,,,
+cord-test-023,cord,test,real_photo,receipt,other,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-023,cord,test,real_photo,receipt,other,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-023,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-023,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-023,cord,test,real_photo,receipt,other,id,currency,correctly_empty,,,,,,,,,,
+cord-test-024,cord,test,real_photo,receipt,other,id,total_amount,missed,118000.0,,,,,,,,,
+cord-test-024,cord,test,real_photo,receipt,other,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-024,cord,test,real_photo,receipt,other,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-024,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-024,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-024,cord,test,real_photo,receipt,other,id,line_items (rows),missed,,,,,,,,,,
+cord-test-024,cord,test,real_photo,receipt,other,id,currency,correctly_empty,,,,,,,,,,
+cord-test-025,cord,test,real_photo,receipt,receipt,id,total_amount,correct,43000.0,43000,0.708,label_beside,False,True,True,True,0.718,0.638
+cord-test-025,cord,test,real_photo,receipt,receipt,id,subtotal,correctly_empty,,,,,,,,,,
+cord-test-025,cord,test,real_photo,receipt,receipt,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-025,cord,test,real_photo,receipt,receipt,id,line_items (rows),correct,,,,receipt_lines,True,True,,,,
+cord-test-025,cord,test,real_photo,receipt,receipt,id,line_items (rows),correct,,,,receipt_lines,True,True,,,,
+cord-test-025,cord,test,real_photo,receipt,receipt,id,line_items (rows),correct,,,,receipt_lines,True,True,,,,
+cord-test-025,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,,,,,,,,,
+cord-test-026,cord,test,real_photo,receipt,receipt,id,total_amount,correct,138000.0,138000,0.76,label_beside,False,True,True,True,0.949,0.767
+cord-test-026,cord,test,real_photo,receipt,receipt,id,subtotal,correct,138000.0,138000,0.845,label_beside,False,True,True,True,0.894,0.775
+cord-test-026,cord,test,real_photo,receipt,receipt,id,tax_amount,correctly_empty,,,,,,,,,,
+cord-test-026,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,receipt_lines,,,,,,
+cord-test-026,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,receipt_lines,,,,,,
+cord-test-026,cord,test,real_photo,receipt,receipt,id,line_items (rows),invented,,,,receipt_lines,,,,,,
+cord-test-026,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,IDR,0.855,currency_symbol,,,,,,
+cord-test-027,cord,test,real_photo,receipt,receipt,id,total_amount,correct,61600.0,61600,0.547,label_beside,False,True,True,True,1.0,0.738
+cord-test-027,cord,test,real_photo,receipt,receipt,id,subtotal,correct,56000.0,56000,0.802,label_beside,False,True,True,True,1.0,0.813
+cord-test-027,cord,test,real_photo,receipt,receipt,id,tax_amount,correct,5600.0,5600,0.837,label_beside,False,True,True,True,1.0,0.898
+cord-test-027,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,receipt_lines,,,,,,
+cord-test-027,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,receipt_lines,,,,,,
+cord-test-027,cord,test,real_photo,receipt,receipt,id,line_items (rows),invented,,,,receipt_lines,,,,,,
+cord-test-027,cord,test,real_photo,receipt,receipt,id,line_items (rows),invented,,,,receipt_lines,,,,,,
+cord-test-027,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,,,,,,,,,
+cord-test-028,cord,test,real_photo,receipt,receipt,id,total_amount,correct,426195.0,426195,0.76,label_beside,False,True,True,True,1.0,0.72
+cord-test-028,cord,test,real_photo,receipt,receipt,id,subtotal,missed,369000.0,,,,,,,,,
+cord-test-028,cord,test,real_photo,receipt,receipt,id,tax_amount,correct,38745.0,38745,0.826,label_beside,False,True,True,True,1.0,0.76
+cord-test-028,cord,test,real_photo,receipt,receipt,id,line_items (rows),correct,,,,receipt_lines,True,True,,,,
+cord-test-028,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,receipt_lines,,,,,,
+cord-test-028,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,receipt_lines,,,,,,
+cord-test-028,cord,test,real_photo,receipt,receipt,id,line_items (rows),invented,,,,receipt_lines,,,,,,
+cord-test-028,cord,test,real_photo,receipt,receipt,id,line_items (rows),invented,,,,receipt_lines,,,,,,
+cord-test-028,cord,test,real_photo,receipt,receipt,id,line_items (rows),invented,,,,receipt_lines,,,,,,
+cord-test-028,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,total_amount,correct,145900.0,145900,0.288,label_below,False,True,True,True,0.0,0.0
+cord-test-029,cord,test,real_photo,receipt,receipt,id,subtotal,missed,132636.0,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,tax_amount,missed,13264.0,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,line_items (rows),missed,,,,,,,,,,
+cord-test-029,cord,test,real_photo,receipt,receipt,id,currency,correctly_empty,,,,,,,,,,
+coru-050,coru,test,real_photo,receipt,receipt,ar,total_amount,wrong,180.0,157896,0.607,label_beside,False,False,True,True,,
+coru-050,coru,test,real_photo,receipt,receipt,ar,merchant,correct,Orient International Trading LTD,Orient International Trading LTD,0.549,page_position,True,True,True,True,,
+coru-051,coru,test,real_photo,receipt,receipt,en,total_amount,wrong,227.2,330,0.688,label_beside,False,False,True,True,,
+coru-051,coru,test,real_photo,receipt,receipt,en,subtotal,correct,320.0,320,0.934,label_beside,False,True,True,True,,
+coru-051,coru,test,real_photo,receipt,receipt,en,tax_amount,missed,0.0,,,,,,,,,
+coru-051,coru,test,real_photo,receipt,receipt,en,merchant,correct,Breadfast,Breadfast,0.702,text_pattern,True,True,True,True,,
+coru-051,coru,test,real_photo,receipt,receipt,en,receipt_number,missed,1710-4291616,,,,,,,,,
+coru-051,coru,test,real_photo,receipt,receipt,en,payment_method,correct,Cash On Delivery,Cash,0.73,text_pattern,False,True,True,True,,
+coru-051,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.741,currency_symbol,True,True,True,True,,
+coru-052,coru,test,real_photo,receipt,receipt,en,total_amount,missed,378.0,,,,,,,,,
+coru-052,coru,test,real_photo,receipt,receipt,en,tax_amount,wrong,46.42,-148,0.282,label_inline,False,False,True,True,,
+coru-052,coru,test,real_photo,receipt,receipt,en,merchant,wrong,LC WAIKIKI,VAIKIKI,0.29,page_position,False,False,True,True,,
+coru-052,coru,test,real_photo,receipt,receipt,en,receipt_number,wrong,0000235411,430300000000051,0.284,label_beside,False,False,True,True,,
+coru-052,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.702,currency_symbol,True,True,True,True,,
+coru-053,coru,test,real_photo,receipt,other,en,subtotal,missed,509.97,,,,,,,,,
+coru-053,coru,test,real_photo,receipt,other,en,merchant,missed,Breadfast,,,,,,,,,
+coru-053,coru,test,real_photo,receipt,other,en,receipt_number,missed,2415-4405124,,,,,,,,,
+coru-053,coru,test,real_photo,receipt,other,en,payment_method,missed,Cash On Delivery,,,,,,,,,
+coru-053,coru,test,real_photo,receipt,other,en,currency,missed,EGP,,,,,,,,,
+coru-054,coru,test,real_photo,receipt,receipt,en,total_amount,wrong,55.0,48.246,0.744,label_beside,False,False,False,True,,
+coru-054,coru,test,real_photo,receipt,receipt,en,tax_amount,wrong,6.754,2789,0.783,label_inline,False,False,True,True,,
+coru-054,coru,test,real_photo,receipt,receipt,en,merchant,wrong,Orient International Trading LTD,",لاع No S119 at",0.299,page_position,False,False,True,True,,
+coru-054,coru,test,real_photo,receipt,receipt,en,receipt_number,missed,60251105653320221227,,,,,,,,,
+coru-055,coru,test,real_photo,receipt,receipt,en,total_amount,correct,395.0,395,0.868,label_beside,False,True,True,True,,
+coru-055,coru,test,real_photo,receipt,receipt,en,transaction_date,correct,2023-01-13,2023-01-13,0.783,label_below,True,True,True,True,,
+coru-055,coru,test,real_photo,receipt,receipt,en,merchant,wrong,LuLu Hypermarket,ene,0.284,page_position,False,False,True,True,,
+coru-055,coru,test,real_photo,receipt,receipt,en,receipt_number,correct,341761,341761,0.806,label_below,True,True,True,True,,
+coru-055,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.749,currency_symbol,True,True,True,True,,
+coru-056,coru,test,real_photo,receipt,receipt,en,total_amount,correct,747.0,747,0.664,label_beside,False,True,True,True,,
+coru-056,coru,test,real_photo,receipt,receipt,en,tax_amount,wrong,91.74,91.14,0.649,label_beside,False,False,True,True,,
+coru-056,coru,test,real_photo,receipt,receipt,en,transaction_date,correct,2021-11-27,2021-11-27,0.63,label_inline,True,True,True,True,,
+coru-056,coru,test,real_photo,receipt,receipt,en,merchant,missed,LC WAIKIKI,,,,,,,,,
+coru-056,coru,test,real_photo,receipt,receipt,en,receipt_number,correct,0000453733,100200000000128244,0.267,label_beside,True,True,True,True,,
+coru-056,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.864,currency_symbol,True,True,True,True,,
+coru-057,coru,test,real_photo,receipt,receipt,en,subtotal,correct,52.5,52.5,0.948,label_beside,True,True,True,True,,
+coru-057,coru,test,real_photo,receipt,receipt,en,merchant,wrong,Breadfast,Breadtast,0.273,text_pattern,False,True,True,True,,
+coru-057,coru,test,real_photo,receipt,receipt,en,receipt_number,missed,1017-2892091,,,,,,,,,
+coru-057,coru,test,real_photo,receipt,receipt,en,payment_method,correct,Credit/Debit Card,Card,0.639,text_pattern,False,True,True,True,,
+coru-057,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.837,currency_symbol,True,True,True,True,,
+coru-058,coru,test,real_photo,receipt,receipt,en,total_amount,correct,42.0,42,0.886,label_beside,False,True,True,True,,
+coru-058,coru,test,real_photo,receipt,receipt,en,tax_amount,correct,2.7,2.7,0.826,label_below,True,True,True,True,,
+coru-058,coru,test,real_photo,receipt,receipt,en,transaction_date,correct,2022-12-16,2022-12-16,0.865,label_beside,True,True,True,True,,
+coru-058,coru,test,real_photo,receipt,receipt,en,merchant,correct,Emarat Misr,Emarat Misr,0.56,page_position,True,True,True,True,,
+coru-058,coru,test,real_photo,receipt,receipt,en,receipt_number,missed,0000205-P1000059937,,,,,,,,,
+coru-058,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.195,currency_symbol,True,True,True,True,,
+coru-059,coru,test,real_photo,receipt,receipt,en,total_amount,wrong,50.0,30,0.808,label_beside,False,False,True,True,,
+coru-059,coru,test,real_photo,receipt,receipt,en,subtotal,wrong,47.62,30,0.423,local_model,False,False,True,True,,
+coru-059,coru,test,real_photo,receipt,receipt,en,tax_amount,correct,2.38,2.38,0.846,label_beside,True,True,True,True,,
+coru-059,coru,test,real_photo,receipt,receipt,en,transaction_date,wrong,2021-10-31,2021-10-11,0.607,label_beside,False,False,True,True,,
+coru-059,coru,test,real_photo,receipt,receipt,en,merchant,missed,Abu Auf,,,,,,,,,
+coru-059,coru,test,real_photo,receipt,receipt,en,receipt_number,missed,396780,,,,,,,,,
+coru-060,coru,test,real_photo,receipt,receipt,en,total_amount,correct,45.0,45,0.888,label_beside,False,True,True,True,,
+coru-060,coru,test,real_photo,receipt,receipt,en,subtotal,correct,40.23,40.23,0.926,label_beside,True,True,True,True,,
+coru-060,coru,test,real_photo,receipt,receipt,en,tax_amount,correct,4.77,4.77,0.853,label_beside,True,True,True,True,,
+coru-060,coru,test,real_photo,receipt,receipt,en,transaction_date,correct,2023-07-02,2023-07-02,0.874,label_beside,True,True,True,True,,
+coru-061,coru,test,real_photo,receipt,receipt,en,total_amount,correct,110.7,110.7,0.817,label_beside,True,True,True,True,,
+coru-061,coru,test,real_photo,receipt,receipt,en,transaction_date,correct,2022-05-01,2022-05-01,0.632,label_below,True,True,True,True,,
+coru-061,coru,test,real_photo,receipt,receipt,en,merchant,wrong,Lulu Hypermarket,Lulu 1 Hypermarket Enoraqd,0.337,page_position,False,False,True,True,,
+coru-061,coru,test,real_photo,receipt,receipt,en,receipt_number,missed,259280,,,,,,,,,
+coru-062,coru,test,real_photo,receipt,receipt,en,total_amount,wrong,447.0,600,0.432,local_model,False,False,True,True,,
+coru-062,coru,test,real_photo,receipt,receipt,en,tax_amount,missed,54.9,,,,,,,,,
+coru-062,coru,test,real_photo,receipt,receipt,en,merchant,missed,TEMA RETAIL EG,,,,,,,,,
+coru-062,coru,test,real_photo,receipt,receipt,en,receipt_number,wrong,0000215777,19020,0.258,label_beside,False,False,True,True,,
+coru-062,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.671,currency_symbol,True,True,True,True,,
+coru-063,coru,test,real_photo,receipt,invoice,en,total_amount,missed,238.68,,,,,,,,,
+coru-063,coru,test,real_photo,receipt,invoice,en,transaction_date,missed,2021-10-21,,,,,,,,,
+coru-063,coru,test,real_photo,receipt,invoice,en,merchant,missed,Master Express Gardnia,,,,,,,,,
+coru-064,coru,test,real_photo,receipt,receipt,en,total_amount,missed,299.0,,,,,,,,,
+coru-064,coru,test,real_photo,receipt,receipt,en,tax_amount,wrong,36.72,-148,0.229,label_inline,False,False,True,True,,
+coru-064,coru,test,real_photo,receipt,receipt,en,merchant,missed,LC WAIKIKI,,,,,,,,,
+coru-064,coru,test,real_photo,receipt,receipt,en,receipt_number,wrong,0000405611,0000000000,0.432,label_beside,False,False,True,True,,
+coru-064,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.733,currency_symbol,True,True,True,True,,
+coru-065,coru,test,real_photo,receipt,other,en,total_amount,missed,147.0,,,,,,,,,
+coru-065,coru,test,real_photo,receipt,other,en,transaction_date,missed,2023-01-06,,,,,,,,,
+coru-065,coru,test,real_photo,receipt,other,en,merchant,missed,Emarat Misr,,,,,,,,,
+coru-065,coru,test,real_photo,receipt,other,en,receipt_number,missed,0000210-P3000164347,,,,,,,,,
+coru-065,coru,test,real_photo,receipt,other,en,currency,missed,EGP,,,,,,,,,
+coru-066,coru,test,real_photo,receipt,receipt,en,total_amount,correct,142.62,142.62,0.817,label_beside,True,True,True,True,,
+coru-066,coru,test,real_photo,receipt,receipt,en,subtotal,correct,251.5,251.5,0.877,label_beside,True,True,True,True,,
+coru-066,coru,test,real_photo,receipt,receipt,en,merchant,wrong,Breadfast,Breadta,0.616,text_pattern,False,False,True,True,,
+coru-066,coru,test,real_photo,receipt,receipt,en,receipt_number,missed,2719-2734143,,,,,,,,,
+coru-066,coru,test,real_photo,receipt,receipt,en,payment_method,correct,Cash On Delivery,Cash,0.722,text_pattern,False,True,True,True,,
+coru-066,coru,test,real_photo,receipt,receipt,en,currency,correct,EGP,EGP,0.855,currency_symbol,True,True,True,True,,
+coru-067,coru,test,real_photo,receipt,receipt,ar,tax_amount,wrong,13.88,14,0.641,label_beside,False,False,True,True,,
+coru-067,coru,test,real_photo,receipt,receipt,ar,transaction_date,correct,2022-06-06,2022-06-06,0.644,text_pattern,True,True,True,True,,
+coru-067,coru,test,real_photo,receipt,receipt,ar,receipt_number,wrong,26438065,2643506,0.64,label_below,False,False,True,True,,
+coru-068,coru,test,real_photo,receipt,invoice,en,total_amount,correct,160.76,160.76,0.727,label_beside,True,True,True,True,,
+coru-068,coru,test,real_photo,receipt,invoice,en,subtotal,correct,201.7,201.7,0.705,label_beside,True,True,True,True,,
+coru-068,coru,test,real_photo,receipt,invoice,en,tax_amount,correct,2.33,2.33,0.594,label_inline,True,True,True,True,,
+coru-068,coru,test,real_photo,receipt,invoice,en,receipt_number,missed,2519-4889684,,,,,,,,,
+coru-068,coru,test,real_photo,receipt,invoice,en,payment_method,missed,Cash On Delivery,,,,,,,,,
+coru-068,coru,test,real_photo,receipt,invoice,en,currency,correct,EGP,EGP,0.855,currency_symbol,True,True,True,True,,
+coru-069,coru,test,real_photo,receipt,other,en,total_amount,missed,598.0,,,,,,,,,
+coru-069,coru,test,real_photo,receipt,other,en,tax_amount,missed,73.44,,,,,,,,,
+coru-069,coru,test,real_photo,receipt,other,en,merchant,missed,DECATHLON,,,,,,,,,
+fatura-04-183,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,1995-01-31,1995-01-31,0.902,label_inline,True,True,True,True,1.0,0.376
+fatura-04-183,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2012-06-10,2012-06-10,0.902,label_inline,True,True,True,True,1.0,0.412
+fatura-04-183,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,Huff-Bryan,Huff-Bryan,0.546,page_position,True,True,True,True,0.957,0.947
+fatura-04-183,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Shelby Walker,Shelby Walker,0.768,label_below,True,True,True,True,1.0,0.053
+fatura-04-183,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,91.25,91.25,0.902,label_inline,True,True,True,True,1.0,0.319
+fatura-04-183,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,34.25,0.427,local_model,,,,,,
+fatura-04-183,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,93.65,93.65,0.845,label_inline,True,True,True,True,1.0,0.424
+fatura-04-183,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,EUR,EUR,0.864,currency_symbol,True,True,True,,,
+fatura-04-35,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2012-08-04,2012-08-04,0.679,label_inline,True,True,True,True,0.982,0.651
+fatura-04-35,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2012-10-26,2012-10-26,0.902,label_inline,True,True,True,True,1.0,0.409
+fatura-04-35,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,Huff-Bryan,Huff-Bryan,0.515,page_position,True,True,True,True,0.957,0.947
+fatura-04-35,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Krystal Cole,Krystal Cole,0.768,label_below,True,True,True,True,1.0,0.037
+fatura-04-35,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,189.21,189.21,0.893,label_inline,True,True,True,True,1.0,0.334
+fatura-04-35,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,correctly_empty,,,,,,,,,,
+fatura-04-35,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,196.09,196.09,0.82,label_inline,True,True,True,True,1.0,0.44
+fatura-04-35,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.864,currency_symbol,True,True,True,,,
+fatura-04-37,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2001-07-29,2001-07-29,0.893,label_inline,True,True,True,True,1.0,0.353
+fatura-04-37,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,1999-03-15,1999-03-15,0.902,label_inline,True,True,True,True,1.0,0.412
+fatura-04-37,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,Huff-Bryan,Huff-Bryan,0.539,page_position,True,True,True,True,0.957,0.947
+fatura-04-37,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Brandon Smith,Brandon Smith,0.768,label_below,True,True,True,True,1.0,0.039
+fatura-04-37,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,467.42,467.42,0.861,label_inline,True,True,True,True,0.979,0.306
+fatura-04-37,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,correctly_empty,,,,,,,,,,
+fatura-04-37,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,476.18,476.18,0.794,label_inline,True,True,True,True,0.952,0.398
+fatura-04-37,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.765,currency_symbol,True,True,True,,,
+fatura-04-75,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2002-07-14,2002-07-14,0.902,label_inline,True,True,True,True,1.0,0.36
+fatura-04-75,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2010-01-04,2010-01-04,0.902,label_inline,True,True,True,True,1.0,0.41
+fatura-04-75,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,Huff-Bryan,Huff-Bryan,0.546,page_position,True,True,True,True,0.957,0.947
+fatura-04-75,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Tricia Boyd,Tricia Boyd,0.762,label_below,True,True,True,True,1.0,0.04
+fatura-04-75,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,510.08,510.08,0.868,label_inline,True,True,True,True,0.98,0.32
+fatura-04-75,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,correctly_empty,,,,,,,,,,
+fatura-04-75,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,532.1,532.1,0.792,label_inline,True,True,True,True,0.952,0.393
+fatura-04-75,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.774,currency_symbol,True,True,True,,,
+fatura-04-94,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2021-12-03,2021-12-03,0.893,label_inline,True,True,True,True,1.0,0.374
+fatura-04-94,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2012-04-15,2012-04-15,0.893,label_inline,True,True,True,True,1.0,0.487
+fatura-04-94,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,Huff-Bryan,Huff-Bryan,0.515,page_position,True,True,True,True,0.957,0.947
+fatura-04-94,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Eric Wyatt,Eric Wyatt,0.768,label_below,True,True,True,True,1.0,0.033
+fatura-04-94,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,903.9,903.9,0.902,label_inline,True,True,True,True,1.0,0.337
+fatura-04-94,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,correctly_empty,,,,,,,,,,
+fatura-04-94,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,921.5,921.5,0.845,label_inline,True,True,True,True,1.0,0.444
+fatura-04-94,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,EUR,EUR,0.864,currency_symbol,True,True,True,,,
+fatura-04-95,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2007-12-23,2007-12-23,0.749,label_inline,True,True,True,True,1.0,0.536
+fatura-04-95,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,1996-12-18,1996-12-18,0.893,label_inline,True,True,True,True,1.0,0.417
+fatura-04-95,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,Huff-Bryan,Huff-Bryan,0.539,page_position,True,True,True,True,0.957,0.947
+fatura-04-95,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Amber Tucker,Amber Tucker,0.768,label_below,True,True,True,True,1.0,0.044
+fatura-04-95,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,293.36,293.36,0.861,label_inline,True,True,True,True,0.979,0.306
+fatura-04-95,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,49.67,0.301,local_model,,,,,,
+fatura-04-95,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,309.09,309.09,0.748,label_inline,True,True,True,True,0.952,0.388
+fatura-04-95,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.731,currency_symbol,True,True,True,,,
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,INV/88-52/540,INV/88-52/540,0.846,label_inline,True,True,True,True,1.0,0.375
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2013-02-01,2013-02-01,0.865,label_inline,True,True,True,True,1.0,0.383
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,1994-08-20,1994-08-20,0.893,label_inline,True,True,True,True,1.0,0.525
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,White and Sons,White and Sons,0.442,page_position,True,True,True,True,0.998,0.786
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Scott Cruz,Scott Cruz,0.817,label_inline,True,True,True,True,1.0,0.044
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,490.34,490.34,0.743,label_inline,True,True,True,True,1.0,0.356
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,44.13,0.705,label_inline,,,,,,
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,500.71,500.71,0.695,label_inline,True,True,True,True,1.0,0.44
+fatura-07-16,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.864,currency_symbol,True,True,True,,,
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,5471-177,5471-177,0.855,label_inline,True,True,True,True,1.0,0.292
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2004-04-04,2004-04-04,0.902,label_inline,True,True,True,True,1.0,0.445
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,due_date,wrong,2020-01-01,2020-01-04,0.733,label_inline,False,False,True,True,1.0,0.41
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,White and Sons,White and Sons,0.439,page_position,True,True,True,True,0.998,0.786
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Paul Haynes,Paul Haynes,0.82,label_inline,True,True,True,True,1.0,0.051
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,235.72,235.72,0.715,label_inline,True,True,True,True,1.0,0.314
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,21.21,0.715,label_inline,,,,,,
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,235.44,235.44,0.592,label_inline,True,True,True,True,1.0,0.402
+fatura-07-161,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.731,currency_symbol,True,True,True,,,
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,6Y8M1d-073,6Y8M1d-073,0.78,label_inline,True,True,True,True,1.0,0.353
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2014-09-29,2014-09-29,0.749,label_inline,True,True,True,True,1.0,0.637
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2018-06-22,2018-06-22,0.743,label_inline,True,True,True,True,1.0,0.415
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,White and Sons,White and Sons,0.442,page_position,True,True,True,True,0.998,0.786
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Rebecca Wilson,Rebecca Wilson,0.796,label_inline,True,True,True,True,1.0,0.063
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,673.77,673.77,0.752,label_inline,True,True,True,True,1.0,0.359
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,60.64,0.752,label_inline,,,,,,
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,684.06,684.06,0.695,label_inline,True,True,True,True,1.0,0.444
+fatura-07-162,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,EUR,EUR,0.864,currency_symbol,True,True,True,,,
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,INV59957686,INV59957686,0.855,label_inline,True,True,True,True,1.0,0.404
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2002-10-11,2002-10-11,0.749,label_inline,True,True,True,True,1.0,0.527
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2014-12-10,2014-12-10,0.902,label_inline,True,True,True,True,1.0,0.413
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,White and Sons,White and Sons,0.442,page_position,True,True,True,True,0.998,0.786
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Anthony Ramirez,Anthony Ramirez,0.82,label_inline,True,True,True,True,1.0,0.075
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,714.1,714.1,0.752,label_inline,True,True,True,True,1.0,0.356
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,64.27,0.752,label_inline,,,,,,
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,746.99,746.99,0.689,label_inline,True,True,True,True,1.0,0.444
+fatura-07-24,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.864,currency_symbol,True,True,True,,,
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,6999-865,6999-865,0.902,label_inline,True,True,True,True,1.0,0.338
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2020-06-25,2020-06-25,0.749,label_inline,True,True,True,True,1.0,0.533
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2014-08-15,2014-08-15,0.902,label_inline,True,True,True,True,1.0,0.52
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,White and Sons,White and Sons,0.439,page_position,True,True,True,True,0.998,0.786
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Kevin Stone,Kevin Stone,0.82,label_inline,True,True,True,True,1.0,0.036
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,516.21,516.21,0.746,label_inline,True,True,True,True,1.0,0.356
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,46.46,0.724,label_inline,,,,,,
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,532.57,532.57,0.695,label_inline,True,True,True,True,1.0,0.44
+fatura-07-28,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,EUR,EUR,0.864,currency_symbol,True,True,True,,,
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,wrong,INV03614827,INVO3614827,0.79,label_inline,False,False,True,True,1.0,0.363
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2008-04-07,2008-04-07,0.741,label_inline,True,True,True,True,1.0,0.632
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2017-03-30,2017-03-30,0.902,label_inline,True,True,True,True,1.0,0.415
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,White and Sons,White and Sons,0.442,page_position,True,True,True,True,0.998,0.786
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Christine Johnson,Christine Johnson,0.814,label_inline,True,True,True,True,1.0,0.056
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,457.14,457.14,0.708,label_inline,True,True,True,True,1.0,0.314
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,41.14,0.752,label_inline,,,,,,
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,457.51,457.51,0.616,label_inline,True,True,True,True,1.0,0.402
+fatura-07-36,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.748,currency_symbol,True,True,True,,,
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,9Y4M7d-262,9Y4M7d-262,0.799,label_inline,True,True,True,True,1.0,0.353
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2014-07-21,2014-07-21,0.741,label_inline,True,True,True,True,1.0,0.52
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2011-12-13,2011-12-13,0.874,label_inline,True,True,True,True,1.0,0.406
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,White and Sons,White and Sons,0.439,page_position,True,True,True,True,0.998,0.786
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Christopher Moreno,Christopher Moreno,0.789,label_inline,True,True,True,True,1.0,0.091
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,1119.05,1119.05,0.752,label_inline,True,True,True,True,1.0,0.374
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,100.74,0.724,label_inline,,,,,,
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,1155.6,1155.6,0.695,label_inline,True,True,True,True,1.0,0.458
+fatura-07-39,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.864,currency_symbol,True,True,True,,,
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,3Y8M6d-512,3Y8M6d-512,0.799,label_inline,True,True,True,True,1.0,0.407
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2008-10-09,2008-10-09,0.71,label_inline,True,True,True,True,1.0,0.532
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2003-07-26,2003-07-26,0.893,label_inline,True,True,True,True,1.0,0.402
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,correct,White and Sons,White and Sons,0.439,page_position,True,True,True,True,0.998,0.786
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,David Christensen,David Christensen,0.82,label_inline,True,True,True,True,1.0,0.081
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correct,570.29,570.29,0.718,label_inline,True,True,True,True,1.0,0.31
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,51.33,0.752,label_inline,,,,,,
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,591.71,591.71,0.352,label_inline,True,True,True,True,1.0,0.397
+fatura-07-81,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.774,currency_symbol,True,True,True,,,
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,INV47702701,INV47702701,0.846,label_inline,True,True,True,True,1.0,0.413
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2021-11-16,2021-11-16,0.749,label_inline,True,True,True,True,1.0,0.49
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2011-08-01,2011-08-01,0.902,label_inline,True,True,True,True,1.0,0.486
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,missed,Mclean-Cochran,,,,,,,,,
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Jessica Henderson,Jessica Henderson,0.814,label_inline,True,True,True,True,1.0,0.074
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correctly_empty,,,,,,,,,,
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,0,0.826,label_below,,,,,,
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,979.92,979.92,0.839,label_inline,True,True,True,True,1.0,0.444
+fatura-10-107,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.864,currency_symbol,True,True,True,,,
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,1218-245,1218-245,0.902,label_inline,True,True,True,True,1.0,0.346
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2017-01-08,2017-01-08,0.902,label_inline,True,True,True,True,1.0,0.353
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2009-08-09,2009-08-09,0.865,label_inline,True,True,True,True,1.0,0.494
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,missed,Mclean-Cochran,,,,,,,,,
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Julie Diaz,Julie Diaz,0.82,label_inline,True,True,True,True,1.0,0.031
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correctly_empty,,,,,,,,,,
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,0,0.808,label_below,,,,,,
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,791.65,791.65,0.845,label_inline,True,True,True,True,1.0,0.444
+fatura-10-11,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.864,currency_symbol,True,True,True,,,
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,2Y1M4d-299,2Y1M4d-299,0.705,label_inline,True,True,True,True,1.0,0.394
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,1998-03-27,1998-03-27,0.749,label_inline,True,True,True,True,1.0,0.535
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2008-07-04,2008-07-04,0.902,label_inline,True,True,True,True,1.0,0.374
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,missed,Mclean-Cochran,,,,,,,,,
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Kelsey Aguilar,Kelsey Aguilar,0.82,label_inline,True,True,True,True,1.0,0.065
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correctly_empty,,,,,,,,,,
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,0,0.826,label_below,,,,,,
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,1037.12,1037.12,0.845,label_inline,True,True,True,True,1.0,0.43
+fatura-10-120,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.864,currency_symbol,True,True,True,,,
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,INV/95-84/697,INV/95-84/697,0.837,label_inline,True,True,True,True,1.0,0.429
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2010-09-11,2010-09-11,0.902,label_inline,True,True,True,True,1.0,0.449
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2009-06-10,2009-06-10,0.846,label_inline,True,True,True,True,1.0,0.386
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,missed,Mclean-Cochran,,,,,,,,,
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Luke Moss,Luke Moss,0.814,label_inline,True,True,True,True,1.0,0.045
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correctly_empty,,,,,,,,,,
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,0,0.826,label_below,,,,,,
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,164.17,164.17,0.845,label_inline,True,True,True,True,1.0,0.44
+fatura-10-152,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,EUR,EUR,0.864,currency_symbol,True,True,True,,,
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,INV89302147,INV89302147,0.855,label_inline,True,True,True,True,1.0,0.363
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,1993-11-14,1993-11-14,0.902,label_inline,True,True,True,True,1.0,0.354
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2015-04-26,2015-04-26,0.855,label_inline,True,True,True,True,1.0,0.487
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,wrong,Mclean-Cochran,Bill Il to:Amy S Sanchez,0.551,page_position,False,False,True,True,0.0,0.0
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,customer_name,wrong,Amy Sanchez,Amy S Sanchez,0.773,label_inline,False,True,True,True,1.0,0.107
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correctly_empty,,,,,,,,,,
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,0,0.826,label_below,,,,,,
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,710.44,710.44,0.845,label_inline,True,True,True,True,1.0,0.444
+fatura-10-157,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,EUR,EUR,0.864,currency_symbol,True,True,True,,,
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,invoice_number,correct,6Y4M5d-618,6Y4M5d-618,0.639,label_inline,True,True,True,True,1.0,0.398
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,invoice_date,correct,2011-01-21,2011-01-21,0.749,label_inline,True,True,True,True,1.0,0.518
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,due_date,correct,2008-10-18,2008-10-18,0.865,label_inline,True,True,True,True,1.0,0.383
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,vendor_name,missed,Mclean-Cochran,,,,,,,,,
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,customer_name,correct,Bobby Clark,Bobby Clark,0.82,label_inline,True,True,True,True,1.0,0.069
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,subtotal,correctly_empty,,,,,,,,,,
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,tax_amount,invented,,0,0.808,label_below,,,,,,
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,total_amount,correct,797.36,797.36,0.845,label_inline,True,True,True,True,1.0,0.417
+fatura-10-184,fatura,test,public_synthetic,invoice,invoice,en,currency,correct,USD,USD,0.864,currency_symbol,True,True,True,,,
