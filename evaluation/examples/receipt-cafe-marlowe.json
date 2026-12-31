@@ -1,0 +1,76 @@
+{
+  "file": "receipt-cafe-marlowe.png",
+  "document_type": "receipt",
+  "language": "en",
+  "pages": 1,
+  "provenance": "Written by hand from the text that samples/generate.py prints on the document. Fictional.",
+  "fields": {
+    "merchant": {
+      "value": "CAFE MARLOWE",
+      "raw": "CAFE MARLOWE",
+      "page": 1,
+      "evidence": null
+    },
+    "receipt_number": {
+      "value": "004821",
+      "raw": "004821",
+      "page": 1,
+      "evidence": "Receipt no: 004821"
+    },
+    "transaction_date": {
+      "value": "2026-02-22",
+      "raw": "22/02/2026",
+      "page": 1,
+      "evidence": "Date: 22/02/2026"
+    },
+    "payment_method": {
+      "value": "Visa",
+      "raw": "Visa",
+      "page": 1,
+      "evidence": "Paid by Visa card"
+    },
+    "currency": {
+      "value": "EUR",
+      "raw": "€",
+      "page": 1,
+      "evidence": null
+    },
+    "subtotal": {
+      "value": 18.32,
+      "raw": "18.32",
+      "page": 1,
+      "evidence": "Subtotal 18.32"
+    },
+    "tax_amount": {
+      "value": 2.48,
+      "raw": "2.48",
+      "page": 1,
+      "evidence": "VAT 13.5% 2.48"
+    },
+    "total_amount": {
+      "value": 20.8,
+      "raw": "€20.80",
+      "page": 1,
+      "evidence": "TOTAL €20.80"
+    },
+    "line_items": {
+      "value": [
+        {
+          "amount": 7.6
+        },
+        {
+          "amount": 3.9
+        },
+        {
+          "amount": 6.5
+        },
+        {
+          "amount": 2.8
+        }
+      ],
+      "raw": "",
+      "page": 1,
+      "evidence": null
+    }
+  }
+}

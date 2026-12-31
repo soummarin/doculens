@@ -1,0 +1,85 @@
+{
+  "file": "facture-atelier-corbeau.pdf",
+  "document_type": "invoice",
+  "language": "fr",
+  "pages": 1,
+  "provenance": "Written by hand from the text that samples/generate.py prints on the document. Fictional.",
+  "fields": {
+    "invoice_number": {
+      "value": "2026-0117",
+      "raw": "2026-0117",
+      "page": 1,
+      "evidence": "Facture n° 2026-0117"
+    },
+    "invoice_date": {
+      "value": "2026-03-15",
+      "raw": "15/03/2026",
+      "page": 1,
+      "evidence": "Date de facture 15/03/2026"
+    },
+    "due_date": {
+      "value": "2026-04-14",
+      "raw": "14/04/2026",
+      "page": 1,
+      "evidence": "Date d'échéance 14/04/2026"
+    },
+    "vendor_name": {
+      "value": "Atelier Corbeau SARL",
+      "raw": "Atelier Corbeau SARL",
+      "page": 1,
+      "evidence": null
+    },
+    "tax_id": {
+      "value": "FR32 555 019 874",
+      "raw": "FR32 555 019 874",
+      "page": 1,
+      "evidence": "N° TVA FR32 555 019 874"
+    },
+    "customer_name": {
+      "value": "Maison Verdier & Fils",
+      "raw": "Maison Verdier & Fils",
+      "page": 1,
+      "evidence": "Facturé à Maison Verdier & Fils"
+    },
+    "currency": {
+      "value": "EUR",
+      "raw": "€",
+      "page": 1,
+      "evidence": null
+    },
+    "subtotal": {
+      "value": 1327.0,
+      "raw": "1 327,00 €",
+      "page": 1,
+      "evidence": "Total HT 1 327,00 €"
+    },
+    "tax_amount": {
+      "value": 265.4,
+      "raw": "265,40 €",
+      "page": 1,
+      "evidence": "TVA 20 % 265,40 €"
+    },
+    "total_amount": {
+      "value": 1592.4,
+      "raw": "1 592,40 €",
+      "page": 1,
+      "evidence": "Total TTC 1 592,40 €"
+    },
+    "line_items": {
+      "value": [
+        {
+          "amount": 720.0
+        },
+        {
+          "amount": 222.0
+        },
+        {
+          "amount": 385.0
+        }
+      ],
+      "raw": "",
+      "page": 1,
+      "evidence": null
+    }
+  }
+}

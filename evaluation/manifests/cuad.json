@@ -1,0 +1,972 @@
+{
+ "name": "cuad",
+ "title": "CUAD v1 (contracts)",
+ "category": "real_digital",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "home": "https://zenodo.org/records/4595826",
+ "citation": "Hendrycks, Burns, Chen, Ball. CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review. 2021.",
+ "selected_on": "2026-12-31",
+ "files": [
+  {
+   "id": "cuad-000",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Promotion/ExactSciencesCorp_20180822_8-K_EX-10.1_11331629_EX-10.1_Promotion Agreement.pdf",
+   "split": "dev",
+   "sha256": "78dd8c5b0a62eb5e2882313414cda9d77997b369d6bf19bb970d344790a169c7",
+   "bytes": 387154,
+   "file": "cuad/cuad-000.pdf"
+  },
+  {
+   "id": "cuad-001",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/PaperexchangeComInc_20000322_S-1A_EX-10.4_5202103_EX-10.4_Co-Branding Agreement.pdf",
+   "split": "dev",
+   "sha256": "a36c0e93ad85a759bace823a2a888ec12f36c8fa09b8ab9d27258a7689df0e7f",
+   "bytes": 229986,
+   "file": "cuad/cuad-001.pdf"
+  },
+  {
+   "id": "cuad-002",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement.pdf",
+   "split": "dev",
+   "sha256": "a424f4fcda1f1123a7e8948f8ca00f5ce854455acf10fc12986adf8ab675c041",
+   "bytes": 88345,
+   "file": "cuad/cuad-002.pdf"
+  },
+  {
+   "id": "cuad-003",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Transportation/GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT.PDF",
+   "split": "dev",
+   "sha256": "88654c58220239c2db2b6c4ad2f4aee401d8343cc1c0d2a2a0b6cc9dae7315dc",
+   "bytes": 890433,
+   "file": "cuad/cuad-003.pdf"
+  },
+  {
+   "id": "cuad-004",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "cd9e35c624a1043c294039173d86db772856fc177d2bb57927789e5df95def58",
+   "bytes": 93991,
+   "file": "cuad/cuad-004.pdf"
+  },
+  {
+   "id": "cuad-005",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "c29afea08dc39b93715176487269caeb3aace3633c384813659b86aba1712a55",
+   "bytes": 59693,
+   "file": "cuad/cuad-005.pdf"
+  },
+  {
+   "id": "cuad-006",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Supply/INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "b69198b1a68092ce20b6b1aa48d80f34c99caecafdd00fa121610dcae55e7f6d",
+   "bytes": 163456,
+   "file": "cuad/cuad-006.pdf"
+  },
+  {
+   "id": "cuad-007",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Franchise/RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement.pdf",
+   "split": "dev",
+   "sha256": "d238b2639eb25207d179381eee57a0b04af6e42fd416acc22d20aebebb462239",
+   "bytes": 103990,
+   "file": "cuad/cuad-007.pdf"
+  },
+  {
+   "id": "cuad-008",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Promotion/SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement.pdf",
+   "split": "dev",
+   "sha256": "61faf0deb528449f54b4183562084d6e807ea7beea7f141a9be753d21fa4be4f",
+   "bytes": 409969,
+   "file": "cuad/cuad-008.pdf"
+  },
+  {
+   "id": "cuad-009",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement.pdf",
+   "split": "dev",
+   "sha256": "dba376bec8ed2e068df7609343b413005e2c0facb23ac2d3ed993d23c784ad9c",
+   "bytes": 213838,
+   "file": "cuad/cuad-009.pdf"
+  },
+  {
+   "id": "cuad-010",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Collaboration/BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "288276e927b2841d09459a337ffb9d107865ec3f040e20864845deb5238addc7",
+   "bytes": 443021,
+   "file": "cuad/cuad-010.pdf"
+  },
+  {
+   "id": "cuad-011",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement.pdf",
+   "split": "dev",
+   "sha256": "977bfcbd1d0753121cbb7c09284f0542c55a413155c1a743d5e867a4828b1e88",
+   "bytes": 142678,
+   "file": "cuad/cuad-011.pdf"
+  },
+  {
+   "id": "cuad-012",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Distributor/BLACKBOXSTOCKSINC_08_05_2014-EX-10.1-DISTRIBUTOR AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "43cab0d1ffa2e85a560fb1b011d70a550c4e6b7895136ce05540e2f482b9598f",
+   "bytes": 95275,
+   "file": "cuad/cuad-012.pdf"
+  },
+  {
+   "id": "cuad-013",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003-EX-10.13-JOINT VENTURE AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "b8fc19715a6290de9117291da70632eb1c2575453d228c45f63dbfbe58264dfd",
+   "bytes": 47559,
+   "file": "cuad/cuad-013.pdf"
+  },
+  {
+   "id": "cuad-014",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Service/THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "589abac559ba97b6a8688e97e0b324bf6c32a62c4a864f4c4c791520d7f092e9",
+   "bytes": 132401,
+   "file": "cuad/cuad-014.pdf"
+  },
+  {
+   "id": "cuad-015",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Collaboration/MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "cc1844ccd1de23caf9ce14cdcd5886f9e0c67c60111f769864b75f81a324b44a",
+   "bytes": 266151,
+   "file": "cuad/cuad-015.pdf"
+  },
+  {
+   "id": "cuad-016",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement.pdf",
+   "split": "dev",
+   "sha256": "1e23197c52f7df6560111b727fa7d4a56b83a9a520563f77c75149da84baadea",
+   "bytes": 244901,
+   "file": "cuad/cuad-016.pdf"
+  },
+  {
+   "id": "cuad-017",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Collaboration/ALLISONTRANSMISSIONHOLDINGSINC_12_15_2014-EX-99.1-COOPERATION AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "8448d77468a7ac3183ce5d9b6986ed563e273fbfbba1d74098de05c893887d2a",
+   "bytes": 139128,
+   "file": "cuad/cuad-017.pdf"
+  },
+  {
+   "id": "cuad-018",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Reseller/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.pdf",
+   "split": "dev",
+   "sha256": "7c8b2686abcb9c1418b46b6c6972ed676272965fb4bedb91a84f4dffa353e14b",
+   "bytes": 219462,
+   "file": "cuad/cuad-018.pdf"
+  },
+  {
+   "id": "cuad-019",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Development/RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement.pdf",
+   "split": "dev",
+   "sha256": "5d01fb18189671a02a1910209a369b02641f6182eeb6b693f708fc53b6cf1b6b",
+   "bytes": 1008546,
+   "file": "cuad/cuad-019.pdf"
+  },
+  {
+   "id": "cuad-020",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Service/ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "03ecee0bc7fe7765c7d74f31f91c43aaeed5fd9bd5791ab2ece37a6f9286098c",
+   "bytes": 115192,
+   "file": "cuad/cuad-020.pdf"
+  },
+  {
+   "id": "cuad-021",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "3953c584128911fc482f27450a7f8d6078cf170605d23ebb14b559a8af5a338e",
+   "bytes": 76346,
+   "file": "cuad/cuad-021.pdf"
+  },
+  {
+   "id": "cuad-022",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "243f65c391281bdd9e1e90b0b81ce6de4f26445b973de114fe72d21b4b58d258",
+   "bytes": 48782,
+   "file": "cuad/cuad-022.pdf"
+  },
+  {
+   "id": "cuad-023",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Development/VgrabCommunicationsInc_20200129_10-K_EX-10.33_11958828_EX-10.33_Development Agreement.pdf",
+   "split": "dev",
+   "sha256": "229133ca6e83839160b83a299627de474d95cace713537c71e23d4359bec108d",
+   "bytes": 279563,
+   "file": "cuad/cuad-023.pdf"
+  },
+  {
+   "id": "cuad-024",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "ac02468941fdcda11199308ac28d7e7c4ffcf3c3e5eaf99b4dff7f3618200460",
+   "bytes": 119848,
+   "file": "cuad/cuad-024.pdf"
+  },
+  {
+   "id": "cuad-025",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Supply/ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "1967e1f1258c254f4dbb340bcc25e64c5f78c6ed907da3681497e7775f145aa7",
+   "bytes": 83089,
+   "file": "cuad/cuad-025.pdf"
+  },
+  {
+   "id": "cuad-026",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Supply/PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "6b17706d2e507b4a315fac2b915eff8e86c76fb22df1e240827d56a8ce465534",
+   "bytes": 189698,
+   "file": "cuad/cuad-026.pdf"
+  },
+  {
+   "id": "cuad-027",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Franchise/JOINTCORP_09_19_2014-EX-10.15-FRANCHISE AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "3b51bf5c09286fcf0de1420d302c6730bc79fb70b05309cc9f4c6f76d533d7ce",
+   "bytes": 395438,
+   "file": "cuad/cuad-027.pdf"
+  },
+  {
+   "id": "cuad-028",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "6e8542a907324fb3b5a0c2fe21f4d29117e48274524c4f9bb467e2ac712f7b13",
+   "bytes": 49112,
+   "file": "cuad/cuad-028.pdf"
+  },
+  {
+   "id": "cuad-029",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Outsourcing/SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "b7968837b8cd9064bf319e31c13a66340c2f6c2d8a77c21ec243fbb3cfda0fd1",
+   "bytes": 49340,
+   "file": "cuad/cuad-029.pdf"
+  },
+  {
+   "id": "cuad-030",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Maintenance/WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement.PDF",
+   "split": "dev",
+   "sha256": "52d38bb604b74c52a7b5a38b60fc70f1edc32f3d53bd06b310b60ff2f4d8e5ab",
+   "bytes": 71425,
+   "file": "cuad/cuad-030.pdf"
+  },
+  {
+   "id": "cuad-031",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement.pdf",
+   "split": "dev",
+   "sha256": "efbc9ae8acbdbba7fb92b6a0c5f561925e08a0e92d6906591b21c39f9935e4aa",
+   "bytes": 47002,
+   "file": "cuad/cuad-031.pdf"
+  },
+  {
+   "id": "cuad-032",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Service/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "2f72ae347a488c464df630f0b45142e96e4ed31fc1ba00280b8a4db79e283354",
+   "bytes": 185324,
+   "file": "cuad/cuad-032.pdf"
+  },
+  {
+   "id": "cuad-033",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement.pdf",
+   "split": "dev",
+   "sha256": "7dfa0206dbcf443dc8334a2b1dcc50a824bf5666a75603b8c63b141aaaceacee",
+   "bytes": 177402,
+   "file": "cuad/cuad-033.pdf"
+  },
+  {
+   "id": "cuad-034",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Hosting/REGANHOLDINGCORP_03_31_2008-EX-10-LICENSE AND HOSTING AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "ff5d0005e19d6ad0a813165968c7999ca06257a6b57d4a9c3e2461480287b170",
+   "bytes": 157149,
+   "file": "cuad/cuad-034.pdf"
+  },
+  {
+   "id": "cuad-035",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement.pdf",
+   "split": "dev",
+   "sha256": "aa8c8ef413e2d702b75f395defe090d8320b087393904e8ab53c721d7d4751c3",
+   "bytes": 80849,
+   "file": "cuad/cuad-035.pdf"
+  },
+  {
+   "id": "cuad-036",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "8331ab87db128e5c226228bd167c25c4f155d786953246cdc719f75279d25c3d",
+   "bytes": 29212,
+   "file": "cuad/cuad-036.pdf"
+  },
+  {
+   "id": "cuad-037",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ROCKYMOUNTAINCHOCOLATEFACTORY,INC_12_23_2019-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "bfd49cc61d2d91123cc3ca86b6e5577ff648c9943e9d77f904c999b9896c16cf",
+   "bytes": 250949,
+   "file": "cuad/cuad-037.pdf"
+  },
+  {
+   "id": "cuad-038",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Transportation/ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.pdf",
+   "split": "dev",
+   "sha256": "c280c948ce15d74b8134cf46657e00b0ceb89b73bde55e66004f3ac6becf04fe",
+   "bytes": 114963,
+   "file": "cuad/cuad-038.pdf"
+  },
+  {
+   "id": "cuad-039",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/ONEMAINHOLDINGS,INC_02_20_2020-EX-99.D-JOINT FILING AGREEMENT.PDF",
+   "split": "dev",
+   "sha256": "22fb54fbba2ee54534ab6ef7428ca13f523764ff10eaffbb1e0f79a60e1e6bee",
+   "bytes": 80622,
+   "file": "cuad/cuad-039.pdf"
+  },
+  {
+   "id": "cuad-040",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement.pdf",
+   "split": "test",
+   "sha256": "bdb7d1532a642920cd915516243718bfbcf6c436248902c58b97c4cc005b317d",
+   "bytes": 217908,
+   "file": "cuad/cuad-040.pdf"
+  },
+  {
+   "id": "cuad-041",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/SONUSCORP_03_12_1997-EX-10.11-SPONSORSHIP AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "fbe7f9349304b2ecff1463adea019f000538ea7b1057d1ddd5e39e7f23ce6b4e",
+   "bytes": 67859,
+   "file": "cuad/cuad-041.pdf"
+  },
+  {
+   "id": "cuad-042",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Outsourcing/ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement.pdf",
+   "split": "test",
+   "sha256": "efdc607a19a80f5dd4d5a385baf876a08c5e51fdbaa08bc8332f16c422d4ae7e",
+   "bytes": 322773,
+   "file": "cuad/cuad-042.pdf"
+  },
+  {
+   "id": "cuad-043",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Supply/SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "664231d429358c81c9a6cfd78b46c0566d990a37aaa77eafd9ef92a5224554ea",
+   "bytes": 203145,
+   "file": "cuad/cuad-043.pdf"
+  },
+  {
+   "id": "cuad-044",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Collaboration/IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business.PDF",
+   "split": "test",
+   "sha256": "c1336673650746e71e23482b54c47570062dad1f5b04c6f469ba9648197ffdab",
+   "bytes": 189924,
+   "file": "cuad/cuad-044.pdf"
+  },
+  {
+   "id": "cuad-045",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Franchise/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1.pdf",
+   "split": "test",
+   "sha256": "74c17bbd0db5536cf09e6eb2826f765954d4e1624f93448245d28e0bc36cc552",
+   "bytes": 373486,
+   "file": "cuad/cuad-045.pdf"
+  },
+  {
+   "id": "cuad-046",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/IP/ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement.pdf",
+   "split": "test",
+   "sha256": "23756d11a458640e4183b8b52f63ddfb2dee8e0eef071365a275e9374c88c4b8",
+   "bytes": 616962,
+   "file": "cuad/cuad-046.pdf"
+  },
+  {
+   "id": "cuad-047",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement.pdf",
+   "split": "test",
+   "sha256": "7338829142b4005fa66bc899505d56e6ce46ab8e5ccde9fa69a5e2a9cfcb1452",
+   "bytes": 346013,
+   "file": "cuad/cuad-047.pdf"
+  },
+  {
+   "id": "cuad-048",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Hosting/BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "2b1e9c4026b69aa324d01e9d2b6ea0ad752362129e03ee205b5ef8524bb89021",
+   "bytes": 89129,
+   "file": "cuad/cuad-048.pdf"
+  },
+  {
+   "id": "cuad-049",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement.pdf",
+   "split": "test",
+   "sha256": "5ff941d3f3f1b098af57818d5b78fb6226a9f2abe6e910f6e22cdaab95a4f3bd",
+   "bytes": 134300,
+   "file": "cuad/cuad-049.pdf"
+  },
+  {
+   "id": "cuad-050",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "458e56739492284bf02e73db4c583b9072ceda43697a5a977267a3e896f2d359",
+   "bytes": 99997,
+   "file": "cuad/cuad-050.pdf"
+  },
+  {
+   "id": "cuad-051",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Outsourcing/BNLFINANCIALCORP_03_30_2007-EX-10.8-OUTSOURCING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "906cb15e60f4796fcaee54112956397cd7a06975b14659381e17f6e88d0d3743",
+   "bytes": 142954,
+   "file": "cuad/cuad-051.pdf"
+  },
+  {
+   "id": "cuad-052",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ADAPTIMMUNETHERAPEUTICSPLC_04_06_2017-EX-10.11-STRATEGIC ALLIANCE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "bc0bdf47b21782291c39cbf9f021a7c6d3b83d4995b315a11c66bcfc134ba0f6",
+   "bytes": 376266,
+   "file": "cuad/cuad-052.pdf"
+  },
+  {
+   "id": "cuad-053",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Development/Microgenics Corporation - Collaborative Development and Commercialization Agreement.PDF",
+   "split": "test",
+   "sha256": "fe2b71211dd6c1602aec36fadd7bc47b17398625d198c531c4d30cb24e79102a",
+   "bytes": 496023,
+   "file": "cuad/cuad-053.pdf"
+  },
+  {
+   "id": "cuad-054",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Consulting Agreements/GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "05767afd3d302ea306796fdbf6feb95ad2bd676be1dfcfdebe6bc32f1159f68a",
+   "bytes": 112314,
+   "file": "cuad/cuad-054.pdf"
+  },
+  {
+   "id": "cuad-055",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Distributor/VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "f029ec35488be014041a7becf3d21500ae788ddd6e1b711a3bba0d62d21319b6",
+   "bytes": 83778,
+   "file": "cuad/cuad-055.pdf"
+  },
+  {
+   "id": "cuad-056",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/NATIONALPROCESSINGINC_07_18_1996-EX-10.4-SPONSORSHIP AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "59dd8c67733c0d9113c9beada57d3ad982b1d21bf29613e889923992020b9b61",
+   "bytes": 66891,
+   "file": "cuad/cuad-056.pdf"
+  },
+  {
+   "id": "cuad-057",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "74ca0a03696eb48b23752771badc1067068826a011fab1a8605e846e8b8bd62e",
+   "bytes": 90813,
+   "file": "cuad/cuad-057.pdf"
+  },
+  {
+   "id": "cuad-058",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "4735c26eb0f947a1546285df5f8f465b408f5b93214aa884f7318f3ef7e91796",
+   "bytes": 125139,
+   "file": "cuad/cuad-058.pdf"
+  },
+  {
+   "id": "cuad-059",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Hosting/BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "11b9608b1887cf113da444e6b515789088d35160f37ac7f53be7830221a7e0fa",
+   "bytes": 67334,
+   "file": "cuad/cuad-059.pdf"
+  },
+  {
+   "id": "cuad-060",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Collaboration/TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "0195d2da7edf77e64a3e5644162bc6fabcdcfacacffb044d0a9299124779240f",
+   "bytes": 103771,
+   "file": "cuad/cuad-060.pdf"
+  },
+  {
+   "id": "cuad-061",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Consulting Agreements/SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "09e74a8f5e3e9a23f50b94a1844b2baebd3c381119dd0e849d2b1ca6c389002d",
+   "bytes": 94914,
+   "file": "cuad/cuad-061.pdf"
+  },
+  {
+   "id": "cuad-062",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Hosting/HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1).pdf",
+   "split": "test",
+   "sha256": "a55ca7b2dca2d31487beb2e8022a49449a8f637a5e2c5933441e768e80546a80",
+   "bytes": 164793,
+   "file": "cuad/cuad-062.pdf"
+  },
+  {
+   "id": "cuad-063",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Franchise/BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "5418839d90e0d2b924e9dbfa71a2a61382527226af7f82469f797c7e9fd1586b",
+   "bytes": 171289,
+   "file": "cuad/cuad-063.pdf"
+  },
+  {
+   "id": "cuad-064",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Reseller/MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum.PDF",
+   "split": "test",
+   "sha256": "400507f8a717ee846d4e0259d9a58c716181e8e8c536af9b9e8c78a1bcfcafd4",
+   "bytes": 72191,
+   "file": "cuad/cuad-064.pdf"
+  },
+  {
+   "id": "cuad-065",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "acb7c29dd7617cb1bd5b9c019f59cc3362fad4a5d7e320b8db2707b32069af62",
+   "bytes": 168981,
+   "file": "cuad/cuad-065.pdf"
+  },
+  {
+   "id": "cuad-066",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Non_Compete_Non_Solicit/WESTERN COPPER - NON-COMPETITION AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "1202f2c9c7a75be824eda312cd8ab2248e85a76717b279815ba04c0fd70799f5",
+   "bytes": 3683550,
+   "file": "cuad/cuad-066.pdf"
+  },
+  {
+   "id": "cuad-067",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/COOLTECHNOLOGIES,INC_10_25_2017-EX-10.71-Strategic Alliance Agreement.PDF",
+   "split": "test",
+   "sha256": "29430de07c93623cb6ebae2f403bb70a0c59723806534e45ce246ab62c1aef64",
+   "bytes": 99586,
+   "file": "cuad/cuad-067.pdf"
+  },
+  {
+   "id": "cuad-068",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/WatchitMediaInc_20061201_8-K_EX-10.1_4148672_EX-10.1_Content License Agreement.pdf",
+   "split": "test",
+   "sha256": "ec3cb37d46718332f2ac10987aa025a9824c80e6123d8101b83eb8df16470fb7",
+   "bytes": 94762,
+   "file": "cuad/cuad-068.pdf"
+  },
+  {
+   "id": "cuad-069",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "9897f2736e7876d5442bff234efde414c40e9918265627d6fc42ed7bb12d8d71",
+   "bytes": 126379,
+   "file": "cuad/cuad-069.pdf"
+  },
+  {
+   "id": "cuad-070",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Transportation/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.pdf",
+   "split": "test",
+   "sha256": "2a5f3c4f00225f134976c2ca5a5a1923bb02a679a772a942792c45c77f978047",
+   "bytes": 233296,
+   "file": "cuad/cuad-070.pdf"
+  },
+  {
+   "id": "cuad-071",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement.pdf",
+   "split": "test",
+   "sha256": "3a391f81dec6f60c221441eec53d75e64cf41280dfece471548c5fc16f283600",
+   "bytes": 151711,
+   "file": "cuad/cuad-071.pdf"
+  },
+  {
+   "id": "cuad-072",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Promotion/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "441259654d79dbb6d805c7b9204abd80757925368d18ebe9d81b1a976e58dc89",
+   "bytes": 306155,
+   "file": "cuad/cuad-072.pdf"
+  },
+  {
+   "id": "cuad-073",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Hosting/BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "8f6f507b7b33b05baff66eaeebffc08231813997e1da7e3ef55b0671ef405b26",
+   "bytes": 48233,
+   "file": "cuad/cuad-073.pdf"
+  },
+  {
+   "id": "cuad-074",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement.PDF",
+   "split": "test",
+   "sha256": "3d9de6a41f8296b2231c96dde1d3c0e7af0bdad8b06688a23ab47e233a775d3f",
+   "bytes": 103419,
+   "file": "cuad/cuad-074.pdf"
+  },
+  {
+   "id": "cuad-075",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Hosting/QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement.pdf",
+   "split": "test",
+   "sha256": "d2538508941599f64bd7831cf89d74a8bfc55bd4c3bd43022337ead91c5ac381",
+   "bytes": 430391,
+   "file": "cuad/cuad-075.pdf"
+  },
+  {
+   "id": "cuad-076",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "19261792b18536bcda2bc729f8fa7b82b5087bf0c692fc42ede6b27ae687ed71",
+   "bytes": 243673,
+   "file": "cuad/cuad-076.pdf"
+  },
+  {
+   "id": "cuad-077",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Distributor/ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "a48ecf5bb19171e93f0c32719389cf02826165e8942f5edc62b08ba85ba2e053",
+   "bytes": 117438,
+   "file": "cuad/cuad-077.pdf"
+  },
+  {
+   "id": "cuad-078",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/TheglobeComInc_19990503_S-1A_EX-10.20_5416126_EX-10.20_Co-Branding Agreement.pdf",
+   "split": "test",
+   "sha256": "58b06c0c4f20d0426405b18c8a8b69c31c411219a7f8f762cf4276752e985917",
+   "bytes": 174829,
+   "file": "cuad/cuad-078.pdf"
+  },
+  {
+   "id": "cuad-079",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement.pdf",
+   "split": "test",
+   "sha256": "72f393359cb96a1a7d5048b026cb4e17aa5e65a47454f407f3652a50d4538383",
+   "bytes": 176956,
+   "file": "cuad/cuad-079.pdf"
+  },
+  {
+   "id": "cuad-080",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/AFSALABANCORPINC_08_01_1996-EX-1.1-AGENCY AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "0ba2cdfa65de559fbce607c14d8d56c7cc46a5fd61f10a3b30b08e426505a7f1",
+   "bytes": 132641,
+   "file": "cuad/cuad-080.pdf"
+  },
+  {
+   "id": "cuad-081",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Maintenance/NETZEEINC_11_14_2002-EX-10.3-MAINTENANCE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "eaf48d5a5ce3284e47cfe34351dd39a6ed874cc4ada28a859e9413440ea63a0f",
+   "bytes": 41044,
+   "file": "cuad/cuad-081.pdf"
+  },
+  {
+   "id": "cuad-082",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Hosting/PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement.pdf",
+   "split": "test",
+   "sha256": "72031417b50f6e52fef4056c57923b08f6d643413b5770a838aa9069a717aa47",
+   "bytes": 278128,
+   "file": "cuad/cuad-082.pdf"
+  },
+  {
+   "id": "cuad-083",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement.PDF",
+   "split": "test",
+   "sha256": "e2eccc20f6ccaba7f1c726fce35c43ff56f131d8b5192accbbee125391af8187",
+   "bytes": 101201,
+   "file": "cuad/cuad-083.pdf"
+  },
+  {
+   "id": "cuad-084",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Apollo Endosurgery - Manufacturing and Supply Agreement.PDF",
+   "split": "test",
+   "sha256": "5a9777b1089b4890fafb88ef6337b01dccb4598aa81dc289e36f691a9a429e33",
+   "bytes": 200280,
+   "file": "cuad/cuad-084.pdf"
+  },
+  {
+   "id": "cuad-085",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Collaboration/CHINARECYCLINGENERGYCORP_11_14_2013-EX-10.6-Cooperation Agreement.PDF",
+   "split": "test",
+   "sha256": "621d96bbd88dece8b8f304ffd7d704dd6df3f61f917194fc7955034986bc48c6",
+   "bytes": 118417,
+   "file": "cuad/cuad-085.pdf"
+  },
+  {
+   "id": "cuad-086",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Collaboration/HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "e18f3010b7df2b9e14692a8c4293e197aadb457455b87ef418c0035b402fa1a3",
+   "bytes": 141479,
+   "file": "cuad/cuad-086.pdf"
+  },
+  {
+   "id": "cuad-087",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "81b551a35403d0cb91ec53432619c4acb73f903b1a43ccf6f428c7def51e7a8e",
+   "bytes": 115310,
+   "file": "cuad/cuad-087.pdf"
+  },
+  {
+   "id": "cuad-088",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Service/WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "f4631f848900a68114c2d0e44e0b7fded4dbdc53e07af5d85a84466bf8d963ec",
+   "bytes": 231644,
+   "file": "cuad/cuad-088.pdf"
+  },
+  {
+   "id": "cuad-089",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "46f238cd6392fe8f0733c5b286d7c6db2d146c20affc68c91476f0c2360e6951",
+   "bytes": 58829,
+   "file": "cuad/cuad-089.pdf"
+  },
+  {
+   "id": "cuad-090",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "bc01d76828dcb07091729f25a769c379c80a28384874096df6bff985aeaf3ddc",
+   "bytes": 51840,
+   "file": "cuad/cuad-090.pdf"
+  },
+  {
+   "id": "cuad-091",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Development/HfEnterprisesInc_20191223_S-1_EX-10.22_11931299_EX-10.22_Development Agreement.pdf",
+   "split": "test",
+   "sha256": "fe5975d251730c1803ef04efc96aacacb68f44f6ebb3a27b6eaa3ceaa007f378",
+   "bytes": 161978,
+   "file": "cuad/cuad-091.pdf"
+  },
+  {
+   "id": "cuad-092",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Hosting/AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "8e1c9cd20e20f9ece03dd4f83414189f63b42e1275b93a256f18195857fcb916",
+   "bytes": 56129,
+   "file": "cuad/cuad-092.pdf"
+  },
+  {
+   "id": "cuad-093",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Collaboration/XENCORINC_10_25_2013-EX-10.24-COLLABORATION AGREEMENT (3).PDF",
+   "split": "test",
+   "sha256": "10172f8495c5b012a66ddb118df6db1877c3db55de9a62529e88f90fcdf644bc",
+   "bytes": 379187,
+   "file": "cuad/cuad-093.pdf"
+  },
+  {
+   "id": "cuad-094",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Transportation/ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "821a9074460bacd20b31aa700776fb764f858801abf7961a06c6ac66f19c459f",
+   "bytes": 59006,
+   "file": "cuad/cuad-094.pdf"
+  },
+  {
+   "id": "cuad-095",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Promotion/CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "1c0c1c6d00341a428f17135abc1491efac98322d3d03d73c0ad5cbc6df9d45a0",
+   "bytes": 58860,
+   "file": "cuad/cuad-095.pdf"
+  },
+  {
+   "id": "cuad-096",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.pdf",
+   "split": "test",
+   "sha256": "79d7376a8d3961ab2e72632a919735da62e4bdc1d30aaf573ed24479980b7611",
+   "bytes": 278409,
+   "file": "cuad/cuad-096.pdf"
+  },
+  {
+   "id": "cuad-097",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement.pdf",
+   "split": "test",
+   "sha256": "e7470bbb08750b163ef63a5b4744148c859efa21eec0ef2259e8fb755e197b60",
+   "bytes": 91341,
+   "file": "cuad/cuad-097.pdf"
+  },
+  {
+   "id": "cuad-098",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Distributor/OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "559f7dd07b6203fad3e4b7802bf0354a8f0bbb203c6451aa0ae703dc49e40b69",
+   "bytes": 48040,
+   "file": "cuad/cuad-098.pdf"
+  },
+  {
+   "id": "cuad-099",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement.pdf",
+   "split": "test",
+   "sha256": "d6aba43776b90b56b87ac7b2f5f30a943263688e282d3848f1463681b6d97240",
+   "bytes": 147152,
+   "file": "cuad/cuad-099.pdf"
+  },
+  {
+   "id": "cuad-100",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "4be49e32de7d92bf920ccc43e0856f461d1cc6aefb32a0f80f69b3c62757053b",
+   "bytes": 62699,
+   "file": "cuad/cuad-100.pdf"
+  },
+  {
+   "id": "cuad-101",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "5f2e883c0b2ae1134a0623eb001ae6ee00197709c61bd735fbcccd291e6fff69",
+   "bytes": 130071,
+   "file": "cuad/cuad-101.pdf"
+  },
+  {
+   "id": "cuad-102",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/PharmagenInc_20120803_8-KA_EX-10.1_7693204_EX-10.1_Endorsement Agreement.pdf",
+   "split": "test",
+   "sha256": "50f950a16f758f29547f6e47701ad931d3062c15fef1fe03255476f5fbe9db04",
+   "bytes": 76808,
+   "file": "cuad/cuad-102.pdf"
+  },
+  {
+   "id": "cuad-103",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "9761145d563ef18fdda5338cd3f8439e9a78f2cd21c618d0c62705739ee366e3",
+   "bytes": 76268,
+   "file": "cuad/cuad-103.pdf"
+  },
+  {
+   "id": "cuad-104",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/TEARDROPGOLFCO_10_23_1996-EX-10.12-ENDORSEMENT AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "f4647439c5736442cac008c549a2aeae0751446ea2ce385b8fe005b4448ac3e3",
+   "bytes": 61998,
+   "file": "cuad/cuad-104.pdf"
+  },
+  {
+   "id": "cuad-105",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Service/OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement.PDF",
+   "split": "test",
+   "sha256": "a3b5c06107ba5bf2899186e2102ba5e19924602d1898da864712539eb3331528",
+   "bytes": 154631,
+   "file": "cuad/cuad-105.pdf"
+  },
+  {
+   "id": "cuad-106",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "309e83921f5899a2bd05238c05c67b120254b03f360fb5143abcd98e53dbbb14",
+   "bytes": 86737,
+   "file": "cuad/cuad-106.pdf"
+  },
+  {
+   "id": "cuad-107",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Supply/BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement.PDF",
+   "split": "test",
+   "sha256": "021e17a484f3bd2d6025c3c8f072bfb7bcd2759da361231c661f2eab52af6aa0",
+   "bytes": 317952,
+   "file": "cuad/cuad-107.pdf"
+  },
+  {
+   "id": "cuad-108",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Promotion/DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.pdf",
+   "split": "test",
+   "sha256": "d54efd8362343a72cedc73f0430bdb2568cc33d46ab7edfab8823ecc81a71bf0",
+   "bytes": 381686,
+   "file": "cuad/cuad-108.pdf"
+  },
+  {
+   "id": "cuad-109",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Distributor/HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "5588f3c98f929d0e8399d33fe66cef2526cefd657aaa5c9dc2b4fd97a3a3e2c4",
+   "bytes": 74135,
+   "file": "cuad/cuad-109.pdf"
+  },
+  {
+   "id": "cuad-110",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/LeadersonlineInc_20000427_S-1A_EX-10.8_4991089_EX-10.8_Co-Branding Agreement.pdf",
+   "split": "test",
+   "sha256": "cb7f0dfabfb52ae5af33ddbd0bc5628cb2df37ad83c467d620c5ea2c1cf78db3",
+   "bytes": 138074,
+   "file": "cuad/cuad-110.pdf"
+  },
+  {
+   "id": "cuad-111",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Promotion/IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "8b812e3f10ff0e00a5ed297ae4091cab6caf95bc494390f77bda53b272030f53",
+   "bytes": 801907,
+   "file": "cuad/cuad-111.pdf"
+  },
+  {
+   "id": "cuad-112",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Distributor/FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement.pdf",
+   "split": "test",
+   "sha256": "692444f7ad492a7a15297115d7af9b44412d616570f4df9c72243895a8f7df93",
+   "bytes": 168013,
+   "file": "cuad/cuad-112.pdf"
+  },
+  {
+   "id": "cuad-113",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "7ce2c3beb03ac5ef977cb9b40a7af66b4fc17cb56fbeeb83e4aea3416f4f121d",
+   "bytes": 150277,
+   "file": "cuad/cuad-113.pdf"
+  },
+  {
+   "id": "cuad-114",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Sponsorship/GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "ea826133078a898d56c4769712d450f37acc60e4201ab9a0ffc175d5f895c3f7",
+   "bytes": 44454,
+   "file": "cuad/cuad-114.pdf"
+  },
+  {
+   "id": "cuad-115",
+   "member": "CUAD_v1/full_contract_pdf/Part_II/Sponsorship/HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "a319c438c2bc047c63eccb4ad8c2100bf06be21c7515ec2e6959044a41caca1b",
+   "bytes": 65187,
+   "file": "cuad/cuad-115.pdf"
+  },
+  {
+   "id": "cuad-116",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "167640dfc4542abb518058e1a52ae5238f56abc5073d7d10ba6940152f688768",
+   "bytes": 439391,
+   "file": "cuad/cuad-116.pdf"
+  },
+  {
+   "id": "cuad-117",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Franchise/INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "9f0bd160801278dde2dd342a8416d158eaf86a7c74b059a737bee973c5e38861",
+   "bytes": 144849,
+   "file": "cuad/cuad-117.pdf"
+  },
+  {
+   "id": "cuad-118",
+   "member": "CUAD_v1/full_contract_pdf/Part_III/Transportation/MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "220221db2436db0cf6967e9fe107ee41b73c0902031516a8591865d21477c563",
+   "bytes": 91115,
+   "file": "cuad/cuad-118.pdf"
+  },
+  {
+   "id": "cuad-119",
+   "member": "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT.PDF",
+   "split": "test",
+   "sha256": "3e9f158f9a680674e7b755d8113651450e25e83402fa84dad986e3d4a460276c",
+   "bytes": 158310,
+   "file": "cuad/cuad-119.pdf"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "name": "samples",
+ "title": "DocuLens samples",
+ "category": "own_synthetic",
+ "licence": "Part of this repository",
+ "licence_url": "",
+ "home": "samples/generate.py",
+ "citation": "",
+ "selected_on": "2026-12-31",
+ "files": [
+  {
+   "id": "claim-form-scan",
+   "split": "dev",
+   "sha256": "3db8cc0d0bda4c7132f21064c3ee2b5626b1c478d06b32d7e3e65513416246cb",
+   "bytes": 877947,
+   "file": "samples/claim-form-scan.pdf"
+  },
+  {
+   "id": "consulting-services-agreement",
+   "split": "dev",
+   "sha256": "07d12ad9cb7fde89f7bae43f0d97ff15aa120bd9f4f23ba67bbbafc2d84712b8",
+   "bytes": 4397,
+   "file": "samples/consulting-services-agreement.pdf"
+  },
+  {
+   "id": "facture-atelier-corbeau",
+   "split": "dev",
+   "sha256": "01dc386f697cd9d1b1040b81aefe93c5bad616f292ce9b08d17ac31440cc030b",
+   "bytes": 3050,
+   "file": "samples/facture-atelier-corbeau.pdf"
+  },
+  {
+   "id": "invoice-al-waha",
+   "split": "dev",
+   "sha256": "1b194e0f06b4014a9c1f933f16e868a838a5d31d0e51ac27eee30a013221be65",
+   "bytes": 2445642,
+   "file": "samples/invoice-al-waha.tiff"
+  },
+  {
+   "id": "invoice-halden-pryce",
+   "split": "dev",
+   "sha256": "0639aaf3d73abcf3ed0f7933699e87afe0e905c6f4c55821804d3cd10c7c7356",
+   "bytes": 2992,
+   "file": "samples/invoice-halden-pryce.pdf"
+  },
+  {
+   "id": "invoice-tessellate-7731",
+   "split": "dev",
+   "sha256": "dc3de41a6da99f97a7eeacf22811ab5c5fa0d7d96f84d795dc4e5507a50500d3",
+   "bytes": 2384,
+   "file": "samples/invoice-tessellate-7731.pdf"
+  },
+  {
+   "id": "purchase-order-88213",
+   "split": "dev",
+   "sha256": "5e11fef2edd981e9f345ee1a89601ae91a587400f9f3fe425bcb7c2d6b1459d4",
+   "bytes": 3076,
+   "file": "samples/purchase-order-88213.pdf"
+  },
+  {
+   "id": "receipt-cafe-marlowe",
+   "split": "dev",
+   "sha256": "5f90b7f5ad3eb2c3ad462d8480a401ff7063a0ff3843bf030470b69d12a40d7f",
+   "bytes": 1449683,
+   "file": "samples/receipt-cafe-marlowe.png"
+  }
+ ]
+}

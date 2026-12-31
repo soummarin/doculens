@@ -1,0 +1,100 @@
+{
+  "file": "invoice-halden-pryce.pdf",
+  "document_type": "invoice",
+  "language": "en",
+  "pages": 1,
+  "provenance": "Written by hand from the text that samples/generate.py prints on the document. Fictional.",
+  "fields": {
+    "invoice_number": {
+      "value": "HP-20418",
+      "raw": "HP-20418",
+      "page": 1,
+      "evidence": "Invoice number: HP-20418"
+    },
+    "invoice_date": {
+      "value": "2026-03-04",
+      "raw": "March 4, 2026",
+      "page": 1,
+      "evidence": "Invoice date: March 4, 2026"
+    },
+    "due_date": {
+      "value": "2026-04-03",
+      "raw": "April 3, 2026",
+      "page": 1,
+      "evidence": "Due date: April 3, 2026"
+    },
+    "payment_terms": {
+      "value": "Net 30",
+      "raw": "Net 30",
+      "page": 1,
+      "evidence": "Payment terms: Net 30"
+    },
+    "payment_status": {
+      "value": null,
+      "raw": null,
+      "page": null,
+      "evidence": null
+    },
+    "vendor_name": {
+      "value": "Halden & Pryce Stationers LLC",
+      "raw": "Halden & Pryce Stationers LLC",
+      "page": 1,
+      "evidence": null
+    },
+    "tax_id": {
+      "value": "84-5550173",
+      "raw": "84-5550173",
+      "page": 1,
+      "evidence": "Tax ID: 84-5550173"
+    },
+    "customer_name": {
+      "value": "Lumen Ridge Consulting",
+      "raw": "Lumen Ridge Consulting",
+      "page": 1,
+      "evidence": "Bill to Lumen Ridge Consulting"
+    },
+    "currency": {
+      "value": "USD",
+      "raw": "$",
+      "page": 1,
+      "evidence": null
+    },
+    "subtotal": {
+      "value": 1451.6,
+      "raw": "$1,451.60",
+      "page": 1,
+      "evidence": "Subtotal $1,451.60"
+    },
+    "tax_amount": {
+      "value": 119.76,
+      "raw": "$119.76",
+      "page": 1,
+      "evidence": "Sales tax (8.25%) $119.76"
+    },
+    "total_amount": {
+      "value": 1571.36,
+      "raw": "$1,571.36",
+      "page": 1,
+      "evidence": "Total due $1,571.36"
+    },
+    "line_items": {
+      "value": [
+        {
+          "amount": 756.0
+        },
+        {
+          "amount": 250.0
+        },
+        {
+          "amount": 222.0
+        },
+        {
+          "amount": 223.6
+        }
+      ],
+      "raw": "",
+      "page": 1,
+      "evidence": null
+    }
+  }
+}

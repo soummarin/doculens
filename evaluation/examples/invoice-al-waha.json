@@ -1,0 +1,63 @@
+{
+  "file": "invoice-al-waha.tiff",
+  "document_type": "invoice",
+  "language": "ar",
+  "pages": 1,
+  "provenance": "Written by hand from the text that samples/generate.py prints on the document. Fictional.",
+  "fields": {
+    "invoice_number": {
+      "value": "5602",
+      "raw": "5602",
+      "page": 1,
+      "evidence": "رقم الفاتورة: 5602"
+    },
+    "invoice_date": {
+      "value": "2026-03-18",
+      "raw": "18/03/2026",
+      "page": 1,
+      "evidence": "تاريخ الفاتورة: 18/03/2026"
+    },
+    "due_date": {
+      "value": "2026-04-17",
+      "raw": "17/04/2026",
+      "page": 1,
+      "evidence": "تاريخ الاستحقاق: 17/04/2026"
+    },
+    "vendor_name": {
+      "value": "شركة الواحة للتجهيزات المكتبية",
+      "raw": "شركة الواحة للتجهيزات المكتبية",
+      "page": 1,
+      "evidence": null
+    },
+    "customer_name": {
+      "value": "مؤسسة النخيل للاستشارات",
+      "raw": "مؤسسة النخيل للاستشارات",
+      "page": 1,
+      "evidence": "العميل: مؤسسة النخيل للاستشارات"
+    },
+    "currency": {
+      "value": "DZD",
+      "raw": "DZD",
+      "page": 1,
+      "evidence": null
+    },
+    "subtotal": {
+      "value": 84000.0,
+      "raw": "84000.00",
+      "page": 1,
+      "evidence": "المجموع الفرعي: 84000.00"
+    },
+    "tax_amount": {
+      "value": 15960.0,
+      "raw": "15960.00",
+      "page": 1,
+      "evidence": "الضريبة: 15960.00"
+    },
+    "total_amount": {
+      "value": 99960.0,
+      "raw": "99960.00 DZD",
+      "page": 1,
+      "evidence": "المبلغ الإجمالي: 99960.00 DZD"
+    }
+  }
+}

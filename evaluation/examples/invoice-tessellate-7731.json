@@ -1,0 +1,97 @@
+{
+  "file": "invoice-tessellate-7731.pdf",
+  "document_type": "invoice",
+  "language": "en",
+  "pages": 1,
+  "provenance": "Written by hand from the text that samples/generate.py prints on the document. Fictional.",
+  "fields": {
+    "invoice_number": {
+      "value": "7731",
+      "raw": "7731",
+      "page": 1,
+      "evidence": "Invoice No. 7731"
+    },
+    "invoice_date": {
+      "value": "2026-02-09",
+      "raw": "09.02.2026",
+      "page": 1,
+      "evidence": "Date 09.02.2026"
+    },
+    "due_date": {
+      "value": null,
+      "raw": null,
+      "page": null,
+      "evidence": null
+    },
+    "payment_terms": {
+      "value": null,
+      "raw": null,
+      "page": null,
+      "evidence": null
+    },
+    "payment_status": {
+      "value": null,
+      "raw": null,
+      "page": null,
+      "evidence": null
+    },
+    "vendor_name": {
+      "value": "TESSELLATE STUDIO",
+      "raw": "TESSELLATE STUDIO",
+      "page": 1,
+      "evidence": null
+    },
+    "tax_id": {
+      "value": null,
+      "raw": null,
+      "page": null,
+      "evidence": null
+    },
+    "customer_name": {
+      "value": "Brightwater Fabrication Ltd",
+      "raw": "Brightwater Fabrication Ltd",
+      "page": 1,
+      "evidence": "Customer Brightwater Fabrication Ltd"
+    },
+    "currency": {
+      "value": "GBP",
+      "raw": "£",
+      "page": 1,
+      "evidence": null
+    },
+    "subtotal": {
+      "value": 2125.0,
+      "raw": "£2,125.00",
+      "page": 1,
+      "evidence": "Subtotal £2,125.00"
+    },
+    "tax_amount": {
+      "value": 425.0,
+      "raw": "£425.00",
+      "page": 1,
+      "evidence": "VAT @ 20% £425.00"
+    },
+    "total_amount": {
+      "value": 2505.0,
+      "raw": "£2,505.00",
+      "page": 1,
+      "evidence": "TOTAL £2,505.00"
+    },
+    "line_items": {
+      "value": [
+        {
+          "amount": 1170.0
+        },
+        {
+          "amount": 715.0
+        },
+        {
+          "amount": 240.0
+        }
+      ],
+      "raw": "",
+      "page": 1,
+      "evidence": null
+    }
+  }
+}

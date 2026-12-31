@@ -1,0 +1,1272 @@
+{
+ "name": "cord",
+ "title": "CORD v2 (receipt photos, Indonesia)",
+ "category": "real_photo",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "home": "https://github.com/clovaai/cord",
+ "citation": "Park et al. CORD: A Consolidated Receipt Dataset for Post-OCR Parsing. 2019.",
+ "selected_on": "2026-12-31",
+ "files": [
+  {
+   "id": "cord-dev-000",
+   "part": "validation",
+   "row": 0,
+   "split": "dev",
+   "sha256": "7f37fcb4e19438d7afb51d123cb334ea89c2e3e82885bf3c8d1baa407cea4286",
+   "bytes": 71942,
+   "file": "cord/cord-dev-000.jpg"
+  },
+  {
+   "id": "cord-dev-001",
+   "part": "validation",
+   "row": 1,
+   "split": "dev",
+   "sha256": "78cb5287bfd5463b6ba55df4e0d62dc0d0ff3a69bdd25bf2e75295e98ccb0357",
+   "bytes": 177136,
+   "file": "cord/cord-dev-001.jpg"
+  },
+  {
+   "id": "cord-dev-002",
+   "part": "validation",
+   "row": 2,
+   "split": "dev",
+   "sha256": "3d2b7b975a2e0474dd58d358fc27693bcde7e60d61eb79cd84518a521a978d19",
+   "bytes": 25430,
+   "file": "cord/cord-dev-002.jpg"
+  },
+  {
+   "id": "cord-dev-003",
+   "part": "validation",
+   "row": 3,
+   "split": "dev",
+   "sha256": "b928fbfa32d7b79973faf1dbd49e49cd57f7059dfbf3e5e09739371274193a15",
+   "bytes": 666070,
+   "file": "cord/cord-dev-003.jpg"
+  },
+  {
+   "id": "cord-dev-004",
+   "part": "validation",
+   "row": 4,
+   "split": "dev",
+   "sha256": "f14fc7dcce717a8e4b5a6bf110b2347309243cb0f47c51a59198ba4daa2762ce",
+   "bytes": 48055,
+   "file": "cord/cord-dev-004.jpg"
+  },
+  {
+   "id": "cord-dev-005",
+   "part": "validation",
+   "row": 5,
+   "split": "dev",
+   "sha256": "4a684c40dde4cebf2a904ff1ceef0b6898e20fb36888387115ba60a9d1eb0df4",
+   "bytes": 107920,
+   "file": "cord/cord-dev-005.jpg"
+  },
+  {
+   "id": "cord-dev-006",
+   "part": "validation",
+   "row": 6,
+   "split": "dev",
+   "sha256": "e3fdcb10b7ddf48cf31b8cff8cb33972fcd278e7622fac264420b570e3f7ab0c",
+   "bytes": 79566,
+   "file": "cord/cord-dev-006.jpg"
+  },
+  {
+   "id": "cord-dev-007",
+   "part": "validation",
+   "row": 7,
+   "split": "dev",
+   "sha256": "bbfa91c00ea726734272b7be1702dd7ceaa352f7cb3b51090688c3f3d2f1ad81",
+   "bytes": 42265,
+   "file": "cord/cord-dev-007.jpg"
+  },
+  {
+   "id": "cord-dev-008",
+   "part": "validation",
+   "row": 8,
+   "split": "dev",
+   "sha256": "74d50b69ce6bf59c81d86cfc301830ed0e4141c03e933b76651cae2cb82c83c6",
+   "bytes": 85333,
+   "file": "cord/cord-dev-008.jpg"
+  },
+  {
+   "id": "cord-dev-009",
+   "part": "validation",
+   "row": 9,
+   "split": "dev",
+   "sha256": "069d23fac0c4ecea1869184eb3e7be5c064a6cd1c321fc70c5b6bb1da6fbced6",
+   "bytes": 134073,
+   "file": "cord/cord-dev-009.jpg"
+  },
+  {
+   "id": "cord-dev-010",
+   "part": "validation",
+   "row": 10,
+   "split": "dev",
+   "sha256": "39325d9bd63e9520a607d53a31ec39ed5a2f8e51d5aab3bace60310a8e0154f8",
+   "bytes": 119887,
+   "file": "cord/cord-dev-010.jpg"
+  },
+  {
+   "id": "cord-dev-011",
+   "part": "validation",
+   "row": 11,
+   "split": "dev",
+   "sha256": "62e68e214f0586ec76c4c94958303b15fbc0a9061549c953b3a7f3484dcf2e9b",
+   "bytes": 74455,
+   "file": "cord/cord-dev-011.jpg"
+  },
+  {
+   "id": "cord-dev-012",
+   "part": "validation",
+   "row": 12,
+   "split": "dev",
+   "sha256": "cc3c778e0613e038da386c608706aa261fb93b6ba9e60c003d55387d583500be",
+   "bytes": 127606,
+   "file": "cord/cord-dev-012.jpg"
+  },
+  {
+   "id": "cord-dev-013",
+   "part": "validation",
+   "row": 13,
+   "split": "dev",
+   "sha256": "5617d1335aea4a39248663be7b32269240cfe7fb2c58bcee55ae59475ee9165b",
+   "bytes": 129505,
+   "file": "cord/cord-dev-013.jpg"
+  },
+  {
+   "id": "cord-dev-014",
+   "part": "validation",
+   "row": 14,
+   "split": "dev",
+   "sha256": "de28b9e7743a21e95c70c57d890a96f8af35a6324e55cf654410d1619cf7f978",
+   "bytes": 68182,
+   "file": "cord/cord-dev-014.jpg"
+  },
+  {
+   "id": "cord-dev-015",
+   "part": "validation",
+   "row": 15,
+   "split": "dev",
+   "sha256": "71f2e702415bb817e03562f528f73ce915c96b0603f9f9c009ab5a62e9f28fcb",
+   "bytes": 144414,
+   "file": "cord/cord-dev-015.jpg"
+  },
+  {
+   "id": "cord-dev-016",
+   "part": "validation",
+   "row": 16,
+   "split": "dev",
+   "sha256": "993d945cf5b5a0539aa121db46c1776c23fa7c53934b0cdeb2c70d13e4fb479a",
+   "bytes": 443197,
+   "file": "cord/cord-dev-016.jpg"
+  },
+  {
+   "id": "cord-dev-017",
+   "part": "validation",
+   "row": 17,
+   "split": "dev",
+   "sha256": "ca0ca3104a6bd6963dad19638f19f246fb0703762f53f5a1b533b8af82178e26",
+   "bytes": 116149,
+   "file": "cord/cord-dev-017.jpg"
+  },
+  {
+   "id": "cord-dev-018",
+   "part": "validation",
+   "row": 18,
+   "split": "dev",
+   "sha256": "87dff15f283ac7fa816db5c0d8e3926d6b3f6440eb6c96e4b262d1f80564ee9f",
+   "bytes": 31266,
+   "file": "cord/cord-dev-018.jpg"
+  },
+  {
+   "id": "cord-dev-019",
+   "part": "validation",
+   "row": 19,
+   "split": "dev",
+   "sha256": "d36421416b89e99884b6dc22829251b8b1e84f9532a0509e93caca449c7b3a05",
+   "bytes": 75007,
+   "file": "cord/cord-dev-019.jpg"
+  },
+  {
+   "id": "cord-dev-020",
+   "part": "validation",
+   "row": 20,
+   "split": "dev",
+   "sha256": "466bf14468bd665f4d64a52f9800a57412711f71fe9c4d8b8c18d8b8eed23e5b",
+   "bytes": 426893,
+   "file": "cord/cord-dev-020.jpg"
+  },
+  {
+   "id": "cord-dev-021",
+   "part": "validation",
+   "row": 21,
+   "split": "dev",
+   "sha256": "183591d0ed1490037087420a2d3a0a79fba56235010a6429f4eb7dd2daae781c",
+   "bytes": 101827,
+   "file": "cord/cord-dev-021.jpg"
+  },
+  {
+   "id": "cord-dev-022",
+   "part": "validation",
+   "row": 22,
+   "split": "dev",
+   "sha256": "5d02050bc18246ecb204c359f54d261dcb68d33a01bdb786114f68eee83e2293",
+   "bytes": 39029,
+   "file": "cord/cord-dev-022.jpg"
+  },
+  {
+   "id": "cord-dev-023",
+   "part": "validation",
+   "row": 23,
+   "split": "dev",
+   "sha256": "aadeef344db7dae9c53685a8e679fd29f7d4d268ba76cab9620fe9de87ab3cf4",
+   "bytes": 52880,
+   "file": "cord/cord-dev-023.jpg"
+  },
+  {
+   "id": "cord-dev-024",
+   "part": "validation",
+   "row": 24,
+   "split": "dev",
+   "sha256": "d54a5ed7ec0231c85ed2fed7ff08682f2d42653786e43fa8bd66d71b1d59a546",
+   "bytes": 149408,
+   "file": "cord/cord-dev-024.jpg"
+  },
+  {
+   "id": "cord-dev-025",
+   "part": "validation",
+   "row": 25,
+   "split": "dev",
+   "sha256": "5873d51e76d65e9a06a7a63e4ced2c7b7545605922bf2fe956cb0f26e161ba1e",
+   "bytes": 536400,
+   "file": "cord/cord-dev-025.jpg"
+  },
+  {
+   "id": "cord-dev-026",
+   "part": "validation",
+   "row": 26,
+   "split": "dev",
+   "sha256": "c510c61b2ce69a085146206cdfa9d1d8b0705b39b731389db48cd5656fc5fd4e",
+   "bytes": 160460,
+   "file": "cord/cord-dev-026.jpg"
+  },
+  {
+   "id": "cord-dev-027",
+   "part": "validation",
+   "row": 27,
+   "split": "dev",
+   "sha256": "3372897f457f0ae0b81a014145a9b7cc8d46acd81a43e6f4ff777efaf8f0fefb",
+   "bytes": 690515,
+   "file": "cord/cord-dev-027.jpg"
+  },
+  {
+   "id": "cord-dev-028",
+   "part": "validation",
+   "row": 28,
+   "split": "dev",
+   "sha256": "e056dfb50065f0cc008a868c35081019be9a4befa6f789c9b1f5700bfd559ebb",
+   "bytes": 130467,
+   "file": "cord/cord-dev-028.jpg"
+  },
+  {
+   "id": "cord-dev-029",
+   "part": "validation",
+   "row": 29,
+   "split": "dev",
+   "sha256": "2888f520e33408b3976201ab0c3f176ba1a2b7ccf55fc884c4147f7f133d5942",
+   "bytes": 47550,
+   "file": "cord/cord-dev-029.jpg"
+  },
+  {
+   "id": "cord-dev-030",
+   "part": "validation",
+   "row": 30,
+   "split": "dev",
+   "sha256": "6e6ac01f89841c7b41362ebcf10015089dbaad10e97ccab5ba4a49a0b2cdcdae",
+   "bytes": 608033,
+   "file": "cord/cord-dev-030.jpg"
+  },
+  {
+   "id": "cord-dev-031",
+   "part": "validation",
+   "row": 31,
+   "split": "dev",
+   "sha256": "2298cb5bea9a1b77e3e91639d4e65b5477f4ff7c39026c7f2cbe892ef774497f",
+   "bytes": 66814,
+   "file": "cord/cord-dev-031.jpg"
+  },
+  {
+   "id": "cord-dev-032",
+   "part": "validation",
+   "row": 32,
+   "split": "dev",
+   "sha256": "db9ca8ad03b1538efbced60100e617f07cdb3680747a32699837eb9298063e3f",
+   "bytes": 81275,
+   "file": "cord/cord-dev-032.jpg"
+  },
+  {
+   "id": "cord-dev-033",
+   "part": "validation",
+   "row": 33,
+   "split": "dev",
+   "sha256": "39271ea6eb16edfdcb3d64cc564f01f11657cbcc4285424581ae70cf6ffd9ca3",
+   "bytes": 47160,
+   "file": "cord/cord-dev-033.jpg"
+  },
+  {
+   "id": "cord-dev-034",
+   "part": "validation",
+   "row": 34,
+   "split": "dev",
+   "sha256": "01c68d1da46e722468211f16501d0a23b247ec4c111357a28ced9ec545249097",
+   "bytes": 49332,
+   "file": "cord/cord-dev-034.jpg"
+  },
+  {
+   "id": "cord-dev-035",
+   "part": "validation",
+   "row": 35,
+   "split": "dev",
+   "sha256": "caded9d4e860d066aab58a442958f0b94d6d29db4076bb5f5e2629c8570c7015",
+   "bytes": 556689,
+   "file": "cord/cord-dev-035.jpg"
+  },
+  {
+   "id": "cord-dev-036",
+   "part": "validation",
+   "row": 36,
+   "split": "dev",
+   "sha256": "10538f9fd353a0ff07ce54c456b1dc3467c158c3212d7edb533209db9cf2b5c4",
+   "bytes": 63251,
+   "file": "cord/cord-dev-036.jpg"
+  },
+  {
+   "id": "cord-dev-037",
+   "part": "validation",
+   "row": 37,
+   "split": "dev",
+   "sha256": "e99c74825b7cd4ab73de5651e72d1afc1d47dd078093d6010619e18b14931ba4",
+   "bytes": 151227,
+   "file": "cord/cord-dev-037.jpg"
+  },
+  {
+   "id": "cord-dev-038",
+   "part": "validation",
+   "row": 38,
+   "split": "dev",
+   "sha256": "2edd8883446adb2986a0df29ba75051c510e1e8253bb30d7ad0ce7223f8fa387",
+   "bytes": 443967,
+   "file": "cord/cord-dev-038.jpg"
+  },
+  {
+   "id": "cord-dev-039",
+   "part": "validation",
+   "row": 39,
+   "split": "dev",
+   "sha256": "19ce7ef7fa603eee5f2903fa0aa9408ef10149bdfab82f83405a2eb60d6288b2",
+   "bytes": 500915,
+   "file": "cord/cord-dev-039.jpg"
+  },
+  {
+   "id": "cord-test-000",
+   "part": "test",
+   "row": 0,
+   "split": "test",
+   "sha256": "4e13b815b540420a4d68229494bd6259768c226a595114609970edae9a620aa9",
+   "bytes": 25639,
+   "file": "cord/cord-test-000.jpg"
+  },
+  {
+   "id": "cord-test-001",
+   "part": "test",
+   "row": 1,
+   "split": "test",
+   "sha256": "636284664cfc357e05f7b10d67ddb380f828a1be0a20809514f9e7fc0c611a9f",
+   "bytes": 56652,
+   "file": "cord/cord-test-001.jpg"
+  },
+  {
+   "id": "cord-test-002",
+   "part": "test",
+   "row": 2,
+   "split": "test",
+   "sha256": "bcf0c175181bfc6b2352ab8f452704b8f18e27fa51f2278bc5c41f6765179edb",
+   "bytes": 67501,
+   "file": "cord/cord-test-002.jpg"
+  },
+  {
+   "id": "cord-test-003",
+   "part": "test",
+   "row": 3,
+   "split": "test",
+   "sha256": "175fdc716afc51e67bcb79954c3dad4b54633299ec124780e5af04a8e8305333",
+   "bytes": 68697,
+   "file": "cord/cord-test-003.jpg"
+  },
+  {
+   "id": "cord-test-004",
+   "part": "test",
+   "row": 4,
+   "split": "test",
+   "sha256": "b4261949b52af19e53c27526fc8c4230b10eed207101bf51741c428b4c055c01",
+   "bytes": 82517,
+   "file": "cord/cord-test-004.jpg"
+  },
+  {
+   "id": "cord-test-005",
+   "part": "test",
+   "row": 5,
+   "split": "test",
+   "sha256": "02032d7f74a5b74b2a85bd868b433fa57fe77bb997186a0cf33d182cce42fb84",
+   "bytes": 504070,
+   "file": "cord/cord-test-005.jpg"
+  },
+  {
+   "id": "cord-test-006",
+   "part": "test",
+   "row": 6,
+   "split": "test",
+   "sha256": "330d2b8d6c44c26f0812f4633cf9429ba17d9f0ea77983d4f954cfeff1b9ea90",
+   "bytes": 118123,
+   "file": "cord/cord-test-006.jpg"
+  },
+  {
+   "id": "cord-test-007",
+   "part": "test",
+   "row": 7,
+   "split": "test",
+   "sha256": "b3012b04292bc06fd7bd3f8dcc925dafd1958be18400eee06b7f60fb27bf9ea5",
+   "bytes": 67538,
+   "file": "cord/cord-test-007.jpg"
+  },
+  {
+   "id": "cord-test-008",
+   "part": "test",
+   "row": 8,
+   "split": "test",
+   "sha256": "910372079a2bbafc0857931d252608876e3ba6e3ab1b99947f159192f42c9676",
+   "bytes": 107110,
+   "file": "cord/cord-test-008.jpg"
+  },
+  {
+   "id": "cord-test-009",
+   "part": "test",
+   "row": 9,
+   "split": "test",
+   "sha256": "f1922943a5c2a4627fbd93ca2551bb7a79038ee9a760e63239b0036482b0238c",
+   "bytes": 42833,
+   "file": "cord/cord-test-009.jpg"
+  },
+  {
+   "id": "cord-test-010",
+   "part": "test",
+   "row": 10,
+   "split": "test",
+   "sha256": "b815404532dc13595b3722cff86a4c3e76155187f5b289040ca4f9a59d44a546",
+   "bytes": 45024,
+   "file": "cord/cord-test-010.jpg"
+  },
+  {
+   "id": "cord-test-011",
+   "part": "test",
+   "row": 11,
+   "split": "test",
+   "sha256": "e7865926c68a5282fb28040144000ca796a600887eae5e0c30b1827334408bb1",
+   "bytes": 73683,
+   "file": "cord/cord-test-011.jpg"
+  },
+  {
+   "id": "cord-test-012",
+   "part": "test",
+   "row": 12,
+   "split": "test",
+   "sha256": "ea0a09f22980cd090a413b2b83103a32cd0a8d2186ae2baa82efe7740e324f9f",
+   "bytes": 36321,
+   "file": "cord/cord-test-012.jpg"
+  },
+  {
+   "id": "cord-test-013",
+   "part": "test",
+   "row": 13,
+   "split": "test",
+   "sha256": "2f43f90f4470e7a64904c9429c208b73db32e3703bc2660da5eec35eefadd2ac",
+   "bytes": 93557,
+   "file": "cord/cord-test-013.jpg"
+  },
+  {
+   "id": "cord-test-014",
+   "part": "test",
+   "row": 14,
+   "split": "test",
+   "sha256": "ea8f1c932350e1e2d5182a9dad4ed0fdadf2fe4d88703ee1d4ce20ecf9933067",
+   "bytes": 239196,
+   "file": "cord/cord-test-014.jpg"
+  },
+  {
+   "id": "cord-test-015",
+   "part": "test",
+   "row": 15,
+   "split": "test",
+   "sha256": "da370c5b0a1d7b6cd7df20e7c7e03e1d2563751e4f664e271899c4d03946aae9",
+   "bytes": 46738,
+   "file": "cord/cord-test-015.jpg"
+  },
+  {
+   "id": "cord-test-016",
+   "part": "test",
+   "row": 16,
+   "split": "test",
+   "sha256": "413474ee01cc39338be7edd8640addff0c5020aca8c9d49839063b6fe460d15b",
+   "bytes": 111051,
+   "file": "cord/cord-test-016.jpg"
+  },
+  {
+   "id": "cord-test-017",
+   "part": "test",
+   "row": 17,
+   "split": "test",
+   "sha256": "9b3bf9b87ecec5ad6168a62fa0f0725b7bef7f247de4cdc5de50b2bd2ea1c9c6",
+   "bytes": 74449,
+   "file": "cord/cord-test-017.jpg"
+  },
+  {
+   "id": "cord-test-018",
+   "part": "test",
+   "row": 18,
+   "split": "test",
+   "sha256": "6f41361934a6a2e69565283b94cabc46b1a175431b2eb6a6f890b8090c402754",
+   "bytes": 50157,
+   "file": "cord/cord-test-018.jpg"
+  },
+  {
+   "id": "cord-test-019",
+   "part": "test",
+   "row": 19,
+   "split": "test",
+   "sha256": "26d34a136b9c69d6299e98fcf3391729fa3824bdbe968f98a91c9eb7f9c817d0",
+   "bytes": 30537,
+   "file": "cord/cord-test-019.jpg"
+  },
+  {
+   "id": "cord-test-020",
+   "part": "test",
+   "row": 20,
+   "split": "test",
+   "sha256": "c35dfc79a6ff233070e07661258375f86458708f22698d37edeab834e44e78e4",
+   "bytes": 90852,
+   "file": "cord/cord-test-020.jpg"
+  },
+  {
+   "id": "cord-test-021",
+   "part": "test",
+   "row": 21,
+   "split": "test",
+   "sha256": "6291c25b08505ad91ae51c39eab33fbb50233c26e38fd6435b9ed857bd817fea",
+   "bytes": 106474,
+   "file": "cord/cord-test-021.jpg"
+  },
+  {
+   "id": "cord-test-022",
+   "part": "test",
+   "row": 22,
+   "split": "test",
+   "sha256": "2352eb39d37eb36bdd3028ada3c275c6389aa1e36ecce21b7c70e8c2b8f3788f",
+   "bytes": 71574,
+   "file": "cord/cord-test-022.jpg"
+  },
+  {
+   "id": "cord-test-023",
+   "part": "test",
+   "row": 23,
+   "split": "test",
+   "sha256": "087ae85b79080c95afc481181120628d478ec7a50b4a45094b9a4e72e5c43315",
+   "bytes": 69538,
+   "file": "cord/cord-test-023.jpg"
+  },
+  {
+   "id": "cord-test-024",
+   "part": "test",
+   "row": 24,
+   "split": "test",
+   "sha256": "d65e1061625a27c8819d540dcff3868536d923f2f9b69ed0903b6ce1f827964a",
+   "bytes": 51671,
+   "file": "cord/cord-test-024.jpg"
+  },
+  {
+   "id": "cord-test-025",
+   "part": "test",
+   "row": 25,
+   "split": "test",
+   "sha256": "2e16293108a0416cba836ea96836ba578d5bd598f3bf2c641d6fb5ce83547b0a",
+   "bytes": 88522,
+   "file": "cord/cord-test-025.jpg"
+  },
+  {
+   "id": "cord-test-026",
+   "part": "test",
+   "row": 26,
+   "split": "test",
+   "sha256": "0fc2332d4ba9cce54c9a6bb52b2197ff872aadffcfbdaa59387f0274e089c4bf",
+   "bytes": 46560,
+   "file": "cord/cord-test-026.jpg"
+  },
+  {
+   "id": "cord-test-027",
+   "part": "test",
+   "row": 27,
+   "split": "test",
+   "sha256": "35a47a2e754f3a453442e0c53aa98e1b0f672708a931bdfd4a61f020a405b035",
+   "bytes": 74629,
+   "file": "cord/cord-test-027.jpg"
+  },
+  {
+   "id": "cord-test-028",
+   "part": "test",
+   "row": 28,
+   "split": "test",
+   "sha256": "8efb14c4db22648bc784a1ff0176524d58eba89051dfc0743a1a4f9e20222495",
+   "bytes": 132473,
+   "file": "cord/cord-test-028.jpg"
+  },
+  {
+   "id": "cord-test-029",
+   "part": "test",
+   "row": 29,
+   "split": "test",
+   "sha256": "9730285664594325563dcf467a66e4b407eb1bb0f55d41a2c917e08fccffa933",
+   "bytes": 79415,
+   "file": "cord/cord-test-029.jpg"
+  },
+  {
+   "id": "cord-test-030",
+   "part": "test",
+   "row": 30,
+   "split": "test",
+   "sha256": "e6ce75b649a7ce869a224cfaba276b7d99e2e92b57edd6a18f52bd70507991eb",
+   "bytes": 74705,
+   "file": "cord/cord-test-030.jpg"
+  },
+  {
+   "id": "cord-test-031",
+   "part": "test",
+   "row": 31,
+   "split": "test",
+   "sha256": "71b70060764fb270f4c71ca4ec90a060fed2ae90f0bcc47df4e2ece3477d5716",
+   "bytes": 715098,
+   "file": "cord/cord-test-031.jpg"
+  },
+  {
+   "id": "cord-test-032",
+   "part": "test",
+   "row": 32,
+   "split": "test",
+   "sha256": "9b7a4eb3559d1c4d45f121fbc799050c34ce2e2e593a785ccfe4d4d7dc0643b3",
+   "bytes": 382918,
+   "file": "cord/cord-test-032.jpg"
+  },
+  {
+   "id": "cord-test-033",
+   "part": "test",
+   "row": 33,
+   "split": "test",
+   "sha256": "954eab4aa70b19d8b01c0a614bdc6a69777b7e3118ca156e44b7bfdd20f0741f",
+   "bytes": 49471,
+   "file": "cord/cord-test-033.jpg"
+  },
+  {
+   "id": "cord-test-034",
+   "part": "test",
+   "row": 34,
+   "split": "test",
+   "sha256": "683916a84a94d7c146c4fa6e25baa3b568002818d90fe444fd023c4aeeda7de6",
+   "bytes": 18231,
+   "file": "cord/cord-test-034.jpg"
+  },
+  {
+   "id": "cord-test-035",
+   "part": "test",
+   "row": 35,
+   "split": "test",
+   "sha256": "d2859bc6bcde524dd8d5ec9909bcfa411e203b4ed5ba6558519a06292e0385cc",
+   "bytes": 56633,
+   "file": "cord/cord-test-035.jpg"
+  },
+  {
+   "id": "cord-test-036",
+   "part": "test",
+   "row": 36,
+   "split": "test",
+   "sha256": "43cb08512efb5f1bff7aa45f8073c278b48f041e19ca115367299bd0a5f40c8b",
+   "bytes": 562903,
+   "file": "cord/cord-test-036.jpg"
+  },
+  {
+   "id": "cord-test-037",
+   "part": "test",
+   "row": 37,
+   "split": "test",
+   "sha256": "6fbb340036ed29a0a27ca8e288332d21dd36c20c09605f82d6770dc18cc7f220",
+   "bytes": 41209,
+   "file": "cord/cord-test-037.jpg"
+  },
+  {
+   "id": "cord-test-038",
+   "part": "test",
+   "row": 38,
+   "split": "test",
+   "sha256": "f41b9c794ae42e5303e5c8c0aa9cba01b36d5acd4dc58799f256803399c45a66",
+   "bytes": 841569,
+   "file": "cord/cord-test-038.jpg"
+  },
+  {
+   "id": "cord-test-039",
+   "part": "test",
+   "row": 39,
+   "split": "test",
+   "sha256": "41549064b3521fbbde370d85eaf674c00971eb653387dfe31dc39ec386709276",
+   "bytes": 53249,
+   "file": "cord/cord-test-039.jpg"
+  },
+  {
+   "id": "cord-test-040",
+   "part": "test",
+   "row": 40,
+   "split": "test",
+   "sha256": "f0d8f4ae3f1fc042d6046fcce2aabe04da8f2d7521efd1b97b216804b94e26cb",
+   "bytes": 17835,
+   "file": "cord/cord-test-040.jpg"
+  },
+  {
+   "id": "cord-test-041",
+   "part": "test",
+   "row": 41,
+   "split": "test",
+   "sha256": "5f9e9631cdf742c88f7b6eca27ad412ef1290c966fb422de3cbbf3c3efdae290",
+   "bytes": 45901,
+   "file": "cord/cord-test-041.jpg"
+  },
+  {
+   "id": "cord-test-042",
+   "part": "test",
+   "row": 42,
+   "split": "test",
+   "sha256": "a4cfc9fb2df1a4f4602d36e9412ffe4380ad6811e7f5fe7a5713b96bb55d6060",
+   "bytes": 322304,
+   "file": "cord/cord-test-042.jpg"
+  },
+  {
+   "id": "cord-test-043",
+   "part": "test",
+   "row": 43,
+   "split": "test",
+   "sha256": "05e8ba40316ec67b661bcfdfb1506566b2e9fe1fc0a67ff13d53720ced70d5fe",
+   "bytes": 587876,
+   "file": "cord/cord-test-043.jpg"
+  },
+  {
+   "id": "cord-test-044",
+   "part": "test",
+   "row": 44,
+   "split": "test",
+   "sha256": "cf9faf904872b7d18339fb68ad5847eb82e5022ca7fd3d0b756634c3360444ae",
+   "bytes": 92378,
+   "file": "cord/cord-test-044.jpg"
+  },
+  {
+   "id": "cord-test-045",
+   "part": "test",
+   "row": 45,
+   "split": "test",
+   "sha256": "ab2f4811269c85bb036ddd197a63d1a0dfd8307baa5cdc33be8a6b8e56adb7bd",
+   "bytes": 78927,
+   "file": "cord/cord-test-045.jpg"
+  },
+  {
+   "id": "cord-test-046",
+   "part": "test",
+   "row": 46,
+   "split": "test",
+   "sha256": "dbf3ae37f69b24dadaf26ae18520b7f011b27fd3b63d0f9950632b5af7be7183",
+   "bytes": 103152,
+   "file": "cord/cord-test-046.jpg"
+  },
+  {
+   "id": "cord-test-047",
+   "part": "test",
+   "row": 47,
+   "split": "test",
+   "sha256": "2a71024faca3c935dd015c3e6d11690b626c34c7c3212e827126ce61b251ffe5",
+   "bytes": 104650,
+   "file": "cord/cord-test-047.jpg"
+  },
+  {
+   "id": "cord-test-048",
+   "part": "test",
+   "row": 48,
+   "split": "test",
+   "sha256": "2b19509c2bdd9c59a215b514a4a85cd5df9173caa24d08729d1bb33a885c97e1",
+   "bytes": 55447,
+   "file": "cord/cord-test-048.jpg"
+  },
+  {
+   "id": "cord-test-049",
+   "part": "test",
+   "row": 49,
+   "split": "test",
+   "sha256": "d59679d1cc2d9cb238191db8d67b88e6d3a40791011c81e80e484513f9823afc",
+   "bytes": 59919,
+   "file": "cord/cord-test-049.jpg"
+  },
+  {
+   "id": "cord-test-050",
+   "part": "test",
+   "row": 50,
+   "split": "test",
+   "sha256": "2321388e0904251f10e6dc7c840a457347c1ebc8ab45c9dfb3b2a4e2bd9e867c",
+   "bytes": 61054,
+   "file": "cord/cord-test-050.jpg"
+  },
+  {
+   "id": "cord-test-051",
+   "part": "test",
+   "row": 51,
+   "split": "test",
+   "sha256": "e526aee7e74f551d9864ef6e4dd6b1443e5d0dfed1c834dd64b08bc350403e31",
+   "bytes": 106604,
+   "file": "cord/cord-test-051.jpg"
+  },
+  {
+   "id": "cord-test-052",
+   "part": "test",
+   "row": 52,
+   "split": "test",
+   "sha256": "ac4e830a471fa90e1dad0cadc334444eb43932e936b5da27cf024395265d154f",
+   "bytes": 109134,
+   "file": "cord/cord-test-052.jpg"
+  },
+  {
+   "id": "cord-test-053",
+   "part": "test",
+   "row": 53,
+   "split": "test",
+   "sha256": "d0436fa901235ca08907c08be178f3a88cad20fee2e9a7356046c6c2e7c4e73d",
+   "bytes": 80826,
+   "file": "cord/cord-test-053.jpg"
+  },
+  {
+   "id": "cord-test-054",
+   "part": "test",
+   "row": 54,
+   "split": "test",
+   "sha256": "ffbd4b928e135d2f959e98e889addd58c475a190fbe7520c166bc24dec7109af",
+   "bytes": 79075,
+   "file": "cord/cord-test-054.jpg"
+  },
+  {
+   "id": "cord-test-055",
+   "part": "test",
+   "row": 55,
+   "split": "test",
+   "sha256": "c78aaace225ce0f210fde4fe4be4c9e94b6b8cb713cea333d8058bbf02f2af21",
+   "bytes": 67682,
+   "file": "cord/cord-test-055.jpg"
+  },
+  {
+   "id": "cord-test-056",
+   "part": "test",
+   "row": 56,
+   "split": "test",
+   "sha256": "ecc54302d8515c141cd7bb7439cae71ca6949ea8b928486f8a667102b996de79",
+   "bytes": 171745,
+   "file": "cord/cord-test-056.jpg"
+  },
+  {
+   "id": "cord-test-057",
+   "part": "test",
+   "row": 57,
+   "split": "test",
+   "sha256": "f587a3713918e69cfdd54d20a9f23032d4fbb8b2278c6ade8773ba0d2e96a29c",
+   "bytes": 38689,
+   "file": "cord/cord-test-057.jpg"
+  },
+  {
+   "id": "cord-test-058",
+   "part": "test",
+   "row": 58,
+   "split": "test",
+   "sha256": "3bf1e69ff96988e16d56d2611fe315965c27d6d8b75fafe892b1bd33231c8f7b",
+   "bytes": 228170,
+   "file": "cord/cord-test-058.jpg"
+  },
+  {
+   "id": "cord-test-059",
+   "part": "test",
+   "row": 59,
+   "split": "test",
+   "sha256": "604a077300e51573e5a852fc7f2aa995267f56e76db05e1ee824caba1e0a0320",
+   "bytes": 1447606,
+   "file": "cord/cord-test-059.jpg"
+  },
+  {
+   "id": "cord-test-060",
+   "part": "test",
+   "row": 60,
+   "split": "test",
+   "sha256": "e64211d56b782697bb1bea64d2597ebdfdb65b51a07bfef54f4232d86fa42eb0",
+   "bytes": 93219,
+   "file": "cord/cord-test-060.jpg"
+  },
+  {
+   "id": "cord-test-061",
+   "part": "test",
+   "row": 61,
+   "split": "test",
+   "sha256": "395f8a99f3ef61f68414afa3bc444875851ea257b8ebe148f205e69f759fb451",
+   "bytes": 76363,
+   "file": "cord/cord-test-061.jpg"
+  },
+  {
+   "id": "cord-test-062",
+   "part": "test",
+   "row": 62,
+   "split": "test",
+   "sha256": "6b646c87c19e9489fbb422daabf3baf8a6c8d7bfd160800abe7706f0df5e27b3",
+   "bytes": 77652,
+   "file": "cord/cord-test-062.jpg"
+  },
+  {
+   "id": "cord-test-063",
+   "part": "test",
+   "row": 63,
+   "split": "test",
+   "sha256": "e88e7faebbcb7289b0ae85deb08e0d24961a4699a195a73575d6b0b448db2e83",
+   "bytes": 65088,
+   "file": "cord/cord-test-063.jpg"
+  },
+  {
+   "id": "cord-test-064",
+   "part": "test",
+   "row": 64,
+   "split": "test",
+   "sha256": "379f7dd63479d19d19762c8455e81b6deb12e5c6a8168e751fd8b84ef962c46e",
+   "bytes": 89358,
+   "file": "cord/cord-test-064.jpg"
+  },
+  {
+   "id": "cord-test-065",
+   "part": "test",
+   "row": 65,
+   "split": "test",
+   "sha256": "23ce4a875e39efa0cf4e0a5da93c3ff04b43c6e09b4f3bb25e22b73c828330f1",
+   "bytes": 96718,
+   "file": "cord/cord-test-065.jpg"
+  },
+  {
+   "id": "cord-test-066",
+   "part": "test",
+   "row": 66,
+   "split": "test",
+   "sha256": "e46f64e82524dc115c1bb3e876735fc111d391a69ca6098f9d1a080dd0e9ef2d",
+   "bytes": 81012,
+   "file": "cord/cord-test-066.jpg"
+  },
+  {
+   "id": "cord-test-067",
+   "part": "test",
+   "row": 67,
+   "split": "test",
+   "sha256": "6b8ccba3a7772fcc436b75e877c905b1ec5ef126ddbcb8bbfcc12d2fbe516b9b",
+   "bytes": 25646,
+   "file": "cord/cord-test-067.jpg"
+  },
+  {
+   "id": "cord-test-068",
+   "part": "test",
+   "row": 68,
+   "split": "test",
+   "sha256": "08d23ffe096d1d9a0d3bbfabb226065fb5690e97792672193e386a213cabdf1a",
+   "bytes": 41451,
+   "file": "cord/cord-test-068.jpg"
+  },
+  {
+   "id": "cord-test-069",
+   "part": "test",
+   "row": 69,
+   "split": "test",
+   "sha256": "a0012f946ddff78869fd4260e094cd8179957a6c282caf0a92af828710ee7cae",
+   "bytes": 449473,
+   "file": "cord/cord-test-069.jpg"
+  },
+  {
+   "id": "cord-test-070",
+   "part": "test",
+   "row": 70,
+   "split": "test",
+   "sha256": "1de57c8f4995b822b9ba3ca091dbd16cc1a2496533160b4d6e2fb314d9c461bf",
+   "bytes": 160293,
+   "file": "cord/cord-test-070.jpg"
+  },
+  {
+   "id": "cord-test-071",
+   "part": "test",
+   "row": 71,
+   "split": "test",
+   "sha256": "4d7feb0d55f8148311b8544fab90216cfa2053f9ea26803591750e777ae6b034",
+   "bytes": 45450,
+   "file": "cord/cord-test-071.jpg"
+  },
+  {
+   "id": "cord-test-072",
+   "part": "test",
+   "row": 72,
+   "split": "test",
+   "sha256": "491816db33bed803391857b9c34b7fe98520073bdccdb7cf2f30755abf180483",
+   "bytes": 82414,
+   "file": "cord/cord-test-072.jpg"
+  },
+  {
+   "id": "cord-test-073",
+   "part": "test",
+   "row": 73,
+   "split": "test",
+   "sha256": "b0915ee561f2c2bf7c4e9f008274666424d5cb4eb8e4fb7b34692c1acbf5c2ce",
+   "bytes": 66123,
+   "file": "cord/cord-test-073.jpg"
+  },
+  {
+   "id": "cord-test-074",
+   "part": "test",
+   "row": 74,
+   "split": "test",
+   "sha256": "013f7147d812327a2968027c4547395ccd9fb2691887c317112bfaad63aab354",
+   "bytes": 698012,
+   "file": "cord/cord-test-074.jpg"
+  },
+  {
+   "id": "cord-test-075",
+   "part": "test",
+   "row": 75,
+   "split": "test",
+   "sha256": "b27e34bf363b3bfc499ba37bf62a19fd7e341a9e34b33784aa9fdd6550703cd5",
+   "bytes": 22480,
+   "file": "cord/cord-test-075.jpg"
+  },
+  {
+   "id": "cord-test-076",
+   "part": "test",
+   "row": 76,
+   "split": "test",
+   "sha256": "5b12ecd0b9d71b02e59058d98a6f9d994a5353f28cbb98733195e59211a0f4c5",
+   "bytes": 93168,
+   "file": "cord/cord-test-076.jpg"
+  },
+  {
+   "id": "cord-test-077",
+   "part": "test",
+   "row": 77,
+   "split": "test",
+   "sha256": "de7067bffd03de2d30cabc6a1f78b99949fbcb9130255e150fca9cfc63ebeeb2",
+   "bytes": 460867,
+   "file": "cord/cord-test-077.jpg"
+  },
+  {
+   "id": "cord-test-078",
+   "part": "test",
+   "row": 78,
+   "split": "test",
+   "sha256": "eebec0bcd8f3931d72adbed21d5564197382e225243184095b128cba4f2417f1",
+   "bytes": 412872,
+   "file": "cord/cord-test-078.jpg"
+  },
+  {
+   "id": "cord-test-079",
+   "part": "test",
+   "row": 79,
+   "split": "test",
+   "sha256": "3882ac0efc36551a241182bb91db6eb3d4e2864c296db2a9b4640197399b2858",
+   "bytes": 37164,
+   "file": "cord/cord-test-079.jpg"
+  },
+  {
+   "id": "cord-test-080",
+   "part": "test",
+   "row": 80,
+   "split": "test",
+   "sha256": "e94568f24c51d0b98441a0fc5ee36d1c07eff36291f54d36ddb48b93e9c1af01",
+   "bytes": 26718,
+   "file": "cord/cord-test-080.jpg"
+  },
+  {
+   "id": "cord-test-081",
+   "part": "test",
+   "row": 81,
+   "split": "test",
+   "sha256": "d52c29504ebebd83985353e2bdfee416dd43e2f09b44039cee0ed9a8cf011419",
+   "bytes": 389023,
+   "file": "cord/cord-test-081.jpg"
+  },
+  {
+   "id": "cord-test-082",
+   "part": "test",
+   "row": 82,
+   "split": "test",
+   "sha256": "f6cf2633ff49b168a509b0aef4c3b653cf11642454810a19b466af3d26516b45",
+   "bytes": 112308,
+   "file": "cord/cord-test-082.jpg"
+  },
+  {
+   "id": "cord-test-083",
+   "part": "test",
+   "row": 83,
+   "split": "test",
+   "sha256": "83972efddd92e984e6c3820ebd6ac908bf66c4633eaea83cd17962b9c6e08639",
+   "bytes": 63644,
+   "file": "cord/cord-test-083.jpg"
+  },
+  {
+   "id": "cord-test-084",
+   "part": "test",
+   "row": 84,
+   "split": "test",
+   "sha256": "88a0f02cad651207c2335433a868caccc2a1ffd51d6c0a46ddf37766b8bc8c66",
+   "bytes": 66243,
+   "file": "cord/cord-test-084.jpg"
+  },
+  {
+   "id": "cord-test-085",
+   "part": "test",
+   "row": 85,
+   "split": "test",
+   "sha256": "a422531f48580de6b2ee90a72999cc9da665ae3efb471683c4067351f34500d5",
+   "bytes": 291896,
+   "file": "cord/cord-test-085.jpg"
+  },
+  {
+   "id": "cord-test-086",
+   "part": "test",
+   "row": 86,
+   "split": "test",
+   "sha256": "9794becfd99d4a9ddf212dd86a18aa54c2d96c6724fb9431c016dd274c461f92",
+   "bytes": 44612,
+   "file": "cord/cord-test-086.jpg"
+  },
+  {
+   "id": "cord-test-087",
+   "part": "test",
+   "row": 87,
+   "split": "test",
+   "sha256": "464f0923a08b8f5c2603bb5d1094458fbffd997e75f9638f2214b81cbfd56a73",
+   "bytes": 98672,
+   "file": "cord/cord-test-087.jpg"
+  },
+  {
+   "id": "cord-test-088",
+   "part": "test",
+   "row": 88,
+   "split": "test",
+   "sha256": "2964c46e554cd892d176ebeb9d358fad4b18c0303dfe21d4f7a4cb315f0e36df",
+   "bytes": 93243,
+   "file": "cord/cord-test-088.jpg"
+  },
+  {
+   "id": "cord-test-089",
+   "part": "test",
+   "row": 89,
+   "split": "test",
+   "sha256": "fb591caf6c6c1bcd292990f0891cdaf620dc2b60190355a4defdc7386e69dfaa",
+   "bytes": 66022,
+   "file": "cord/cord-test-089.jpg"
+  },
+  {
+   "id": "cord-test-090",
+   "part": "test",
+   "row": 90,
+   "split": "test",
+   "sha256": "aa8e040d8048794fb3c4a2bcbce8ed46a685c2daa7b8102b958bf8a1d2b85028",
+   "bytes": 112867,
+   "file": "cord/cord-test-090.jpg"
+  },
+  {
+   "id": "cord-test-091",
+   "part": "test",
+   "row": 91,
+   "split": "test",
+   "sha256": "f20082cfcf4968cb7ef0277b1d41b7aaa25573979ffed471f988ffae2f3942c7",
+   "bytes": 7560,
+   "file": "cord/cord-test-091.jpg"
+  },
+  {
+   "id": "cord-test-092",
+   "part": "test",
+   "row": 92,
+   "split": "test",
+   "sha256": "2563955c84f87ab4bb5b8e92362d0c57835d68d0c4b77706e0c339d980283382",
+   "bytes": 50055,
+   "file": "cord/cord-test-092.jpg"
+  },
+  {
+   "id": "cord-test-093",
+   "part": "test",
+   "row": 93,
+   "split": "test",
+   "sha256": "bef07c22bb70adc9051c6df1b59180308d40ac38a7a95c0e668f3c34673088d7",
+   "bytes": 71202,
+   "file": "cord/cord-test-093.jpg"
+  },
+  {
+   "id": "cord-test-094",
+   "part": "test",
+   "row": 94,
+   "split": "test",
+   "sha256": "b8a28a1449e8e4d525d3bb59b08b77541899eae16e022e468a9aff5d407745b6",
+   "bytes": 79326,
+   "file": "cord/cord-test-094.jpg"
+  },
+  {
+   "id": "cord-test-095",
+   "part": "test",
+   "row": 95,
+   "split": "test",
+   "sha256": "102d8661f069efac5ee1d4ed5a1b29ea4965f0ca64cf92da1220dff6e0e3d004",
+   "bytes": 80783,
+   "file": "cord/cord-test-095.jpg"
+  },
+  {
+   "id": "cord-test-096",
+   "part": "test",
+   "row": 96,
+   "split": "test",
+   "sha256": "909e9e27279de7a41c24a40fa27cfff24e8e7464af5ede073496784bbb9e8c2a",
+   "bytes": 125965,
+   "file": "cord/cord-test-096.jpg"
+  },
+  {
+   "id": "cord-test-097",
+   "part": "test",
+   "row": 97,
+   "split": "test",
+   "sha256": "2ac1f647921d34f874ac91e1df2c99928fbe4077944360a53dad92f46fce22a4",
+   "bytes": 31248,
+   "file": "cord/cord-test-097.jpg"
+  },
+  {
+   "id": "cord-test-098",
+   "part": "test",
+   "row": 98,
+   "split": "test",
+   "sha256": "1eb00d07f5ebccc6ebe509fc7192401111af6de86c144ab3dfb631905b97847b",
+   "bytes": 427603,
+   "file": "cord/cord-test-098.jpg"
+  },
+  {
+   "id": "cord-test-099",
+   "part": "test",
+   "row": 99,
+   "split": "test",
+   "sha256": "c5b2506e9dace767cfa1de31e2f396a94d9e11c01a3b11a911a7520ec3ebb739",
+   "bytes": 75572,
+   "file": "cord/cord-test-099.jpg"
+  }
+ ]
+}

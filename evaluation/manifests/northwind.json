@@ -1,0 +1,102 @@
+{
+ "name": "northwind",
+ "title": "Northwind purchase orders (one layout)",
+ "category": "public_synthetic",
+ "licence": "Apache-2.0",
+ "licence_url": "https://www.apache.org/licenses/LICENSE-2.0",
+ "home": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders",
+ "citation": "",
+ "selected_on": "2026-12-31",
+ "files": [
+  {
+   "id": "northwind-10268",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10268.pdf",
+   "number": "10268",
+   "split": "dev",
+   "sha256": "6d6afc2301e1f99e65a8001fa3630ec7c78b5c38400760bbe0e080de0b79b847",
+   "bytes": 8363,
+   "file": "northwind/northwind-10268.pdf"
+  },
+  {
+   "id": "northwind-10272",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10272.pdf",
+   "number": "10272",
+   "split": "dev",
+   "sha256": "5471672f5047cc6d3983c25801a81d9a9ddb6c4873a36d045284c1ce725ad219",
+   "bytes": 8411,
+   "file": "northwind/northwind-10272.pdf"
+  },
+  {
+   "id": "northwind-10310",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10310.pdf",
+   "number": "10310",
+   "split": "dev",
+   "sha256": "56e751dca9ffcc9379ba9a3830bbd7141afecc416badadeb9040fd8d1d3990a9",
+   "bytes": 8335,
+   "file": "northwind/northwind-10310.pdf"
+  },
+  {
+   "id": "northwind-10324",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10324.pdf",
+   "number": "10324",
+   "split": "dev",
+   "sha256": "5e245a1ce99a4db61856e71ff1659ed29824b48912fe1b4fdb0c3bca55f18d8e",
+   "bytes": 8487,
+   "file": "northwind/northwind-10324.pdf"
+  },
+  {
+   "id": "northwind-10326",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10326.pdf",
+   "number": "10326",
+   "split": "dev",
+   "sha256": "1c5a7967e834b77c23cdb6360d59a897683c4c183de4b4ea33cd75f830534b69",
+   "bytes": 8417,
+   "file": "northwind/northwind-10326.pdf"
+  },
+  {
+   "id": "northwind-10359",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10359.pdf",
+   "number": "10359",
+   "split": "dev",
+   "sha256": "639e408b7fd2ad26967067371d8ba9256878a94ae9943b69b6b1d01dfd34d4ac",
+   "bytes": 8392,
+   "file": "northwind/northwind-10359.pdf"
+  },
+  {
+   "id": "northwind-10374",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10374.pdf",
+   "number": "10374",
+   "split": "dev",
+   "sha256": "d20657a6947a841bf4f3ec0f56883cf6d53cd5457db8e3a52ae99f10f37087d1",
+   "bytes": 8362,
+   "file": "northwind/northwind-10374.pdf"
+  },
+  {
+   "id": "northwind-10378",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10378.pdf",
+   "number": "10378",
+   "split": "dev",
+   "sha256": "e7ca07889133cb19db1c61fb2c6fa13d09bd8810682ac64a577df7d7e6ef7b4f",
+   "bytes": 8290,
+   "file": "northwind/northwind-10378.pdf"
+  },
+  {
+   "id": "northwind-10386",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10386.pdf",
+   "number": "10386",
+   "split": "dev",
+   "sha256": "d05564b04569a7dfcbbc0268c7fc803fcc4a677cfd1977923f3f71b265de75f1",
+   "bytes": 8345,
+   "file": "northwind/northwind-10386.pdf"
+  },
+  {
+   "id": "northwind-10444",
+   "url": "https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders/resolve/main/purchase_orders_10444.pdf",
+   "number": "10444",
+   "split": "dev",
+   "sha256": "73ff03c24aba077b25b521cac668f613b9b991b9ffbbe3ad905f4c8e89bb7d62",
+   "bytes": 8467,
+   "file": "northwind/northwind-10444.pdf"
+  }
+ ]
+}

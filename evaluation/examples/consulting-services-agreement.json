@@ -1,0 +1,54 @@
+{
+  "file": "consulting-services-agreement.pdf",
+  "document_type": "contract",
+  "language": "en",
+  "pages": 2,
+  "provenance": "Written by hand from the text that samples/generate.py prints on the document. Fictional.",
+  "fields": {
+    "contract_title": {
+      "value": "Consulting Services Agreement",
+      "raw": "Consulting Services Agreement",
+      "page": 1,
+      "evidence": null
+    },
+    "parties": {
+      "value": [
+        "Lumen Ridge Consulting LLC",
+        "Oakmere Regional Library Trust"
+      ],
+      "raw": "",
+      "page": 1,
+      "evidence": null
+    },
+    "effective_date": {
+      "value": "2026-02-01",
+      "raw": "1 February 2026",
+      "page": 1,
+      "evidence": "This Agreement takes effect on 1 February 2026"
+    },
+    "end_date": {
+      "value": "2027-01-31",
+      "raw": "31 January 2027",
+      "page": 1,
+      "evidence": "will remain in force until 31 January 2027"
+    },
+    "contract_value": {
+      "value": 48500.0,
+      "raw": "$48,500.00",
+      "page": 1,
+      "evidence": "The total contract value is $48,500.00"
+    },
+    "currency": {
+      "value": "USD",
+      "raw": "$",
+      "page": 1,
+      "evidence": null
+    },
+    "renewal_terms": {
+      "value": "This Agreement will renew automatically for successive periods of twelve months unless either party gives written notice of at least sixty days before the end of the current period.",
+      "raw": "This Agreement will renew automatically for successive periods of twelve months unless either party gives written notice of at least sixty days before the end of the current period.",
+      "page": 1,
+      "evidence": null
+    }
+  }
+}

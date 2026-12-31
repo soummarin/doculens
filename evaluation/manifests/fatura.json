@@ -1,0 +1,972 @@
+{
+ "name": "fatura",
+ "title": "FATURA (generated invoices, 50 layouts)",
+ "category": "public_synthetic",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "home": "https://zenodo.org/records/10371464",
+ "citation": "Limam, Dhiaf, Kessentini. FATURA: A Multi-Layout Invoice Image Dataset. 2023.",
+ "selected_on": "2026-12-31",
+ "files": [
+  {
+   "id": "fatura-01-93",
+   "member": "Template1_Instance93",
+   "split": "dev",
+   "sha256": "c720a185ff9d14c7fad8b180db05de7da4a281addf3e24d1c0dfd4bdd524d167",
+   "bytes": 46873,
+   "file": "fatura/fatura-01-93.jpg"
+  },
+  {
+   "id": "fatura-02-1",
+   "member": "Template2_Instance1",
+   "split": "test",
+   "sha256": "3478e3d78861bc709cc2be06f0b2079cdc156f03f4c2bcc65746cab256e59309",
+   "bytes": 35497,
+   "file": "fatura/fatura-02-1.jpg"
+  },
+  {
+   "id": "fatura-02-100",
+   "member": "Template2_Instance100",
+   "split": "test",
+   "sha256": "d1e40021c5460523079dc776286e1a7d7735846b5206deb835784d347e543c31",
+   "bytes": 35156,
+   "file": "fatura/fatura-02-100.jpg"
+  },
+  {
+   "id": "fatura-02-107",
+   "member": "Template2_Instance107",
+   "split": "test",
+   "sha256": "a5fc82f355e1dfc71f69fa903dbea7fdbfc65cb7f14b0ba5ead58545fcae749a",
+   "bytes": 35145,
+   "file": "fatura/fatura-02-107.jpg"
+  },
+  {
+   "id": "fatura-02-111",
+   "member": "Template2_Instance111",
+   "split": "test",
+   "sha256": "1b7524143a477f3d1136cd9e71beed7813505d28f6c0c7522d73052ba3054c95",
+   "bytes": 34116,
+   "file": "fatura/fatura-02-111.jpg"
+  },
+  {
+   "id": "fatura-02-125",
+   "member": "Template2_Instance125",
+   "split": "test",
+   "sha256": "f261cd2efcdcedc0f7b474765ce09af477edb716db67b2f9492ff0b6d8e3abd7",
+   "bytes": 34665,
+   "file": "fatura/fatura-02-125.jpg"
+  },
+  {
+   "id": "fatura-02-146",
+   "member": "Template2_Instance146",
+   "split": "test",
+   "sha256": "6201749ad1832dbf6658b57f651ea07859087e84dbc14f64790a7099725aa575",
+   "bytes": 33891,
+   "file": "fatura/fatura-02-146.jpg"
+  },
+  {
+   "id": "fatura-02-67",
+   "member": "Template2_Instance67",
+   "split": "test",
+   "sha256": "f2e50f8c3df95ffb64706157ae40ebb6137f077cff6d4ca28d66c09754b02c31",
+   "bytes": 38964,
+   "file": "fatura/fatura-02-67.jpg"
+  },
+  {
+   "id": "fatura-02-71",
+   "member": "Template2_Instance71",
+   "split": "test",
+   "sha256": "919460ab98d34e8223297977608d14f1c5f05c1a9f104a7bb72b8b3aab032548",
+   "bytes": 36914,
+   "file": "fatura/fatura-02-71.jpg"
+  },
+  {
+   "id": "fatura-03-106",
+   "member": "Template3_Instance106",
+   "split": "dev",
+   "sha256": "7840a80f00d3346e732e6a357830082fd17ad7029e178c54248b813d7f54df02",
+   "bytes": 43157,
+   "file": "fatura/fatura-03-106.jpg"
+  },
+  {
+   "id": "fatura-04-157",
+   "member": "Template4_Instance157",
+   "split": "test",
+   "sha256": "2e353373247b9358690d384fdacf93c0d4277aad6cc48ca4773635ba1d16eefd",
+   "bytes": 34823,
+   "file": "fatura/fatura-04-157.jpg"
+  },
+  {
+   "id": "fatura-04-18",
+   "member": "Template4_Instance18",
+   "split": "test",
+   "sha256": "e66905d4ffe3ce6afb5bc92f35841cff69107a5cf60b741f546c432d39337ec5",
+   "bytes": 35087,
+   "file": "fatura/fatura-04-18.jpg"
+  },
+  {
+   "id": "fatura-04-183",
+   "member": "Template4_Instance183",
+   "split": "test",
+   "sha256": "7ea383f861d42154afe0c3b45dc56412d79b88812d2952f5cb5e6ce18f196728",
+   "bytes": 34333,
+   "file": "fatura/fatura-04-183.jpg"
+  },
+  {
+   "id": "fatura-04-35",
+   "member": "Template4_Instance35",
+   "split": "test",
+   "sha256": "03d1abb69334ca8479947093f77051f950daa30a71634d75aca0032de420b165",
+   "bytes": 34598,
+   "file": "fatura/fatura-04-35.jpg"
+  },
+  {
+   "id": "fatura-04-37",
+   "member": "Template4_Instance37",
+   "split": "test",
+   "sha256": "da93cb3375252e976ef738ee74b0bea3f7325033aafc2e3b0423a12ac3f126fa",
+   "bytes": 39033,
+   "file": "fatura/fatura-04-37.jpg"
+  },
+  {
+   "id": "fatura-04-75",
+   "member": "Template4_Instance75",
+   "split": "test",
+   "sha256": "f02f80c8bcacabea20ca8a846e2b71e1cd999408178ce35de599cce6c1178b14",
+   "bytes": 37322,
+   "file": "fatura/fatura-04-75.jpg"
+  },
+  {
+   "id": "fatura-04-94",
+   "member": "Template4_Instance94",
+   "split": "test",
+   "sha256": "28a2af10f9d8839324b7096c49b10a1145dc2b802f252806a037094f3c32c41f",
+   "bytes": 39232,
+   "file": "fatura/fatura-04-94.jpg"
+  },
+  {
+   "id": "fatura-04-95",
+   "member": "Template4_Instance95",
+   "split": "test",
+   "sha256": "fd656ccc2300d8204d08e0e420ad68932508b36ecd578dce73a429cee99fcec9",
+   "bytes": 36332,
+   "file": "fatura/fatura-04-95.jpg"
+  },
+  {
+   "id": "fatura-05-177",
+   "member": "Template5_Instance177",
+   "split": "dev",
+   "sha256": "7192afcb117ceac3b7d21ce17b06245aaff34372d1148430fd34a49a69f5eb03",
+   "bytes": 46935,
+   "file": "fatura/fatura-05-177.jpg"
+  },
+  {
+   "id": "fatura-06-164",
+   "member": "Template6_Instance164",
+   "split": "dev",
+   "sha256": "9c421fa956c8561fab5f5618e17f464c3e974b17bef3a4a38e7e29cd4fb6bb05",
+   "bytes": 40120,
+   "file": "fatura/fatura-06-164.jpg"
+  },
+  {
+   "id": "fatura-07-16",
+   "member": "Template7_Instance16",
+   "split": "test",
+   "sha256": "9df3a6a464011a1bb96c1e565442c4ec1c5a1359b17b0fd767b212804bb32450",
+   "bytes": 38485,
+   "file": "fatura/fatura-07-16.jpg"
+  },
+  {
+   "id": "fatura-07-161",
+   "member": "Template7_Instance161",
+   "split": "test",
+   "sha256": "b20d866eba8731e60c91824409395bb9b4a379d3e50bfdbdc635064b39abfdf0",
+   "bytes": 37513,
+   "file": "fatura/fatura-07-161.jpg"
+  },
+  {
+   "id": "fatura-07-162",
+   "member": "Template7_Instance162",
+   "split": "test",
+   "sha256": "e3e51b937565937f7edcf1d9d73e88765d8a175321441ae7d53d0b4eddcdb4b3",
+   "bytes": 37510,
+   "file": "fatura/fatura-07-162.jpg"
+  },
+  {
+   "id": "fatura-07-24",
+   "member": "Template7_Instance24",
+   "split": "test",
+   "sha256": "326379a58fd8e84217a054945cf77de735bb92614f5f270a7a7d4968d3c681cc",
+   "bytes": 38718,
+   "file": "fatura/fatura-07-24.jpg"
+  },
+  {
+   "id": "fatura-07-28",
+   "member": "Template7_Instance28",
+   "split": "test",
+   "sha256": "c0d49f73c7039126ebaa47c0760ef2ffa0f9b314734a6efd1dae48f54adede02",
+   "bytes": 40324,
+   "file": "fatura/fatura-07-28.jpg"
+  },
+  {
+   "id": "fatura-07-36",
+   "member": "Template7_Instance36",
+   "split": "test",
+   "sha256": "da1cdb9b40236a0bf9066d431d739392526ff59e26bb4ffd06418f43a6d332d3",
+   "bytes": 39545,
+   "file": "fatura/fatura-07-36.jpg"
+  },
+  {
+   "id": "fatura-07-39",
+   "member": "Template7_Instance39",
+   "split": "test",
+   "sha256": "b7de4fc238089f692216c5df8365aef65ec652a37c48e6858a5bb803ae415b85",
+   "bytes": 40976,
+   "file": "fatura/fatura-07-39.jpg"
+  },
+  {
+   "id": "fatura-07-81",
+   "member": "Template7_Instance81",
+   "split": "test",
+   "sha256": "65f4a6a503653815cdfff760905745c1ce1d6725596faa805e3d4e3138021306",
+   "bytes": 42856,
+   "file": "fatura/fatura-07-81.jpg"
+  },
+  {
+   "id": "fatura-08-187",
+   "member": "Template8_Instance187",
+   "split": "dev",
+   "sha256": "4a6d19816bd1ba974d45513ecf3186535f72fa0b71a8734f9a441c03d02bc347",
+   "bytes": 54469,
+   "file": "fatura/fatura-08-187.jpg"
+  },
+  {
+   "id": "fatura-09-103",
+   "member": "Template9_Instance103",
+   "split": "dev",
+   "sha256": "ac53416da7056158c22721d2642c53878b12a9a332d275f010bd32e6409fdd77",
+   "bytes": 43654,
+   "file": "fatura/fatura-09-103.jpg"
+  },
+  {
+   "id": "fatura-10-107",
+   "member": "Template10_Instance107",
+   "split": "test",
+   "sha256": "ce9405a7ed41193c28006b90219160e5ee6d86cde18ff5e7510def2507541835",
+   "bytes": 43058,
+   "file": "fatura/fatura-10-107.jpg"
+  },
+  {
+   "id": "fatura-10-11",
+   "member": "Template10_Instance11",
+   "split": "test",
+   "sha256": "28364f580f2d670acb54003c8ed721718747e9b57a84fea41f5bf4ac7c6a729f",
+   "bytes": 41069,
+   "file": "fatura/fatura-10-11.jpg"
+  },
+  {
+   "id": "fatura-10-120",
+   "member": "Template10_Instance120",
+   "split": "test",
+   "sha256": "53fe4c179fda930d314b77674401e7986c836354ea9f5bca3d6932ea47eea5ab",
+   "bytes": 39721,
+   "file": "fatura/fatura-10-120.jpg"
+  },
+  {
+   "id": "fatura-10-152",
+   "member": "Template10_Instance152",
+   "split": "test",
+   "sha256": "3f9214378ce72a4b6557eedc3838afcb73b0b4c72691fb8c75776cf89e756106",
+   "bytes": 39027,
+   "file": "fatura/fatura-10-152.jpg"
+  },
+  {
+   "id": "fatura-10-157",
+   "member": "Template10_Instance157",
+   "split": "test",
+   "sha256": "39dd0184e6d467a698fc0c2c959f20a5061100789569bf5096ffabd5eb387e2d",
+   "bytes": 39354,
+   "file": "fatura/fatura-10-157.jpg"
+  },
+  {
+   "id": "fatura-10-184",
+   "member": "Template10_Instance184",
+   "split": "test",
+   "sha256": "92efb5c140b37f6757f43b585359d6e49baa1ae1550466eed1e93cfdc8dbc431",
+   "bytes": 40325,
+   "file": "fatura/fatura-10-184.jpg"
+  },
+  {
+   "id": "fatura-10-59",
+   "member": "Template10_Instance59",
+   "split": "test",
+   "sha256": "7be2eec4eba06ab3beaab2e390f58013aabcfba1866487b59590d12fabff86df",
+   "bytes": 36926,
+   "file": "fatura/fatura-10-59.jpg"
+  },
+  {
+   "id": "fatura-10-71",
+   "member": "Template10_Instance71",
+   "split": "test",
+   "sha256": "f39b3a7a101066e94b76cf4753a3851884165829f3351925ec1500ebab3ccf83",
+   "bytes": 36540,
+   "file": "fatura/fatura-10-71.jpg"
+  },
+  {
+   "id": "fatura-11-164",
+   "member": "Template11_Instance164",
+   "split": "dev",
+   "sha256": "53e92ac5e3042890a8180758ef8b7943470eac214d82f0dbb1ccd8d5b626d7c4",
+   "bytes": 31078,
+   "file": "fatura/fatura-11-164.jpg"
+  },
+  {
+   "id": "fatura-12-143",
+   "member": "Template12_Instance143",
+   "split": "test",
+   "sha256": "14633afe83921766e19a97bfbc420b1cfe973d45909d92dac8d9d5c9d508cc4d",
+   "bytes": 52366,
+   "file": "fatura/fatura-12-143.jpg"
+  },
+  {
+   "id": "fatura-12-190",
+   "member": "Template12_Instance190",
+   "split": "test",
+   "sha256": "c3bf875817c071cde2eb558338301eb99667f316df5a7a0b2d856c692384c7ba",
+   "bytes": 57242,
+   "file": "fatura/fatura-12-190.jpg"
+  },
+  {
+   "id": "fatura-12-194",
+   "member": "Template12_Instance194",
+   "split": "test",
+   "sha256": "e9a38a1f5c7344e0589115b93a3e3b6f85f24d6febe2ba9056112e4121587ed2",
+   "bytes": 53683,
+   "file": "fatura/fatura-12-194.jpg"
+  },
+  {
+   "id": "fatura-12-57",
+   "member": "Template12_Instance57",
+   "split": "test",
+   "sha256": "28f76f923fbc4c2004217210fb6c5c68ebdd38e7829b904c84954b0ed4777612",
+   "bytes": 51271,
+   "file": "fatura/fatura-12-57.jpg"
+  },
+  {
+   "id": "fatura-12-63",
+   "member": "Template12_Instance63",
+   "split": "test",
+   "sha256": "735de11dd0a76ebdcd4800eafc3474c685cbdbcb70a4e6c27500235050ce5166",
+   "bytes": 51924,
+   "file": "fatura/fatura-12-63.jpg"
+  },
+  {
+   "id": "fatura-12-67",
+   "member": "Template12_Instance67",
+   "split": "test",
+   "sha256": "cd92fdd7c2a9ac79215e09f4bebccf7cccf5edd7d89743021f0df835c4a1e023",
+   "bytes": 52893,
+   "file": "fatura/fatura-12-67.jpg"
+  },
+  {
+   "id": "fatura-12-7",
+   "member": "Template12_Instance7",
+   "split": "test",
+   "sha256": "fc6c0939943fcb17a4046117683a4157db338b31ac1b651504f8f76c2c9d1590",
+   "bytes": 58832,
+   "file": "fatura/fatura-12-7.jpg"
+  },
+  {
+   "id": "fatura-12-74",
+   "member": "Template12_Instance74",
+   "split": "test",
+   "sha256": "587b30b0379ea22c2d1ff44147e2fe43bfd407f0a723713c351d69b4235e7838",
+   "bytes": 55051,
+   "file": "fatura/fatura-12-74.jpg"
+  },
+  {
+   "id": "fatura-13-190",
+   "member": "Template13_Instance190",
+   "split": "dev",
+   "sha256": "47055d83bb52a25b2eec88942c0054d56c17c0e84b08bd2848f3a160a68f1709",
+   "bytes": 40218,
+   "file": "fatura/fatura-13-190.jpg"
+  },
+  {
+   "id": "fatura-14-169",
+   "member": "Template14_Instance169",
+   "split": "dev",
+   "sha256": "e429b8babab72c5bc5b94c3f247cc408da8eddc09bdfd2dc3d3d528e9e97ee33",
+   "bytes": 41462,
+   "file": "fatura/fatura-14-169.jpg"
+  },
+  {
+   "id": "fatura-15-198",
+   "member": "Template15_Instance198",
+   "split": "dev",
+   "sha256": "ca9cda4ff543f2b8fd5bc05d5567d77107cb29b100c10e33a8987b601f39b8ad",
+   "bytes": 39448,
+   "file": "fatura/fatura-15-198.jpg"
+  },
+  {
+   "id": "fatura-16-108",
+   "member": "Template16_Instance108",
+   "split": "dev",
+   "sha256": "15a0b557a418ad4ecda7aa8329f48e9cbfe5c37c1d43dd1c3dddecbe2f556b9d",
+   "bytes": 38903,
+   "file": "fatura/fatura-16-108.jpg"
+  },
+  {
+   "id": "fatura-17-94",
+   "member": "Template17_Instance94",
+   "split": "dev",
+   "sha256": "d850b4f41788554ae4eff36c2ab5bb7277776fbb2de65eca692591891d826eea",
+   "bytes": 42716,
+   "file": "fatura/fatura-17-94.jpg"
+  },
+  {
+   "id": "fatura-18-198",
+   "member": "Template18_Instance198",
+   "split": "dev",
+   "sha256": "2a28e966b1063af8616e533658f40358979dd742210475bd2c799cd207052b57",
+   "bytes": 37595,
+   "file": "fatura/fatura-18-198.jpg"
+  },
+  {
+   "id": "fatura-19-60",
+   "member": "Template19_Instance60",
+   "split": "dev",
+   "sha256": "0dea28c3c3f989b6074416d46a7aed65311b024b77063e904ddcd04585454fb1",
+   "bytes": 31879,
+   "file": "fatura/fatura-19-60.jpg"
+  },
+  {
+   "id": "fatura-20-85",
+   "member": "Template20_Instance85",
+   "split": "dev",
+   "sha256": "8a9c9b09c8fa6d888a320f6d3458a9a1c094374f52753c02c098fcbce02df90b",
+   "bytes": 34678,
+   "file": "fatura/fatura-20-85.jpg"
+  },
+  {
+   "id": "fatura-21-101",
+   "member": "Template21_Instance101",
+   "split": "dev",
+   "sha256": "b7c30470b47bc17a9272e65d8f4dfbbcc730fb3132a2ca1f92175629a0fe2246",
+   "bytes": 41470,
+   "file": "fatura/fatura-21-101.jpg"
+  },
+  {
+   "id": "fatura-22-87",
+   "member": "Template22_Instance87",
+   "split": "dev",
+   "sha256": "81797b590562b7db20a3c2b84f821716f3334c82fd9cdd5db165289d133be9f2",
+   "bytes": 33685,
+   "file": "fatura/fatura-22-87.jpg"
+  },
+  {
+   "id": "fatura-23-136",
+   "member": "Template23_Instance136",
+   "split": "dev",
+   "sha256": "8314ade8e41007e026efbbb9f65ffa4b7a27d21d33f3bada032d9bfa9d6d6131",
+   "bytes": 35598,
+   "file": "fatura/fatura-23-136.jpg"
+  },
+  {
+   "id": "fatura-24-175",
+   "member": "Template24_Instance175",
+   "split": "dev",
+   "sha256": "400800b3cbed4ca530a3cf19b4a6b30df666f5830623110c3ada21d2857628d1",
+   "bytes": 49179,
+   "file": "fatura/fatura-24-175.jpg"
+  },
+  {
+   "id": "fatura-25-118",
+   "member": "Template25_Instance118",
+   "split": "test",
+   "sha256": "d0897a39df6d88ca5281e061023dba73cb53db326c14091f41ad4e8fdedc89b2",
+   "bytes": 44326,
+   "file": "fatura/fatura-25-118.jpg"
+  },
+  {
+   "id": "fatura-25-124",
+   "member": "Template25_Instance124",
+   "split": "test",
+   "sha256": "6a698e9d4d2167818343805ea309b05384543c7529a24e54c2624abf00de7ad6",
+   "bytes": 39916,
+   "file": "fatura/fatura-25-124.jpg"
+  },
+  {
+   "id": "fatura-25-130",
+   "member": "Template25_Instance130",
+   "split": "test",
+   "sha256": "db0f2db64ca880d10af1e4570d0854e2a7d88fd22d7fda5532a4ef3aab85393b",
+   "bytes": 37255,
+   "file": "fatura/fatura-25-130.jpg"
+  },
+  {
+   "id": "fatura-25-143",
+   "member": "Template25_Instance143",
+   "split": "test",
+   "sha256": "caca2a0804ebd97a801f971e40ede9f426060d42ff15188b68173f3b0b454088",
+   "bytes": 36341,
+   "file": "fatura/fatura-25-143.jpg"
+  },
+  {
+   "id": "fatura-25-22",
+   "member": "Template25_Instance22",
+   "split": "test",
+   "sha256": "348857e06e60d3e3384dbe2cb108a33a2af7ce684a291b3610d78ab1d7c0c867",
+   "bytes": 37750,
+   "file": "fatura/fatura-25-22.jpg"
+  },
+  {
+   "id": "fatura-25-35",
+   "member": "Template25_Instance35",
+   "split": "test",
+   "sha256": "fb033455958a890f0a5fce11c255db31fc98fceac9effaa750ea00a200f666e6",
+   "bytes": 39639,
+   "file": "fatura/fatura-25-35.jpg"
+  },
+  {
+   "id": "fatura-25-37",
+   "member": "Template25_Instance37",
+   "split": "test",
+   "sha256": "67ec67c09db1f76b2c1039548c4388540298e5ad722dbcb8e3c989e658363bbd",
+   "bytes": 40773,
+   "file": "fatura/fatura-25-37.jpg"
+  },
+  {
+   "id": "fatura-25-90",
+   "member": "Template25_Instance90",
+   "split": "test",
+   "sha256": "1fd71bb79f055ce9cdc8f7e9a16482bf469fd9f4806676c2be77a874668f8ede",
+   "bytes": 40334,
+   "file": "fatura/fatura-25-90.jpg"
+  },
+  {
+   "id": "fatura-26-78",
+   "member": "Template26_Instance78",
+   "split": "dev",
+   "sha256": "7df71c2b36927c56d400113fb2c17118745131da91c308df6a11142a6886d7e2",
+   "bytes": 36048,
+   "file": "fatura/fatura-26-78.jpg"
+  },
+  {
+   "id": "fatura-27-20",
+   "member": "Template27_Instance20",
+   "split": "dev",
+   "sha256": "809e57e02985874df7920b34beec21baf2e53f7b9eae477e14fbd7e004b5b9e6",
+   "bytes": 43090,
+   "file": "fatura/fatura-27-20.jpg"
+  },
+  {
+   "id": "fatura-28-101",
+   "member": "Template28_Instance101",
+   "split": "dev",
+   "sha256": "ee1cf2cfe9c1773d6e4598cdde4da1d2eb4eaa4c0c6863a2e8e632fc82e677e4",
+   "bytes": 39263,
+   "file": "fatura/fatura-28-101.jpg"
+  },
+  {
+   "id": "fatura-29-72",
+   "member": "Template29_Instance72",
+   "split": "dev",
+   "sha256": "c73c2bf21d29689c134c865e8457278ffdc9aa857bd60b05dce3f207b45dd329",
+   "bytes": 54154,
+   "file": "fatura/fatura-29-72.jpg"
+  },
+  {
+   "id": "fatura-30-104",
+   "member": "Template30_Instance104",
+   "split": "dev",
+   "sha256": "f6c5ba13d9bfb4abe37dc40ccf3525cefbff1b9073beb28667f29220d749cdec",
+   "bytes": 37252,
+   "file": "fatura/fatura-30-104.jpg"
+  },
+  {
+   "id": "fatura-31-65",
+   "member": "Template31_Instance65",
+   "split": "dev",
+   "sha256": "2baa930af12888d998c2080b702a2b55d5a786c62c0edf10bfed71593dedb567",
+   "bytes": 39084,
+   "file": "fatura/fatura-31-65.jpg"
+  },
+  {
+   "id": "fatura-32-102",
+   "member": "Template32_Instance102",
+   "split": "test",
+   "sha256": "077b3616981e7a9af28b9ce82abf88cedb6777ec929c83858c4040e91028781f",
+   "bytes": 37149,
+   "file": "fatura/fatura-32-102.jpg"
+  },
+  {
+   "id": "fatura-32-131",
+   "member": "Template32_Instance131",
+   "split": "test",
+   "sha256": "e9a8a76d027fa0261d947cdfb52ef78658157d9e64053acd7f057bedbd55bcc8",
+   "bytes": 31762,
+   "file": "fatura/fatura-32-131.jpg"
+  },
+  {
+   "id": "fatura-32-165",
+   "member": "Template32_Instance165",
+   "split": "test",
+   "sha256": "58ed8f91b8a3f2c16d93c9b87a87468231baa1651256fd7456d6e828d3decf1f",
+   "bytes": 35565,
+   "file": "fatura/fatura-32-165.jpg"
+  },
+  {
+   "id": "fatura-32-197",
+   "member": "Template32_Instance197",
+   "split": "test",
+   "sha256": "dbf0b81e595c2ae6eb932a7867cd9c755a3f76c53c5898543baf3d6ce69a3c31",
+   "bytes": 30990,
+   "file": "fatura/fatura-32-197.jpg"
+  },
+  {
+   "id": "fatura-32-47",
+   "member": "Template32_Instance47",
+   "split": "test",
+   "sha256": "9ebe6f9dca3d88a73e3490ded8b47e48df215f925c74356ee304989b98e8bfc2",
+   "bytes": 31350,
+   "file": "fatura/fatura-32-47.jpg"
+  },
+  {
+   "id": "fatura-32-76",
+   "member": "Template32_Instance76",
+   "split": "test",
+   "sha256": "082f8e8024a52cf011de7dcca17f3b06e2d83773226d0cbb196996cda3847cc2",
+   "bytes": 35468,
+   "file": "fatura/fatura-32-76.jpg"
+  },
+  {
+   "id": "fatura-32-9",
+   "member": "Template32_Instance9",
+   "split": "test",
+   "sha256": "32888a163f76c0c128caf187c620b2e4e401cc07f18f816dd373594ebbaac48f",
+   "bytes": 31172,
+   "file": "fatura/fatura-32-9.jpg"
+  },
+  {
+   "id": "fatura-32-97",
+   "member": "Template32_Instance97",
+   "split": "test",
+   "sha256": "abf982ab73df13f8bf234a1368b343c02f43d8a307017bdd3f23eaaf449d6f08",
+   "bytes": 36641,
+   "file": "fatura/fatura-32-97.jpg"
+  },
+  {
+   "id": "fatura-33-47",
+   "member": "Template33_Instance47",
+   "split": "dev",
+   "sha256": "e1923d64bb67cc610531a85f2a81baa5ef08544eef166d48532c24f8c62d2a91",
+   "bytes": 43799,
+   "file": "fatura/fatura-33-47.jpg"
+  },
+  {
+   "id": "fatura-34-125",
+   "member": "Template34_Instance125",
+   "split": "dev",
+   "sha256": "3cb9d93ebea63e960d9c083e243f8fa96212018b46105f447fee91624e2b7cb4",
+   "bytes": 35698,
+   "file": "fatura/fatura-34-125.jpg"
+  },
+  {
+   "id": "fatura-35-156",
+   "member": "Template35_Instance156",
+   "split": "dev",
+   "sha256": "2eda66db6e8894876d09c7f189b302f50664784c78557af6be8c22e9b765b3cd",
+   "bytes": 45920,
+   "file": "fatura/fatura-35-156.jpg"
+  },
+  {
+   "id": "fatura-36-52",
+   "member": "Template36_Instance52",
+   "split": "dev",
+   "sha256": "7341556c2aa15714b70071379a42f4e83858ed4ae738d822a35fd9baca54b933",
+   "bytes": 42859,
+   "file": "fatura/fatura-36-52.jpg"
+  },
+  {
+   "id": "fatura-37-188",
+   "member": "Template37_Instance188",
+   "split": "dev",
+   "sha256": "1fb4a08262842eb7ce44c0bf4ef6313af401251d86c18c94641269ac09b1dfa8",
+   "bytes": 36251,
+   "file": "fatura/fatura-37-188.jpg"
+  },
+  {
+   "id": "fatura-38-41",
+   "member": "Template38_Instance41",
+   "split": "dev",
+   "sha256": "19ec4317776e83362611b4c23a4a5b219cbc5ad55fcc201274f0b17a4d650eb6",
+   "bytes": 45995,
+   "file": "fatura/fatura-38-41.jpg"
+  },
+  {
+   "id": "fatura-39-149",
+   "member": "Template39_Instance149",
+   "split": "test",
+   "sha256": "21c81a08d1ec2bbc20611c6d98b9707d6e3a43f20cdf8a749ef05f4411490c17",
+   "bytes": 44180,
+   "file": "fatura/fatura-39-149.jpg"
+  },
+  {
+   "id": "fatura-39-169",
+   "member": "Template39_Instance169",
+   "split": "test",
+   "sha256": "412211459479f2d1cdd148a5553011e8c14a2074d366ccc7e6887121be14857a",
+   "bytes": 44548,
+   "file": "fatura/fatura-39-169.jpg"
+  },
+  {
+   "id": "fatura-39-22",
+   "member": "Template39_Instance22",
+   "split": "test",
+   "sha256": "a4fd11aede97745264a552f40c26623b44db85982531ac0248ea261645a25d93",
+   "bytes": 40632,
+   "file": "fatura/fatura-39-22.jpg"
+  },
+  {
+   "id": "fatura-39-37",
+   "member": "Template39_Instance37",
+   "split": "test",
+   "sha256": "5f3659ee5204f7a92965db68ed80bbe04899f01bdda15c197f1f58c23bc47df5",
+   "bytes": 47851,
+   "file": "fatura/fatura-39-37.jpg"
+  },
+  {
+   "id": "fatura-39-50",
+   "member": "Template39_Instance50",
+   "split": "test",
+   "sha256": "04d5a070d812de1106b3a3a5bee76e2404a445bae0a492a029ef5feb00953226",
+   "bytes": 42320,
+   "file": "fatura/fatura-39-50.jpg"
+  },
+  {
+   "id": "fatura-39-65",
+   "member": "Template39_Instance65",
+   "split": "test",
+   "sha256": "f5a4bba3a79ea16f235aeaf28691b5ca1bcd709f3580b86790fd1625797677e8",
+   "bytes": 48076,
+   "file": "fatura/fatura-39-65.jpg"
+  },
+  {
+   "id": "fatura-39-67",
+   "member": "Template39_Instance67",
+   "split": "test",
+   "sha256": "9d149ee1857a72905f02eaca147289e0126ea93d38e78da8f3985eaa7d3a0391",
+   "bytes": 47342,
+   "file": "fatura/fatura-39-67.jpg"
+  },
+  {
+   "id": "fatura-39-78",
+   "member": "Template39_Instance78",
+   "split": "test",
+   "sha256": "c009312b12cb8845a749468bfa8d05faf6de9b167d0f4219e3390b848d7d0696",
+   "bytes": 40718,
+   "file": "fatura/fatura-39-78.jpg"
+  },
+  {
+   "id": "fatura-40-183",
+   "member": "Template40_Instance183",
+   "split": "dev",
+   "sha256": "71ddb6413786a81e9683fd082e01bd54a524370a1e9773644567e7d147d0eb85",
+   "bytes": 42091,
+   "file": "fatura/fatura-40-183.jpg"
+  },
+  {
+   "id": "fatura-41-62",
+   "member": "Template41_Instance62",
+   "split": "dev",
+   "sha256": "60fac8966864135f2b43efb07f4656933eba54bfadcd24218cfffb2329aa869e",
+   "bytes": 45900,
+   "file": "fatura/fatura-41-62.jpg"
+  },
+  {
+   "id": "fatura-42-116",
+   "member": "Template42_Instance116",
+   "split": "dev",
+   "sha256": "b9688adab3e45a1f0e4cf7c922d3cc36b116720f5e5849714b2197c8ca4cc525",
+   "bytes": 33489,
+   "file": "fatura/fatura-42-116.jpg"
+  },
+  {
+   "id": "fatura-43-172",
+   "member": "Template43_Instance172",
+   "split": "dev",
+   "sha256": "7d59e8ab9904245c1eed258391a02e47fa9a5590fbbefc962c3a73b840f9a039",
+   "bytes": 43212,
+   "file": "fatura/fatura-43-172.jpg"
+  },
+  {
+   "id": "fatura-44-20",
+   "member": "Template44_Instance20",
+   "split": "dev",
+   "sha256": "969e75ffd40ee52ceee2ff2a56d312fd1fb1070dba4623f0ca7d0e3b65bc72f9",
+   "bytes": 38476,
+   "file": "fatura/fatura-44-20.jpg"
+  },
+  {
+   "id": "fatura-45-114",
+   "member": "Template45_Instance114",
+   "split": "dev",
+   "sha256": "541b32b9e33b28d5a7e40bbf627fcb6f328c74f8bcbce07c826737e548de6b7a",
+   "bytes": 43150,
+   "file": "fatura/fatura-45-114.jpg"
+  },
+  {
+   "id": "fatura-46-123",
+   "member": "Template46_Instance123",
+   "split": "dev",
+   "sha256": "603d3a1646ecd9873f581fa9d64a4b9038f676209f537a71b762d78c90195e08",
+   "bytes": 42735,
+   "file": "fatura/fatura-46-123.jpg"
+  },
+  {
+   "id": "fatura-47-126",
+   "member": "Template47_Instance126",
+   "split": "dev",
+   "sha256": "8b59157090758708198c8c7d8e1bb19063cc34f93f8647707ad1b6375be88597",
+   "bytes": 34703,
+   "file": "fatura/fatura-47-126.jpg"
+  },
+  {
+   "id": "fatura-48-59",
+   "member": "Template48_Instance59",
+   "split": "dev",
+   "sha256": "9812b7ea7fae8ac50114c3a655f2c2acf0976c343a032575da20c4be1c396e26",
+   "bytes": 53273,
+   "file": "fatura/fatura-48-59.jpg"
+  },
+  {
+   "id": "fatura-49-12",
+   "member": "Template49_Instance12",
+   "split": "test",
+   "sha256": "67abb76eb967ab0a08b29e131699cb38ebd62fc1445ca77328ab5ae82a493a8b",
+   "bytes": 49012,
+   "file": "fatura/fatura-49-12.jpg"
+  },
+  {
+   "id": "fatura-49-131",
+   "member": "Template49_Instance131",
+   "split": "test",
+   "sha256": "94d53e40b902232c3bbf4e4dfa8a31c710d809ff3aab3941b3398eab2e83696a",
+   "bytes": 46965,
+   "file": "fatura/fatura-49-131.jpg"
+  },
+  {
+   "id": "fatura-49-141",
+   "member": "Template49_Instance141",
+   "split": "test",
+   "sha256": "156b7d8eb927bffbf8e58d30c0a1341b4a38d2985d8cdb066929f207f85ad545",
+   "bytes": 47629,
+   "file": "fatura/fatura-49-141.jpg"
+  },
+  {
+   "id": "fatura-49-171",
+   "member": "Template49_Instance171",
+   "split": "test",
+   "sha256": "dfa6be24452a1cb4a9d606736ba568e8bb1007e66b33201ce2c21dc0b640f4ef",
+   "bytes": 44195,
+   "file": "fatura/fatura-49-171.jpg"
+  },
+  {
+   "id": "fatura-49-57",
+   "member": "Template49_Instance57",
+   "split": "test",
+   "sha256": "7c1ca7a72ac77e0bbfeb8f4c991c00acdb242b9af7816840587d1bff72299e83",
+   "bytes": 48803,
+   "file": "fatura/fatura-49-57.jpg"
+  },
+  {
+   "id": "fatura-49-6",
+   "member": "Template49_Instance6",
+   "split": "test",
+   "sha256": "6ff973360cf1b441b4f01d5258b3f51c54061e58bb22555b815f3412aefa499f",
+   "bytes": 47002,
+   "file": "fatura/fatura-49-6.jpg"
+  },
+  {
+   "id": "fatura-49-78",
+   "member": "Template49_Instance78",
+   "split": "test",
+   "sha256": "f962e7f520352f11ba1d5177bcd1c360de1cf596ca8e035fece46b2f2c7a6c19",
+   "bytes": 46201,
+   "file": "fatura/fatura-49-78.jpg"
+  },
+  {
+   "id": "fatura-49-98",
+   "member": "Template49_Instance98",
+   "split": "test",
+   "sha256": "a88f97ab59b74ff22fb75d006dd5869cf2a4b09c59fdf075c56cf96a8310a976",
+   "bytes": 42283,
+   "file": "fatura/fatura-49-98.jpg"
+  },
+  {
+   "id": "fatura-50-118",
+   "member": "Template50_Instance118",
+   "split": "test",
+   "sha256": "aa7200f2cb6fa380ea4cd71c9b26f08f003b504b3b8f9b0ca4b0b5c31ca418d9",
+   "bytes": 50482,
+   "file": "fatura/fatura-50-118.jpg"
+  },
+  {
+   "id": "fatura-50-145",
+   "member": "Template50_Instance145",
+   "split": "test",
+   "sha256": "d6804d3d14e4378d81f8ddb3ab896842692808874be0ee294637dd17d0aebfb2",
+   "bytes": 49502,
+   "file": "fatura/fatura-50-145.jpg"
+  },
+  {
+   "id": "fatura-50-148",
+   "member": "Template50_Instance148",
+   "split": "test",
+   "sha256": "6e5262e681211802dc168feb54869b402794a673d457533164304c136fbe916b",
+   "bytes": 51712,
+   "file": "fatura/fatura-50-148.jpg"
+  },
+  {
+   "id": "fatura-50-155",
+   "member": "Template50_Instance155",
+   "split": "test",
+   "sha256": "e3ea6c2f4eac63bb1d6a655720704c3473ada856d4251fd0186682c068309ec6",
+   "bytes": 51939,
+   "file": "fatura/fatura-50-155.jpg"
+  },
+  {
+   "id": "fatura-50-159",
+   "member": "Template50_Instance159",
+   "split": "test",
+   "sha256": "4c51c11f199b835b7022a6ed0aeacdc8e414f00d8cd1ea8ba383580d2dcfb3d3",
+   "bytes": 51302,
+   "file": "fatura/fatura-50-159.jpg"
+  },
+  {
+   "id": "fatura-50-42",
+   "member": "Template50_Instance42",
+   "split": "test",
+   "sha256": "cf35000aa70682c9f7f64c4fa0a1280df4bed2747aaa07ff0f1f93cf6f36a951",
+   "bytes": 47294,
+   "file": "fatura/fatura-50-42.jpg"
+  },
+  {
+   "id": "fatura-50-44",
+   "member": "Template50_Instance44",
+   "split": "test",
+   "sha256": "6211f9520936178dc21f151ea5a131deb7d36618cf8d2aebde8b464f650ef4b5",
+   "bytes": 53647,
+   "file": "fatura/fatura-50-44.jpg"
+  },
+  {
+   "id": "fatura-50-61",
+   "member": "Template50_Instance61",
+   "split": "test",
+   "sha256": "4fc2014a5506edc26d4a2de36fc2128313032df5d9a40147a5e66c10d3fc8aad",
+   "bytes": 46455,
+   "file": "fatura/fatura-50-61.jpg"
+  }
+ ]
+}

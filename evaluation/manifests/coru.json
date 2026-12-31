@@ -1,0 +1,1132 @@
+{
+ "name": "coru",
+ "title": "CORU / ReceiptSense (receipt photos, Egypt)",
+ "category": "real_photo",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "home": "https://huggingface.co/datasets/abdoelsayed/CORU",
+ "citation": "Abdallah et al. CORU: Comprehensive Post-OCR Parsing and Receipt Understanding Dataset. 2024.",
+ "selected_on": "2026-12-31",
+ "files": [
+  {
+   "id": "coru-000",
+   "member": "21f88812-a7a5-4e4d-af56-072054d2f85d",
+   "split": "dev",
+   "sha256": "5fba2d1674287120a037e1656b33889908cdee8b862f8c020e373f2749b46b63",
+   "bytes": 277420,
+   "file": "coru/coru-000.jpg"
+  },
+  {
+   "id": "coru-001",
+   "member": "1adf60ac-706e-4849-89a5-441c0cca7107",
+   "split": "dev",
+   "sha256": "959d1655813ff24284c985c5bf1d45bc04f93c2edd2cb6bbfa64b4c80ba48482",
+   "bytes": 1275079,
+   "file": "coru/coru-001.jpg"
+  },
+  {
+   "id": "coru-002",
+   "member": "fc06305d-5592-4eba-bf9a-5f2b353950a2",
+   "split": "dev",
+   "sha256": "6fadc064bf0e853b19743c3bcef9dd1f9f607b01865b488f43f4b4e293973607",
+   "bytes": 3307233,
+   "file": "coru/coru-002.jpg"
+  },
+  {
+   "id": "coru-003",
+   "member": "5f1c4605-8c0f-4daf-987b-0b40c1dca247",
+   "split": "dev",
+   "sha256": "9ea0b0f121d85c5e023237ac24f38e2c4223a6deb819a1c7b8dddc4bf394a4fb",
+   "bytes": 1221940,
+   "file": "coru/coru-003.jpg"
+  },
+  {
+   "id": "coru-004",
+   "member": "1af42816-0bb3-4642-bffc-86bacfeddbfb",
+   "split": "dev",
+   "sha256": "76ff31eab2ee99bb31ef7f5a66c698e222c2039681dab789cb3c8cb4c05f4a02",
+   "bytes": 1690314,
+   "file": "coru/coru-004.jpg"
+  },
+  {
+   "id": "coru-005",
+   "member": "eb616aaa-e842-45a0-975e-198b3f6b2fa8",
+   "split": "dev",
+   "sha256": "b6fabc495dd0c193e77760e91f7536c7508ca1494a6843b65c5b610e54cbe758",
+   "bytes": 806077,
+   "file": "coru/coru-005.jpg"
+  },
+  {
+   "id": "coru-006",
+   "member": "8ecd1333-8dcc-4d62-b340-91b625281e98",
+   "split": "dev",
+   "sha256": "1c6e5f214f51bcf00dfe62cb2db7e1e74324ac1925601b0449cc910abaa014d4",
+   "bytes": 4357787,
+   "file": "coru/coru-006.jpg"
+  },
+  {
+   "id": "coru-007",
+   "member": "9ccd8ed0-34cf-4f94-af99-095ea94ca764",
+   "split": "dev",
+   "sha256": "aece12c02226d8e8e9d21b6ba9122b174326f0f0a74a5d1352f9d0497bae025c",
+   "bytes": 374966,
+   "file": "coru/coru-007.jpg"
+  },
+  {
+   "id": "coru-008",
+   "member": "0f4d2f60-ec9b-486b-a42f-4bb28ace4bad",
+   "split": "dev",
+   "sha256": "4e2322fa1de78eb9d613720de705b40afc78bbfce682dc47d18988afffdbcd5a",
+   "bytes": 726727,
+   "file": "coru/coru-008.jpg"
+  },
+  {
+   "id": "coru-009",
+   "member": "6e06c9a7-0cb1-4662-ba81-1e2b59db212c",
+   "split": "dev",
+   "sha256": "ee7d3798fc20402c1547f24e997c8ff260d91abac40c8d44c6a6ad199b0bc0e9",
+   "bytes": 152401,
+   "file": "coru/coru-009.jpg"
+  },
+  {
+   "id": "coru-010",
+   "member": "fdd4931a-17c5-492f-86b2-95043e566efe",
+   "split": "dev",
+   "sha256": "b1a0306afa34c8db73cee12335a8ae9f4840b7a4b9711e1cc1bc48d265dd550d",
+   "bytes": 830238,
+   "file": "coru/coru-010.jpg"
+  },
+  {
+   "id": "coru-011",
+   "member": "7a666318-a9f8-4196-a0e4-319cb4cf9e16",
+   "split": "dev",
+   "sha256": "2a54ccf34c47f6ba39e6bdcf16262e50c86450b0f40b51b0b7fe91bdb7978fa4",
+   "bytes": 645154,
+   "file": "coru/coru-011.jpg"
+  },
+  {
+   "id": "coru-012",
+   "member": "8f0670e1-e057-41f8-9aca-7711d66356b6",
+   "split": "dev",
+   "sha256": "f7e6addd3ef5f209e23900938e4ed76f6ab439f1e111ef2e9b4437ea546023bd",
+   "bytes": 1379589,
+   "file": "coru/coru-012.jpg"
+  },
+  {
+   "id": "coru-013",
+   "member": "f5eb272f-c670-4876-8b49-7c66f24164cf",
+   "split": "dev",
+   "sha256": "5a1fedf64cf64aa0aa11507290a6156f7cacd4e6899bf961cbd149411abf2581",
+   "bytes": 2388565,
+   "file": "coru/coru-013.jpg"
+  },
+  {
+   "id": "coru-014",
+   "member": "3938aee2-ccff-461f-a21c-ac53bf59d5ae",
+   "split": "dev",
+   "sha256": "d27b931e3d6b62ec989d3b2ab9cd310cf86a19970e08edc577bd12c9afe19838",
+   "bytes": 1439994,
+   "file": "coru/coru-014.jpg"
+  },
+  {
+   "id": "coru-015",
+   "member": "412430a3-6644-47b4-879d-65807758b6ba",
+   "split": "dev",
+   "sha256": "7a2bfda8ff0cae3131f4f2643f6701f693b5a1f37e716999f5af47c808a0a7af",
+   "bytes": 1164966,
+   "file": "coru/coru-015.jpg"
+  },
+  {
+   "id": "coru-016",
+   "member": "8d64ff38-fa8b-479f-bbdd-2bccd92ad0b9",
+   "split": "dev",
+   "sha256": "722335fc8d59bf3ec26d1d4b9f4f19880405b8ff7a9cf8b27f0d3b48a042ea00",
+   "bytes": 535822,
+   "file": "coru/coru-016.jpg"
+  },
+  {
+   "id": "coru-017",
+   "member": "3e1d0ffa-cac9-4159-8d02-1b0c5b887c82",
+   "split": "dev",
+   "sha256": "572fb43c7a702230ab8b7e00e4590e2542599f0687c1610296f177c07300b056",
+   "bytes": 123995,
+   "file": "coru/coru-017.jpg"
+  },
+  {
+   "id": "coru-018",
+   "member": "dba4cfef-4af6-4e0b-841c-f7767dfea166",
+   "split": "dev",
+   "sha256": "9606c2f99e7ec704c78aba1aa31c801d83958de95967f1ea79263a7469e97974",
+   "bytes": 1463548,
+   "file": "coru/coru-018.jpg"
+  },
+  {
+   "id": "coru-019",
+   "member": "396d04d7-23a7-4ab5-b165-2ad547955234",
+   "split": "dev",
+   "sha256": "8b86c55fe430d3e6d52396c2335b55bace30699edd02431f17de07811074db6d",
+   "bytes": 560143,
+   "file": "coru/coru-019.jpg"
+  },
+  {
+   "id": "coru-020",
+   "member": "7bcdef63-66cd-4bf1-96eb-b3808b5f170b",
+   "split": "dev",
+   "sha256": "ebb8066dbe89ea572f301abd4b02ba1e2d72102c07cf91455ef5f53981d15610",
+   "bytes": 176350,
+   "file": "coru/coru-020.jpg"
+  },
+  {
+   "id": "coru-021",
+   "member": "f22a63cf-a9d0-4f28-a564-6ded8f169235",
+   "split": "dev",
+   "sha256": "4ab88cdcfb6641f9643690efc323041b5db45fb4d7cbe2a2b96c4fd386dc165e",
+   "bytes": 191336,
+   "file": "coru/coru-021.jpg"
+  },
+  {
+   "id": "coru-022",
+   "member": "f20d861c-7c1c-44b1-b4c8-35623242f434",
+   "split": "dev",
+   "sha256": "abdf80fa9ee40f58031ba952b5287399725530b3c5747c351e34bc8e588239a9",
+   "bytes": 217663,
+   "file": "coru/coru-022.jpg"
+  },
+  {
+   "id": "coru-023",
+   "member": "3c22f02a-f76f-4693-b0a9-d10096d80a16",
+   "split": "dev",
+   "sha256": "b933bd7669ac57aea4ed5fb6dc91ed13b7913d8834691e357e363a6e2d26438d",
+   "bytes": 2870547,
+   "file": "coru/coru-023.jpg"
+  },
+  {
+   "id": "coru-024",
+   "member": "271a80d6-4a56-47a8-8eff-e7db390fd0b0",
+   "split": "dev",
+   "sha256": "fcf0aeac1e956520003f5748d6a37b75b4da758f3162b4d1092a5bf19a8fd455",
+   "bytes": 35010,
+   "file": "coru/coru-024.jpg"
+  },
+  {
+   "id": "coru-025",
+   "member": "6a0b7f7b-d321-44a0-894c-3d8a75a85088",
+   "split": "dev",
+   "sha256": "415bf5cf09886e1b306d6391714785bcb9a2d6ba50cc97f461a12ecb9739e450",
+   "bytes": 175725,
+   "file": "coru/coru-025.jpg"
+  },
+  {
+   "id": "coru-026",
+   "member": "f6926485-f75c-4603-a5bc-991e72231c1d",
+   "split": "dev",
+   "sha256": "35963c2f31d4ffe2b0b1db577bdd7af06f5d0911f704d8d0f4c8cf80f679758b",
+   "bytes": 1547235,
+   "file": "coru/coru-026.jpg"
+  },
+  {
+   "id": "coru-027",
+   "member": "312c4715-b50d-4968-b97f-a6f62ee4a606",
+   "split": "dev",
+   "sha256": "8084aeba74fea4cf661384f9989d187b8c71d7506aa446dba4ccea42bbc11590",
+   "bytes": 3179181,
+   "file": "coru/coru-027.jpg"
+  },
+  {
+   "id": "coru-028",
+   "member": "1a1a9432-fd5c-407a-aa23-27f41979bd0c",
+   "split": "dev",
+   "sha256": "a0433a0e53c8d545f4bedb0df313fd53c355d2e598be687f455e5c7ec0858b9a",
+   "bytes": 5831335,
+   "file": "coru/coru-028.jpg"
+  },
+  {
+   "id": "coru-029",
+   "member": "1becc60b-a346-465a-9c92-341606b404ef",
+   "split": "dev",
+   "sha256": "1fa4e25680749d7e5a260dcf5ae64462e20ea39c2c51e6b40e0be8a374e30a22",
+   "bytes": 368598,
+   "file": "coru/coru-029.jpg"
+  },
+  {
+   "id": "coru-030",
+   "member": "9c40eebb-f658-4bf6-a39c-cf945e58678a",
+   "split": "dev",
+   "sha256": "eed60afbbe3740e03c181fa6b9ee214553915a690b72e01d38457f12f26c34d5",
+   "bytes": 3578131,
+   "file": "coru/coru-030.jpg"
+  },
+  {
+   "id": "coru-031",
+   "member": "f53d6fd6-5682-45cf-baa1-fc6589160520",
+   "split": "dev",
+   "sha256": "13b380a05d8e1368c0458d7d7cf564247e1953ac6f921aad10c77b020cc8be0c",
+   "bytes": 214739,
+   "file": "coru/coru-031.jpg"
+  },
+  {
+   "id": "coru-032",
+   "member": "f65e90e5-064e-490e-b715-277d7eee5962",
+   "split": "dev",
+   "sha256": "e6ce513c9769f5830324b056f8353d5285f74a25141058785fd211502105b380",
+   "bytes": 932983,
+   "file": "coru/coru-032.jpg"
+  },
+  {
+   "id": "coru-033",
+   "member": "8c2a67d3-f3a2-4798-b26b-7f0ed5a1fa6b",
+   "split": "dev",
+   "sha256": "4af7b7824d94398411ea2463507aa021832849e0a898e4732a20810bf14a11f8",
+   "bytes": 734745,
+   "file": "coru/coru-033.jpg"
+  },
+  {
+   "id": "coru-034",
+   "member": "22f2ee86-1fb5-41bb-8bfc-ff7001791903",
+   "split": "dev",
+   "sha256": "308a7e4196e45ed8c6e73d7227d18e4122cc69770873d5e331daec6ac0b80e6c",
+   "bytes": 406887,
+   "file": "coru/coru-034.png"
+  },
+  {
+   "id": "coru-035",
+   "member": "4b40f737-ea1d-4bd2-b36a-ed0125fa09b3",
+   "split": "dev",
+   "sha256": "daf6d54dd1db86106ef62dd3f954bae1d5dfe04021408d4d1e501ef867005461",
+   "bytes": 605529,
+   "file": "coru/coru-035.jpg"
+  },
+  {
+   "id": "coru-036",
+   "member": "f318a85e-72cc-4cd0-9e95-a87fe3776388",
+   "split": "dev",
+   "sha256": "338ab5909b7a154c3163057cebdf1f258f6f1fae56b40ab17c07325f2900d019",
+   "bytes": 3526586,
+   "file": "coru/coru-036.jpg"
+  },
+  {
+   "id": "coru-037",
+   "member": "23336693-1811-4c93-908d-e7c5496f85dd",
+   "split": "dev",
+   "sha256": "9c20b39d5ff09e03bc52882f7ee6b7f3c3191ea9aa86d67a54c3b681b9ce3706",
+   "bytes": 2970462,
+   "file": "coru/coru-037.jpg"
+  },
+  {
+   "id": "coru-038",
+   "member": "9cfa6d0d-584a-4162-9386-dc00a85ee75f",
+   "split": "dev",
+   "sha256": "188e2efe0c23d480fb0f37b6ff53411490ea8dd35f7c79d0206d76b70676fd6b",
+   "bytes": 1859338,
+   "file": "coru/coru-038.jpg"
+  },
+  {
+   "id": "coru-039",
+   "member": "08001506-8bc3-4cd8-8aa2-4ec3c68eb11e",
+   "split": "dev",
+   "sha256": "b007b81c0ccbe5aa0b3270722744dcdf0e6f2871d0ad7cdd2565de5c64e64ae9",
+   "bytes": 442553,
+   "file": "coru/coru-039.jpg"
+  },
+  {
+   "id": "coru-040",
+   "member": "5e500ee4-aece-4af2-b033-689f0dde848d",
+   "split": "test",
+   "sha256": "7e52889d8694b1d425a938a585ffe43105189dc8b96155541226ed7765aa5f22",
+   "bytes": 1251237,
+   "file": "coru/coru-040.jpg"
+  },
+  {
+   "id": "coru-041",
+   "member": "3d568aad-f387-4e51-8504-ee67456501ae",
+   "split": "test",
+   "sha256": "577140f01c6235c54cbf7fd80fdafe618fa32a009cc5dd37089fa915176ae283",
+   "bytes": 454790,
+   "file": "coru/coru-041.jpg"
+  },
+  {
+   "id": "coru-042",
+   "member": "1f8af33b-ded9-4df3-aaab-0ff88c9f47e5",
+   "split": "test",
+   "sha256": "c4dba32e4f312c4260a11b7322e25a5505f3eb3905739248ae0248ddf9c36e95",
+   "bytes": 2283894,
+   "file": "coru/coru-042.jpg"
+  },
+  {
+   "id": "coru-043",
+   "member": "10adc20c-47a9-45da-9f3e-bdbaf06712cd",
+   "split": "test",
+   "sha256": "d68f06cc13a7fc414b0663d8bb8aa619bbf420f426d1149b714d06870f50f10b",
+   "bytes": 2536478,
+   "file": "coru/coru-043.jpg"
+  },
+  {
+   "id": "coru-044",
+   "member": "8acfb0c6-f6d2-47bb-be1b-acf1d9d3663d",
+   "split": "test",
+   "sha256": "23d1b0e6c06c709bfd45b80ca6e0404bbbc021b4f89a9ea9bcc95b9b7dd042dc",
+   "bytes": 250421,
+   "file": "coru/coru-044.jpg"
+  },
+  {
+   "id": "coru-045",
+   "member": "33c51bd7-5bae-47ff-ac0e-f19c4a40a242",
+   "split": "test",
+   "sha256": "34c0655a7bfc0740acf319e6a7ca9971d2a93af6a2ba2fe5f3fd4791d2120c26",
+   "bytes": 1097940,
+   "file": "coru/coru-045.jpg"
+  },
+  {
+   "id": "coru-046",
+   "member": "3cd68440-d42f-438e-9847-4a93d50a1035",
+   "split": "test",
+   "sha256": "3be68fd1c3dc50269a1ece70c9bdad5542daa3025e431ad391f47f0306853630",
+   "bytes": 265922,
+   "file": "coru/coru-046.jpg"
+  },
+  {
+   "id": "coru-047",
+   "member": "167c8bff-cc1e-424e-9f36-61770c1d51df",
+   "split": "test",
+   "sha256": "733608053a8ecc000719632405033cabd3d771bf46ee7a7bd87a119c2ecd517b",
+   "bytes": 1217787,
+   "file": "coru/coru-047.jpg"
+  },
+  {
+   "id": "coru-048",
+   "member": "f3d59683-ced7-41db-bbe5-908b2e86dd86",
+   "split": "test",
+   "sha256": "0231253e56004bbd29e2adec9b26ec747696b8225445f764570c660fe80df4c6",
+   "bytes": 586543,
+   "file": "coru/coru-048.jpg"
+  },
+  {
+   "id": "coru-049",
+   "member": "18aafe42-444f-43a4-8054-8b657e91f789",
+   "split": "test",
+   "sha256": "be3bebda13e5070af4030c82e6ee7e3dacee215a0f914d78bc7a701a51d983c8",
+   "bytes": 3580641,
+   "file": "coru/coru-049.jpg"
+  },
+  {
+   "id": "coru-050",
+   "member": "6b0223b8-dbe1-456f-b6e9-7417304f6000",
+   "split": "test",
+   "sha256": "78235c14bc27b8654440851e404583f494a4f4e6a9e31ee95f42cd43fb8a3dd5",
+   "bytes": 3402201,
+   "file": "coru/coru-050.jpg"
+  },
+  {
+   "id": "coru-051",
+   "member": "11ab6f59-1aa3-42d2-97c5-fdb4d1b554ad",
+   "split": "test",
+   "sha256": "63cb8096d51e0c6aff32f8202c324bc642cf5bfeb5a2bbdc0c0f4ed644d61dda",
+   "bytes": 218241,
+   "file": "coru/coru-051.jpg"
+  },
+  {
+   "id": "coru-052",
+   "member": "cd688afe-db91-4a6a-80d3-b3cb2a8e2e4c",
+   "split": "test",
+   "sha256": "ab64114f707c84a6b0fa54f9fb7340448f5e8a9cad36772adf62aba6d5291706",
+   "bytes": 2830740,
+   "file": "coru/coru-052.jpg"
+  },
+  {
+   "id": "coru-053",
+   "member": "f87c8d5c-dcab-424a-93dd-157e566aaaae",
+   "split": "test",
+   "sha256": "357056e812522f86002d8f4e225edd29ad188561ca190a319b2636070ebc7298",
+   "bytes": 2314309,
+   "file": "coru/coru-053.jpg"
+  },
+  {
+   "id": "coru-054",
+   "member": "7a037ad7-4052-4392-8035-2e7c7e6d194c",
+   "split": "test",
+   "sha256": "1521d362cfa700c924690d5b8fccad1c96f5a608817d4db85432d6bfbb943210",
+   "bytes": 153653,
+   "file": "coru/coru-054.jpg"
+  },
+  {
+   "id": "coru-055",
+   "member": "3e9cc62c-139e-4ca7-aff5-e97be9bc9801",
+   "split": "test",
+   "sha256": "216d7c3c85afa9901243aef647bf738b24e9dcfb299b56e5da969c38eefebe8a",
+   "bytes": 2016960,
+   "file": "coru/coru-055.jpg"
+  },
+  {
+   "id": "coru-056",
+   "member": "9ab7f60e-c465-452f-a125-7d25b99ec37b",
+   "split": "test",
+   "sha256": "96fee457a123d43cd979795c5ec6c24e7f0d5f652419ababf616865db218cbdf",
+   "bytes": 506749,
+   "file": "coru/coru-056.jpg"
+  },
+  {
+   "id": "coru-057",
+   "member": "5ed6fd64-ec03-431c-bfc3-f2b087b3d36f",
+   "split": "test",
+   "sha256": "d96e7c21e080646ff806575d14542c4ab2a13abc14af604413f603862236b00e",
+   "bytes": 1519600,
+   "file": "coru/coru-057.jpg"
+  },
+  {
+   "id": "coru-058",
+   "member": "895e3aff-57b8-44ab-9a4b-9f9faf543605",
+   "split": "test",
+   "sha256": "3c7369131f4d734f80451ee84834fb5b0b0439ec8df3c2e8da617eb041fb0f22",
+   "bytes": 1068656,
+   "file": "coru/coru-058.jpg"
+  },
+  {
+   "id": "coru-059",
+   "member": "40f5bac1-19d3-4364-8c15-0912788ec9cc",
+   "split": "test",
+   "sha256": "ef016b6ccb6eef72c540cb28114f878dd13c55a36d1572f9bad6cd489ee0a019",
+   "bytes": 1318107,
+   "file": "coru/coru-059.jpg"
+  },
+  {
+   "id": "coru-060",
+   "member": "8ae952bd-401d-442f-8e33-49541bcb9305",
+   "split": "test",
+   "sha256": "e830c05ffc8c9ac263c6cb025ee0ddec7ff56dee92a60c1898030beaff97186b",
+   "bytes": 228953,
+   "file": "coru/coru-060.jpg"
+  },
+  {
+   "id": "coru-061",
+   "member": "4bc91a0d-5345-4d76-8d28-d71a86a054e7",
+   "split": "test",
+   "sha256": "719d9103df4523de8b26f4bde0d7a9ae5b6ee93356aa04348adb251c8606a22e",
+   "bytes": 1257934,
+   "file": "coru/coru-061.jpg"
+  },
+  {
+   "id": "coru-062",
+   "member": "2c1886d0-8557-4904-a943-b4212767a4bc",
+   "split": "test",
+   "sha256": "5ff9f691e696bbdf55ae99e190af5d09408aaa57ff05bbf543c0ff6f6487831b",
+   "bytes": 1513598,
+   "file": "coru/coru-062.jpg"
+  },
+  {
+   "id": "coru-063",
+   "member": "195cde1f-6885-48fb-bd09-962e7364a5fd",
+   "split": "test",
+   "sha256": "33ac0573fddf8756797db5e72208c89c057989e7bedc4f417469dd2d0945edb8",
+   "bytes": 3472459,
+   "file": "coru/coru-063.jpg"
+  },
+  {
+   "id": "coru-064",
+   "member": "eb99fe9d-1810-4ba1-a434-6badb8705243",
+   "split": "test",
+   "sha256": "dd54f4b8c21fd2c58f7706315389c70b399f87269ca3b6488d2f440f713dbc07",
+   "bytes": 883013,
+   "file": "coru/coru-064.jpg"
+  },
+  {
+   "id": "coru-065",
+   "member": "f90c0366-5f59-4202-a0cc-346b5947f78d",
+   "split": "test",
+   "sha256": "92100fa89a43b44c5b9ecd293dc37c9fe5436b648b622176c5a04699e2666a32",
+   "bytes": 1346390,
+   "file": "coru/coru-065.jpg"
+  },
+  {
+   "id": "coru-066",
+   "member": "fe036972-90dc-46d9-abd1-60ce1a51f20e",
+   "split": "test",
+   "sha256": "d3f6693554a98601038c744fae7ae5a2556b4ae4d3f9fbec441c1d3f706c2ddc",
+   "bytes": 4470179,
+   "file": "coru/coru-066.jpg"
+  },
+  {
+   "id": "coru-067",
+   "member": "304c9329-e930-411e-93dd-ee704cb9fb24",
+   "split": "test",
+   "sha256": "10db671b0ad71cfb0ccbba11c9437fdcd1d121f9ab731cb063dbca224d27c535",
+   "bytes": 336609,
+   "file": "coru/coru-067.jpg"
+  },
+  {
+   "id": "coru-068",
+   "member": "26b51c69-19b3-441a-b96a-8c6dd453f3b4",
+   "split": "test",
+   "sha256": "3278c24cc54c3ef559891d8df9ea0aee22be1a9f43e547d65fd482f5761b3f7a",
+   "bytes": 876554,
+   "file": "coru/coru-068.jpg"
+  },
+  {
+   "id": "coru-069",
+   "member": "2422dcd9-a6a7-48f6-bf8a-3ed0b72bf9f4",
+   "split": "test",
+   "sha256": "9b371702c768336cee717b6dfbc5f57562ec5ac4e0a156a8af704e5d73126952",
+   "bytes": 1148716,
+   "file": "coru/coru-069.jpg"
+  },
+  {
+   "id": "coru-070",
+   "member": "eb8187f8-4c71-4ded-ad69-61940a011a7e",
+   "split": "test",
+   "sha256": "671a29fed901e7b19e34dd4e471adbc0115d55cee3c97626705c94533c74272a",
+   "bytes": 433931,
+   "file": "coru/coru-070.jpg"
+  },
+  {
+   "id": "coru-071",
+   "member": "21e76c85-0f6a-4d3a-9bfd-c81ebbb96cf6",
+   "split": "test",
+   "sha256": "e3553aaf53e4298818d5f25f1c8898492ed682ecb187a49194c22589552ea9f2",
+   "bytes": 1064870,
+   "file": "coru/coru-071.jpg"
+  },
+  {
+   "id": "coru-072",
+   "member": "1870ccaf-7236-4db8-bae2-0db2d9b2f85c",
+   "split": "test",
+   "sha256": "fb7dd7c09dcd557c81a4098952b06ec2e7c3be558a23218ff34a9907adfbafc4",
+   "bytes": 569063,
+   "file": "coru/coru-072.jpg"
+  },
+  {
+   "id": "coru-073",
+   "member": "7db3d4a8-88ab-4155-9741-ee5fa2ff1c9f",
+   "split": "test",
+   "sha256": "7e904e427e8087f83586a95180404c67926d7b4c502e97a512ce6f041d43999b",
+   "bytes": 1005879,
+   "file": "coru/coru-073.jpg"
+  },
+  {
+   "id": "coru-074",
+   "member": "235e3a1b-f261-4395-a3ec-9c782099137a",
+   "split": "test",
+   "sha256": "07adbce67b51ea39fa15b92f432b7cde4824d01719fe0080c86bd16062ea42b4",
+   "bytes": 152915,
+   "file": "coru/coru-074.jpg"
+  },
+  {
+   "id": "coru-075",
+   "member": "e6b02fb3-4f7b-46e4-b5f5-efea018115c3",
+   "split": "test",
+   "sha256": "ef99b51ec4192341112635a20a8983cf4f662f4a2eb638f8e05e60a41459a067",
+   "bytes": 1328493,
+   "file": "coru/coru-075.jpg"
+  },
+  {
+   "id": "coru-076",
+   "member": "9c85e036-b924-44c9-aee5-66c32bad6976",
+   "split": "test",
+   "sha256": "e584ce535feac0fba2920a236ce80900e3ae33ecc9a1e4e21fe2a1b499b11e9f",
+   "bytes": 548087,
+   "file": "coru/coru-076.jpg"
+  },
+  {
+   "id": "coru-077",
+   "member": "2711c8ac-33d0-413a-a90c-82ba3e774535",
+   "split": "test",
+   "sha256": "d96e99a9867c253ab798db40bc181c093602543812fd658cf9257d09bc47985c",
+   "bytes": 3272026,
+   "file": "coru/coru-077.jpg"
+  },
+  {
+   "id": "coru-078",
+   "member": "e0e6b831-8e5c-4a2e-b944-3b2ae84ce85f",
+   "split": "test",
+   "sha256": "aa75d4453a9a8411a33766a2e4e8152c19e6f4c865d86755d07398b99b96975d",
+   "bytes": 5526091,
+   "file": "coru/coru-078.jpg"
+  },
+  {
+   "id": "coru-079",
+   "member": "21dc37e1-6afe-440d-8beb-d541c552265d",
+   "split": "test",
+   "sha256": "c394db99b3cb5b5c1f4c4e28b9e6fd663286443a85f81e41c9dbe5d08c183452",
+   "bytes": 798670,
+   "file": "coru/coru-079.jpg"
+  },
+  {
+   "id": "coru-080",
+   "member": "37eb287a-cc2a-4b15-b98f-4ef083e3a5ee",
+   "split": "test",
+   "sha256": "d570bae1c3793d370059c7fa871d8647f17b9b8dadc96889c77da30ba8d85f0b",
+   "bytes": 2549959,
+   "file": "coru/coru-080.jpg"
+  },
+  {
+   "id": "coru-081",
+   "member": "6d29f074-a0ac-404f-a69f-b49d7927a866",
+   "split": "test",
+   "sha256": "884c460ae04615c9198b2491f38888f018d0905472da013ead3fa8acc7ef105f",
+   "bytes": 2210164,
+   "file": "coru/coru-081.jpg"
+  },
+  {
+   "id": "coru-082",
+   "member": "35ef3e13-2a19-4bbe-ae00-40f5365dd1d2",
+   "split": "test",
+   "sha256": "f78c4e6c15b8995faacdf140e88cfb4fd0822b3c80b9f43f13e316cbafaae2f7",
+   "bytes": 2219551,
+   "file": "coru/coru-082.jpg"
+  },
+  {
+   "id": "coru-083",
+   "member": "170d8810-be32-40c3-b014-5a594a08d809",
+   "split": "test",
+   "sha256": "804d69659deb68507ac488cc09430decd98dea48b9a8b58b744f45e123348995",
+   "bytes": 2534710,
+   "file": "coru/coru-083.jpg"
+  },
+  {
+   "id": "coru-084",
+   "member": "3b2d6773-de17-48a9-9089-0c8ac9c298b1",
+   "split": "test",
+   "sha256": "33b5c656abea630a46a1ea80fc4af78e7c5c92a8170740b7e7bd6fd47d15b34b",
+   "bytes": 221413,
+   "file": "coru/coru-084.jpg"
+  },
+  {
+   "id": "coru-085",
+   "member": "5d9ebdbf-b88e-4b69-bd78-85a7025b92b3",
+   "split": "test",
+   "sha256": "c1c530583aa76749cddeaf53b2e6a27d0af9ddc72a66c21dee422d621d8e4b1f",
+   "bytes": 1581032,
+   "file": "coru/coru-085.jpg"
+  },
+  {
+   "id": "coru-086",
+   "member": "41323143-a650-47e5-b270-8c03a6ec2260",
+   "split": "test",
+   "sha256": "37ba4d61bc0cd7125dbb8b7f7a3d58bb02eec3bf04c809ffde7e95423cdcba31",
+   "bytes": 1894561,
+   "file": "coru/coru-086.jpg"
+  },
+  {
+   "id": "coru-087",
+   "member": "fa09c6fc-e50a-4aeb-94b6-22eeab265b84",
+   "split": "test",
+   "sha256": "10e2c3a17de2e9aee6caaffec32529e161ed6f6c26b633c74a72c44562219b73",
+   "bytes": 2443950,
+   "file": "coru/coru-087.jpg"
+  },
+  {
+   "id": "coru-088",
+   "member": "efa914dc-92d7-4f47-bb80-694d77b8d109",
+   "split": "test",
+   "sha256": "a6fc2905439fa6550e8498b554fa6afa10c18e9a840d5e8b7e0e8a0ad1f65cce",
+   "bytes": 2499060,
+   "file": "coru/coru-088.jpg"
+  },
+  {
+   "id": "coru-089",
+   "member": "6cb447b4-8ef6-433d-81c0-29fad44af87d",
+   "split": "test",
+   "sha256": "55a95bca1e70d76bee148cc06423a48a497891ad0db0830322fa0758b2c783a3",
+   "bytes": 202035,
+   "file": "coru/coru-089.jpg"
+  },
+  {
+   "id": "coru-090",
+   "member": "6bfa3266-773c-443d-8961-7bce9cedb4be",
+   "split": "test",
+   "sha256": "081e134ac5a3090ad71061496ae43c56b46d1c5bc42e499232ea5c72ceb0dff5",
+   "bytes": 414530,
+   "file": "coru/coru-090.jpg"
+  },
+  {
+   "id": "coru-091",
+   "member": "9da3dfa7-c46b-4cc7-9826-5fb8b86c4c71",
+   "split": "test",
+   "sha256": "c3e325a805b53800c8c097b9bfbeb291f52c3c612581a8aeffd98722085dea59",
+   "bytes": 1151611,
+   "file": "coru/coru-091.jpg"
+  },
+  {
+   "id": "coru-092",
+   "member": "228fc37d-eea6-4af2-819e-6b49123b0c86",
+   "split": "test",
+   "sha256": "e95751dd04944868ef8c31f159ad3d19209025485a3172c4584737463d0d25cd",
+   "bytes": 1232880,
+   "file": "coru/coru-092.jpg"
+  },
+  {
+   "id": "coru-093",
+   "member": "4075ca60-5cd0-4be3-8d1c-bc59577a017c",
+   "split": "test",
+   "sha256": "73573d36863a8353a81aaf7b2970bb19be1b15d3faac9c2f1e4c9c50de8d27bb",
+   "bytes": 1174847,
+   "file": "coru/coru-093.jpg"
+  },
+  {
+   "id": "coru-094",
+   "member": "26ff7e7b-cd5b-4fb7-8665-ba1497167940",
+   "split": "test",
+   "sha256": "994545d8b82598d4d30203159aca7c75ad0b8345cc73382e1ae7607ea64fe531",
+   "bytes": 5535149,
+   "file": "coru/coru-094.jpg"
+  },
+  {
+   "id": "coru-095",
+   "member": "fcbc8e3e-2ad7-42f7-8b83-874922311406",
+   "split": "test",
+   "sha256": "9769841726debb384ecad6014fc3dd99e0823a98fab85d63490a552c8566aa00",
+   "bytes": 2633804,
+   "file": "coru/coru-095.jpg"
+  },
+  {
+   "id": "coru-096",
+   "member": "173a22cc-33a2-413b-93c9-a99e099b17f8",
+   "split": "test",
+   "sha256": "df637a94cf357169cca04ba18029aff7982bd30ae14c5e1d39878562ce2181e8",
+   "bytes": 75150,
+   "file": "coru/coru-096.jpg"
+  },
+  {
+   "id": "coru-097",
+   "member": "30922314-4b64-461d-9294-20c3d4ff8a3b",
+   "split": "test",
+   "sha256": "ff356660a2d89e1ecc67b9c4e7d83c1b350e2f3120aaf3b6f59945cd918ea472",
+   "bytes": 3474558,
+   "file": "coru/coru-097.jpg"
+  },
+  {
+   "id": "coru-098",
+   "member": "8c2df9a7-9af2-4e22-84a5-b9b2fd56bae3",
+   "split": "test",
+   "sha256": "2c9069d89b7c83b4c91ecbaa38647bba63b0569729e3dd1c4282d033d3fcefad",
+   "bytes": 619729,
+   "file": "coru/coru-098.jpg"
+  },
+  {
+   "id": "coru-099",
+   "member": "f60a2db4-1493-4f66-91e1-c7292b8d53ea",
+   "split": "test",
+   "sha256": "a7321b2889a17e284632837ac0c1af68407d3f1df274a763728d4501194ee975",
+   "bytes": 1188506,
+   "file": "coru/coru-099.jpg"
+  },
+  {
+   "id": "coru-100",
+   "member": "189914b1-d848-45cc-9c93-4a74e90193c0",
+   "split": "test",
+   "sha256": "4ca096a02508bdfcdcc93231e6873f2a60408ca02bacd2839736ba3473d520da",
+   "bytes": 2981711,
+   "file": "coru/coru-100.jpg"
+  },
+  {
+   "id": "coru-101",
+   "member": "026180b5-0ae1-4fd4-9133-9cdd226021a2",
+   "split": "test",
+   "sha256": "a8df612eadf6f1bf7ac2ee43f2b2d8c7ed6c5eb920ac756e50e384ae59d2bac2",
+   "bytes": 1256231,
+   "file": "coru/coru-101.jpg"
+  },
+  {
+   "id": "coru-102",
+   "member": "54a5f765-a5ed-4a1b-893a-2ed776ace705",
+   "split": "test",
+   "sha256": "d6b69dfcc4fcc2f0819b74af7f9fc60fee485044f4da4d35492eb86cf763efef",
+   "bytes": 729605,
+   "file": "coru/coru-102.jpg"
+  },
+  {
+   "id": "coru-103",
+   "member": "2ed74c12-58ec-4223-8db5-eba17d0a7ead",
+   "split": "test",
+   "sha256": "5d27207a9554dc7a9a2a95ce22f8cef5314b66271c08cf5e3ca818b964819e23",
+   "bytes": 3751904,
+   "file": "coru/coru-103.jpg"
+  },
+  {
+   "id": "coru-104",
+   "member": "37e59e95-50e5-45c5-bba6-177d01854218",
+   "split": "test",
+   "sha256": "ee9d44738d8594995fd27af594889b686749e25b6d1aabfa30dae57d97dab277",
+   "bytes": 1150852,
+   "file": "coru/coru-104.jpg"
+  },
+  {
+   "id": "coru-105",
+   "member": "f7d8b3b1-f297-45c4-b083-39da51336d8f",
+   "split": "test",
+   "sha256": "54d936b15f3bb34384a7d4f7ce5396e29386386c4c88d52252ca109eab4269d3",
+   "bytes": 1777592,
+   "file": "coru/coru-105.jpg"
+  },
+  {
+   "id": "coru-106",
+   "member": "21da02f8-f951-422c-86e1-8d706bc978ed",
+   "split": "test",
+   "sha256": "fdd94ece74d4ad17cc850bed2ac7e0d1e1fc4c1e12fed08b5844e2d4ce24b48d",
+   "bytes": 70106,
+   "file": "coru/coru-106.jpg"
+  },
+  {
+   "id": "coru-107",
+   "member": "03f29b82-6e21-40fd-9c7f-b310037ccaf3",
+   "split": "test",
+   "sha256": "78e2f8ffb2b4fbd19a1cbe51cc372ad7f5e70f49540b789ebb5cfde2ca238ba7",
+   "bytes": 183546,
+   "file": "coru/coru-107.jpg"
+  },
+  {
+   "id": "coru-108",
+   "member": "fa3e4f8e-85be-4cef-bf7a-f3bfc216e354",
+   "split": "test",
+   "sha256": "8e68091e5914d063d961d81b6b21b0bbd1da75b6f4274a8ad2da44f0a22c854c",
+   "bytes": 2034046,
+   "file": "coru/coru-108.jpg"
+  },
+  {
+   "id": "coru-109",
+   "member": "f33fc2ae-8b00-4cd0-b1c7-d92d7d01de2b",
+   "split": "test",
+   "sha256": "8e1f937dc2abacd478a037b86973a9c02a5accf71972274a531d8da1c472f573",
+   "bytes": 1293472,
+   "file": "coru/coru-109.jpg"
+  },
+  {
+   "id": "coru-110",
+   "member": "f307a751-3a85-44ed-a775-4cd865ce41c7",
+   "split": "test",
+   "sha256": "ffe059f68671f73096834973b541a0a18e4f9f1e711b09e1bd46ae9353d8c27d",
+   "bytes": 1220034,
+   "file": "coru/coru-110.jpg"
+  },
+  {
+   "id": "coru-111",
+   "member": "fcb59222-b9a4-4c13-86ce-5a8446732c78",
+   "split": "test",
+   "sha256": "e2770b37da8b4f732f27977505fa040066a5ce767d855b1b96bffc38725fd3b5",
+   "bytes": 2929106,
+   "file": "coru/coru-111.jpg"
+  },
+  {
+   "id": "coru-112",
+   "member": "64a64c08-d145-4c92-ae4c-5d28df385baa",
+   "split": "test",
+   "sha256": "6d7f0e2fc3294e0c6efdc677d3869bbd2f46350c1321fb584243f7fe000f47c8",
+   "bytes": 1423816,
+   "file": "coru/coru-112.jpg"
+  },
+  {
+   "id": "coru-113",
+   "member": "8ba2f756-cb32-4c85-9c11-33a435be1d09",
+   "split": "test",
+   "sha256": "053f7646bfa1602a2b0794cf6593822ff8a5c4cf062a49d0e92ee454176a3e1e",
+   "bytes": 1943727,
+   "file": "coru/coru-113.jpg"
+  },
+  {
+   "id": "coru-114",
+   "member": "9d503b6a-5826-4dfa-a7ed-0ec3983205ed",
+   "split": "test",
+   "sha256": "de9af480a8feaa2c299b78564fe28e51cba18453ef122894e9861b67879f3974",
+   "bytes": 74237,
+   "file": "coru/coru-114.jpg"
+  },
+  {
+   "id": "coru-115",
+   "member": "103f5da6-e897-4970-b928-4b88a9ed26c2",
+   "split": "test",
+   "sha256": "8a2846695c44cd1bf0cf116389cd406c7e591180e1c6042909ee5f627f7963cb",
+   "bytes": 4073181,
+   "file": "coru/coru-115.jpg"
+  },
+  {
+   "id": "coru-116",
+   "member": "f70328f5-4ece-4b32-a345-b3568cefbe18",
+   "split": "test",
+   "sha256": "6e606e44463c5f0d7567866117e727d1300c784f63d3c1d0fe6e0112116072ac",
+   "bytes": 5011026,
+   "file": "coru/coru-116.jpg"
+  },
+  {
+   "id": "coru-117",
+   "member": "f37dfeef-5024-4260-aab0-95a5a17bfa31",
+   "split": "test",
+   "sha256": "c7591b54bbada432fc8eba93f13e53b21f58a332fb2898c6da64fec0b1c8a891",
+   "bytes": 1931999,
+   "file": "coru/coru-117.jpg"
+  },
+  {
+   "id": "coru-118",
+   "member": "20c44ef2-5482-44bd-91a6-081932091fc5",
+   "split": "test",
+   "sha256": "a4f04196e1b7b1f6f4afd08273d0838a9cfa32cbee35986be940307a422b1097",
+   "bytes": 143098,
+   "file": "coru/coru-118.jpg"
+  },
+  {
+   "id": "coru-119",
+   "member": "1a2cf8a3-30bd-43a3-8d76-2e8fa01008bd",
+   "split": "test",
+   "sha256": "6ad24da4a18223a94bef475487dd9fa7c81cd136dd75b6c37429e24ed3ea0a59",
+   "bytes": 1917463,
+   "file": "coru/coru-119.jpg"
+  },
+  {
+   "id": "coru-120",
+   "member": "8a810d78-1406-4494-b0a1-08a2bb16ca8d",
+   "split": "test",
+   "sha256": "a26eecef26044f5b2fafabae9a6c8ac358e89fef46d8b0f4385115025db561e4",
+   "bytes": 318122,
+   "file": "coru/coru-120.jpg"
+  },
+  {
+   "id": "coru-121",
+   "member": "1d6ba0e3-3316-45d4-b5ff-6c7dc13fba17",
+   "split": "test",
+   "sha256": "3bfee01117390de837e4fc274e4cb7435393e3ebdf8d8f5b0760aedd0678d0f2",
+   "bytes": 673235,
+   "file": "coru/coru-121.jpg"
+  },
+  {
+   "id": "coru-122",
+   "member": "161869da-74fd-42a2-b3c0-c46ddc9d4924",
+   "split": "test",
+   "sha256": "1e07527a0e57c0988df13018188e169a7a115e19325c2f7758aa3d17c8c15d88",
+   "bytes": 1590323,
+   "file": "coru/coru-122.jpg"
+  },
+  {
+   "id": "coru-123",
+   "member": "276af91d-68ed-44c3-8cf4-18f5c22f36fa",
+   "split": "test",
+   "sha256": "6a03197ab0e2454973c6dbb566747fd34b305c6e212e47b752cda0ad75ccefa0",
+   "bytes": 163067,
+   "file": "coru/coru-123.jpg"
+  },
+  {
+   "id": "coru-124",
+   "member": "8c521504-cad7-44b0-a3b4-d361055fcdd0",
+   "split": "test",
+   "sha256": "9de05d875cf849353a4a46f4e2d9b04d63d898455ba567f35b2ecdb829f13c08",
+   "bytes": 5817154,
+   "file": "coru/coru-124.jpg"
+  },
+  {
+   "id": "coru-125",
+   "member": "064b14e1-8579-4491-bb98-82a89d119506",
+   "split": "test",
+   "sha256": "2e590d102385bd66cbd79c75f1e3e94f8786be1586cf5b5b9b455eb2a87ec163",
+   "bytes": 7883598,
+   "file": "coru/coru-125.jpg"
+  },
+  {
+   "id": "coru-126",
+   "member": "0ae3a302-31d7-43e1-80b9-bf79338d994f",
+   "split": "test",
+   "sha256": "4728220db9b93b65d6e5706435964292025d2c10fd57a9546ecf4d25fc454a69",
+   "bytes": 2894268,
+   "file": "coru/coru-126.jpg"
+  },
+  {
+   "id": "coru-127",
+   "member": "9b3a998c-e70e-4add-b33e-78a9253fd8cc",
+   "split": "test",
+   "sha256": "84d5ef5918ff42bc1f8b8d13c7da06c60319b24e8f9bcb1bec6fa00920036dc9",
+   "bytes": 2003786,
+   "file": "coru/coru-127.jpg"
+  },
+  {
+   "id": "coru-128",
+   "member": "eb003fee-fac8-431b-8846-4433a8e0a183",
+   "split": "test",
+   "sha256": "a8ac9545819391355801d8a3efda3c07e878566d8e81c744d71885bc389b6a10",
+   "bytes": 463227,
+   "file": "coru/coru-128.jpg"
+  },
+  {
+   "id": "coru-129",
+   "member": "55a5f581-89e8-4245-8c50-c9400fbbfa73",
+   "split": "test",
+   "sha256": "36c65d8900866a5c46c2198e969f7537731df49cf4e3da6ad8c6787431934170",
+   "bytes": 2931238,
+   "file": "coru/coru-129.jpg"
+  },
+  {
+   "id": "coru-130",
+   "member": "1cc50282-af93-4846-95f3-f56f175b1ddc",
+   "split": "test",
+   "sha256": "4df0fe899a37eb92f4c53353a4213a82de7ed4376451f75a05bbbe63f3f55c29",
+   "bytes": 4706779,
+   "file": "coru/coru-130.jpg"
+  },
+  {
+   "id": "coru-131",
+   "member": "349f6fe7-5b52-45d7-9355-4af252a40cfc",
+   "split": "test",
+   "sha256": "8f553dd1e88b649f351b98afbfa2f8613218f4a1c9948b8e779d0b6922255319",
+   "bytes": 145168,
+   "file": "coru/coru-131.jpg"
+  },
+  {
+   "id": "coru-132",
+   "member": "3d9ed46d-e344-479b-b44a-793f56ff47ad",
+   "split": "test",
+   "sha256": "d5ccbc7d9b1e1cfe5d057a94b5925dd4038c446cb5892b678c62b18c5939d6bd",
+   "bytes": 5235574,
+   "file": "coru/coru-132.jpg"
+  },
+  {
+   "id": "coru-133",
+   "member": "16db9a02-7c88-4cfb-8ca3-0e5ba925f23e",
+   "split": "test",
+   "sha256": "18c71d4018636f4f1eb67b5aaad321eb0294df88475b7e044294b5bc70c51048",
+   "bytes": 122327,
+   "file": "coru/coru-133.jpg"
+  },
+  {
+   "id": "coru-134",
+   "member": "5e989ab7-c750-48e1-8f79-83f9508f85ef",
+   "split": "test",
+   "sha256": "4c97a7fe806b288d884f3a69014fecea99c32a6ff7893311a8dbdab269259cca",
+   "bytes": 132800,
+   "file": "coru/coru-134.jpg"
+  },
+  {
+   "id": "coru-135",
+   "member": "3b1b50e0-3007-4187-8b7a-69f591b9114d",
+   "split": "test",
+   "sha256": "ccaed390a0dfeb2fee69551c3d32201090f232f3f34cebeca1deae1a3d1ce174",
+   "bytes": 5241594,
+   "file": "coru/coru-135.jpg"
+  },
+  {
+   "id": "coru-136",
+   "member": "ffa0aade-97d2-4f0c-9ff8-b4ba97a3208b",
+   "split": "test",
+   "sha256": "1bf5f3ea410cb37a1a229de1b322467d8b16d725073529154a568c176fcdf205",
+   "bytes": 1670498,
+   "file": "coru/coru-136.jpg"
+  },
+  {
+   "id": "coru-137",
+   "member": "69962e63-855f-43cd-9d23-7bc9cd97f454",
+   "split": "test",
+   "sha256": "55a930368b2cd7221ece1772d46bca6c349b9894dd2441d5e13d79afcc1a6023",
+   "bytes": 566078,
+   "file": "coru/coru-137.jpg"
+  },
+  {
+   "id": "coru-138",
+   "member": "1ca8135e-2662-4266-892f-e162e2f6c4d0",
+   "split": "test",
+   "sha256": "b35027d4dea354888893707602148412222417218fbadb86fc10bd80b36b5d95",
+   "bytes": 1094721,
+   "file": "coru/coru-138.jpg"
+  },
+  {
+   "id": "coru-139",
+   "member": "0d2aa027-91b5-435a-afa9-d94f108a4179",
+   "split": "test",
+   "sha256": "04a03af9ff5fc1451233aa83a9a109381ad3eb1e9b81d8fe32e2eedc8217b8df",
+   "bytes": 3536719,
+   "file": "coru/coru-139.jpg"
+  }
+ ]
+}

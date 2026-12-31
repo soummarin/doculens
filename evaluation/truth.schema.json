@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Labels of one document",
+  "description": "What a person or the publisher says is printed on a document. One JSON object per line in truth.jsonl.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "source", "split", "category", "file", "document_type", "language", "fields"],
+  "properties": {
+    "id": { "type": "string", "description": "Unique in the whole benchmark." },
+    "source": { "type": "string", "description": "Name of the dataset." },
+    "split": { "enum": ["dev", "test"], "description": "dev may be studied and tuned on. test is only ever scored." },
+    "category": { "enum": ["real_photo", "real_scan", "real_digital", "public_synthetic", "own_synthetic"] },
+    "file": { "type": "string", "description": "Path below evaluation/data." },
+    "document_type": {
+      "enum": ["invoice", "purchase_order", "receipt", "contract", "insurance_claim", "other", null],
+      "description": "null when the publisher does not say, which leaves the document out of the type figures."
+    },
+    "language": { "type": ["string", "null"], "description": "ISO 639-1 code." },
+    "pages": { "type": "integer", "minimum": 1 },
+    "group": { "type": ["string", "null"], "description": "Template or issuer. Documents of one group are never divided between dev and test." },
+    "provenance": { "type": "string", "description": "Who made the labels, and how." },
+    "notes": { "type": "string" },
+    "fields": {
+      "type": "object",
+      "description": "Keys are DocuLens field names. A field that is not listed was not labelled and is not scored.",
+      "additionalProperties": { "$ref": "#/$defs/field" }
+    },
+    "lines": { "type": "array", "items": { "$ref": "#/$defs/line" }, "description": "Text to compare OCR with." }
+  },
+  "$defs": {
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value"],
+      "properties": {
+        "value": { "description": "Normalised value: ISO 8601 date, ISO 4217 currency, plain number, or text. null states that the document does not have this field." },
+        "raw": { "type": ["string", "null"], "description": "The value exactly as printed." },
+        "alternatives": { "type": "array", "description": "Other answers that are equally right." },
+        "page": { "type": ["integer", "null"], "minimum": 1 },
+        "evidence": { "type": ["string", "null"], "description": "The printed passage that states the value." },
+        "boxes": { "type": "array", "items": { "$ref": "#/$defs/box" } }
+      }
+    },
+    "line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["page", "text", "box"],
+      "properties": { "page": { "type": "integer" }, "text": { "type": "string" }, "box": { "$ref": "#/$defs/box" } }
+    },
+    "box": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["page", "x", "y", "w", "h"],
+      "description": "Fractions of the page width and height, measured from the upper left corner.",
+      "properties": {
+        "page": { "type": "integer", "minimum": 1 },
+        "x": { "type": "number" }, "y": { "type": "number" }, "w": { "type": "number" }, "h": { "type": "number" }
+      }
+    }
+  }
+}

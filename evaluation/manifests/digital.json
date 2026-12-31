@@ -1,0 +1,111 @@
+{
+ "name": "digital",
+ "title": "invoice2data tests and Factur-X examples (PDF invoices)",
+ "category": "real_digital",
+ "licence": "MIT and Apache-2.0 (the repositories). The invoices belong to their issuers.",
+ "licence_url": "https://github.com/invoice-x/invoice2data/blob/master/LICENSE.txt",
+ "home": "https://github.com/invoice-x/invoice2data and https://github.com/ZUGFeRD/corpus",
+ "citation": "",
+ "selected_on": "2026-12-31",
+ "files": [
+  {
+   "id": "digital-amazonwebservices",
+   "url": "https://raw.githubusercontent.com/invoice-x/invoice2data/master/tests/compare/AmazonWebServices.pdf",
+   "language": "en",
+   "split": "test",
+   "sha256": "2e21d50f59a97b8c3778b238d14c9d7d15f74b8d021f819f1d2ede1f5412f81b",
+   "bytes": 154526,
+   "file": "digital/digital-amazonwebservices.pdf"
+  },
+  {
+   "id": "digital-avoir_fr_type381_basic",
+   "url": "https://raw.githubusercontent.com/ZUGFeRD/corpus/031269e9c4f15dc1ce79da7e4b3f7dd5d294f059/ZUGFeRDv2/correct/FNFE-factur-x-examples/Avoir_FR_type381_BASIC.pdf",
+   "language": "fr",
+   "split": "dev",
+   "sha256": "d7bf31284824e3f1c10d24358b944cfefb6fd4fe470d80a13c21b2945aa443f3",
+   "bytes": 91070,
+   "file": "digital/digital-avoir_fr_type381_basic.pdf"
+  },
+  {
+   "id": "digital-azureinterior",
+   "url": "https://raw.githubusercontent.com/invoice-x/invoice2data/master/tests/compare/AzureInterior.pdf",
+   "language": "en",
+   "split": "dev",
+   "sha256": "0dc290329d39b3855d9893c1623074282d18aeb66fc30506f5f51c19cb2d7f2b",
+   "bytes": 40907,
+   "file": "digital/digital-azureinterior.pdf"
+  },
+  {
+   "id": "digital-facture_dom_basicwl",
+   "url": "https://raw.githubusercontent.com/ZUGFeRD/corpus/031269e9c4f15dc1ce79da7e4b3f7dd5d294f059/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_DOM_BASICWL.pdf",
+   "language": "fr",
+   "split": "dev",
+   "sha256": "1e6596b80c2bb7ecae8fcb824b2c25ef2ef01a4be6c476fbd4fd1988efdf25ef",
+   "bytes": 107021,
+   "file": "digital/digital-facture_dom_basicwl.pdf"
+  },
+  {
+   "id": "digital-facture_fr_basicwl",
+   "url": "https://raw.githubusercontent.com/ZUGFeRD/corpus/031269e9c4f15dc1ce79da7e4b3f7dd5d294f059/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_FR_BASICWL.pdf",
+   "language": "fr",
+   "split": "dev",
+   "sha256": "2e783dddb6bb77166d65057138826b6cbe96178afe11ee33e6d60c9679809b6e",
+   "bytes": 91446,
+   "file": "digital/digital-facture_fr_basicwl.pdf"
+  },
+  {
+   "id": "digital-facture_ue_basicwl",
+   "url": "https://raw.githubusercontent.com/ZUGFeRD/corpus/031269e9c4f15dc1ce79da7e4b3f7dd5d294f059/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_UE_BASICWL.pdf",
+   "language": "fr",
+   "split": "dev",
+   "sha256": "0032df4a6e06d06a8431741d401c349a9ba72d05281451ad50737b56352eacd4",
+   "bytes": 108047,
+   "file": "digital/digital-facture_ue_basicwl.pdf"
+  },
+  {
+   "id": "digital-flipkartinvoice",
+   "url": "https://raw.githubusercontent.com/invoice-x/invoice2data/master/tests/compare/FlipkartInvoice.pdf",
+   "language": "en",
+   "split": "dev",
+   "sha256": "d57921532b83c0b622432324e98e8c8a566c44a6a3367b9f7862af10d7c97580",
+   "bytes": 44791,
+   "file": "digital/digital-flipkartinvoice.pdf"
+  },
+  {
+   "id": "digital-free_fiber",
+   "url": "https://raw.githubusercontent.com/invoice-x/invoice2data/master/tests/compare/free_fiber.pdf",
+   "language": "fr",
+   "split": "test",
+   "sha256": "a3701f395925c3797845d469365c2764a717453baee53c6df07a3cf20267bfa2",
+   "bytes": 120150,
+   "file": "digital/digital-free_fiber.pdf"
+  },
+  {
+   "id": "digital-netpresseinvoice",
+   "url": "https://raw.githubusercontent.com/invoice-x/invoice2data/master/tests/compare/NetpresseInvoice.pdf",
+   "language": "fr",
+   "split": "test",
+   "sha256": "c7711ffe4f0c820d2bc3f1d15e0f5075b8cf3e9c831401beaa9cc36760ec11fc",
+   "bytes": 74468,
+   "file": "digital/digital-netpresseinvoice.pdf"
+  },
+  {
+   "id": "digital-oyo",
+   "url": "https://raw.githubusercontent.com/invoice-x/invoice2data/master/tests/compare/oyo.pdf",
+   "language": "en",
+   "split": "test",
+   "sha256": "ca0ca71b47446882fecacabe4415d32e67849f9fd96f427d20252b99a388ae8a",
+   "bytes": 24447,
+   "file": "digital/digital-oyo.pdf"
+  },
+  {
+   "id": "digital-sammymaystonelinestest",
+   "url": "https://raw.githubusercontent.com/invoice-x/invoice2data/master/tests/compare/SammyMaystoneLinesTest.pdf",
+   "language": "en",
+   "split": "dev",
+   "sha256": "f014ddfa83dd456ca89643fe8f3ca6579e32f68839970a408fd85fffe343afe8",
+   "bytes": 15231,
+   "file": "digital/digital-sammymaystonelinestest.pdf"
+  }
+ ]
+}

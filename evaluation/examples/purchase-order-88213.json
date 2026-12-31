@@ -1,0 +1,73 @@
+{
+  "file": "purchase-order-88213.pdf",
+  "document_type": "purchase_order",
+  "language": "en",
+  "pages": 1,
+  "provenance": "Written by hand from the text that samples/generate.py prints on the document. Fictional.",
+  "fields": {
+    "po_number": {
+      "value": "PO-88213",
+      "raw": "PO-88213",
+      "page": 1,
+      "evidence": null
+    },
+    "issue_date": {
+      "value": "2026-01-19",
+      "raw": "2026-01-19",
+      "page": 1,
+      "evidence": null
+    },
+    "delivery_date": {
+      "value": "2026-02-27",
+      "raw": "2026-02-27",
+      "page": 1,
+      "evidence": null
+    },
+    "buyer": {
+      "value": "Brightwater Fabrication Inc.",
+      "raw": "Brightwater Fabrication Inc.",
+      "page": 1,
+      "evidence": null
+    },
+    "supplier": {
+      "value": "Norrvik Steel & Tool",
+      "raw": "Norrvik Steel & Tool",
+      "page": 1,
+      "evidence": null
+    },
+    "currency": {
+      "value": "CAD",
+      "raw": "CAD",
+      "page": 1,
+      "evidence": null
+    },
+    "total_amount": {
+      "value": 11701.2,
+      "raw": "CAD 11,701.20",
+      "page": 1,
+      "evidence": "Order total CAD 11,701.20"
+    },
+    "line_items": {
+      "value": [
+        {
+          "amount": 8925.0
+        },
+        {
+          "amount": 784.0
+        },
+        {
+          "amount": 498.0
+        },
+        {
+          "amount": 1114.2
+        },
+        {
+          "amount": 380.0
+        }
+      ],
+      "raw": "",
+      "page": 1,
+      "evidence": null
+    }
+  }
+}

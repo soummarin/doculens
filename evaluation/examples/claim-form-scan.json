@@ -1,0 +1,51 @@
+{
+  "file": "claim-form-scan.pdf",
+  "document_type": "insurance_claim",
+  "language": "en",
+  "pages": 1,
+  "provenance": "Written by hand from the text that samples/generate.py prints on the document. Fictional.",
+  "fields": {
+    "claim_reference": {
+      "value": "OM-2026-004417",
+      "raw": "OM-2026-004417",
+      "page": 1,
+      "evidence": "Claim number OM-2026-004417"
+    },
+    "policy_reference": {
+      "value": "HP 7720 1185",
+      "raw": "HP 7720 1185",
+      "page": 1,
+      "evidence": "Policy number HP 7720 1185"
+    },
+    "claim_date": {
+      "value": "2026-02-21",
+      "raw": "21 February 2026",
+      "page": 1,
+      "evidence": "Date of claim 21 February 2026"
+    },
+    "insured_party": {
+      "value": "Marguerite Ostrander",
+      "raw": "Marguerite Ostrander",
+      "page": 1,
+      "evidence": "Policyholder Marguerite Ostrander"
+    },
+    "incident_date": {
+      "value": "2026-02-17",
+      "raw": "17 February 2026",
+      "page": 1,
+      "evidence": "Date of loss 17 February 2026"
+    },
+    "claimed_amount": {
+      "value": 3860.0,
+      "raw": "£3,860.00",
+      "page": 1,
+      "evidence": "Amount claimed £3,860.00"
+    },
+    "currency": {
+      "value": "GBP",
+      "raw": "£",
+      "page": 1,
+      "evidence": null
+    }
+  }
+}

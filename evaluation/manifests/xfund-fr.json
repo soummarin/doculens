@@ -1,0 +1,412 @@
+{
+ "name": "xfund-fr",
+ "title": "XFUND (scanned French forms)",
+ "category": "real_scan",
+ "licence": "CC BY-NC-SA 4.0 (not for commercial use)",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "home": "https://github.com/doc-analysis/XFUND",
+ "citation": "Xu et al. XFUND: A Benchmark Dataset for Multilingual Visually Rich Form Understanding. 2022.",
+ "selected_on": "2026-12-31",
+ "files": [
+  {
+   "id": "xfund-fr_val_0",
+   "member": "fr_val_0",
+   "split": "dev",
+   "sha256": "e58b3254cda870402aad1db663c29da0d7c52d2945d889e661e745c51df786d7",
+   "bytes": 546202,
+   "file": "xfund-fr/xfund-fr_val_0.jpg"
+  },
+  {
+   "id": "xfund-fr_val_1",
+   "member": "fr_val_1",
+   "split": "test",
+   "sha256": "85ddc1fced813ddb2b425cb358c7fe1525078d5ba9468aed46555a293094a0ce",
+   "bytes": 1865916,
+   "file": "xfund-fr/xfund-fr_val_1.jpg"
+  },
+  {
+   "id": "xfund-fr_val_10",
+   "member": "fr_val_10",
+   "split": "test",
+   "sha256": "8e66366d4196b1506d566c79fcc7255bcd95d722c9cb2c6dcb650970c5791641",
+   "bytes": 479526,
+   "file": "xfund-fr/xfund-fr_val_10.jpg"
+  },
+  {
+   "id": "xfund-fr_val_11",
+   "member": "fr_val_11",
+   "split": "dev",
+   "sha256": "d988e05c7ffffe172ec81e8e92754e7711fa37ab7e9d79453ec10171ec3e3bf3",
+   "bytes": 565863,
+   "file": "xfund-fr/xfund-fr_val_11.jpg"
+  },
+  {
+   "id": "xfund-fr_val_12",
+   "member": "fr_val_12",
+   "split": "test",
+   "sha256": "7b93712e6f8705c63f12b74564bfc231a804b081263c6e9a87f3b6062e33bb18",
+   "bytes": 377755,
+   "file": "xfund-fr/xfund-fr_val_12.jpg"
+  },
+  {
+   "id": "xfund-fr_val_13",
+   "member": "fr_val_13",
+   "split": "test",
+   "sha256": "7831edd9421051d50432d8b4814843f06653ef7dbb76cbc1e6968a78591d2d5f",
+   "bytes": 560376,
+   "file": "xfund-fr/xfund-fr_val_13.jpg"
+  },
+  {
+   "id": "xfund-fr_val_14",
+   "member": "fr_val_14",
+   "split": "dev",
+   "sha256": "db1fc047a190744bb6c28877658691ed8df9238678a9afcb59bdcd73293a752a",
+   "bytes": 561992,
+   "file": "xfund-fr/xfund-fr_val_14.jpg"
+  },
+  {
+   "id": "xfund-fr_val_15",
+   "member": "fr_val_15",
+   "split": "dev",
+   "sha256": "dc9e0ca65007077aa17e837ea943ec005d2d6bb38eb4733acb2c9c5750f9b1e6",
+   "bytes": 424088,
+   "file": "xfund-fr/xfund-fr_val_15.jpg"
+  },
+  {
+   "id": "xfund-fr_val_16",
+   "member": "fr_val_16",
+   "split": "test",
+   "sha256": "d22b336b0157a7e589fa8ec0a1a77208fa2a789812be3edd5fee02a576674e61",
+   "bytes": 688655,
+   "file": "xfund-fr/xfund-fr_val_16.jpg"
+  },
+  {
+   "id": "xfund-fr_val_17",
+   "member": "fr_val_17",
+   "split": "test",
+   "sha256": "b0a0d9cb5e875ea4d870db55391d7b31af6f6b2fc16831a0867c8fe699d63e05",
+   "bytes": 817636,
+   "file": "xfund-fr/xfund-fr_val_17.jpg"
+  },
+  {
+   "id": "xfund-fr_val_18",
+   "member": "fr_val_18",
+   "split": "test",
+   "sha256": "34a8b3ff7012bea147e7021269c11aaaf6599872b3fc8422ae35341fd7a6143c",
+   "bytes": 379067,
+   "file": "xfund-fr/xfund-fr_val_18.jpg"
+  },
+  {
+   "id": "xfund-fr_val_19",
+   "member": "fr_val_19",
+   "split": "test",
+   "sha256": "19906cc86ecb45ec184e0da212467ff31c6a28f134016320a8706a208c94e80a",
+   "bytes": 912125,
+   "file": "xfund-fr/xfund-fr_val_19.jpg"
+  },
+  {
+   "id": "xfund-fr_val_2",
+   "member": "fr_val_2",
+   "split": "dev",
+   "sha256": "f6e369bd93138bf55b06bc662bde9e5f6a90515abddd8289dad9b9a56582d6e2",
+   "bytes": 357795,
+   "file": "xfund-fr/xfund-fr_val_2.jpg"
+  },
+  {
+   "id": "xfund-fr_val_20",
+   "member": "fr_val_20",
+   "split": "dev",
+   "sha256": "7cc9ca78bd09f437870ea84619663a09d3a20e2f68cf86448882cbe48b7b9450",
+   "bytes": 550662,
+   "file": "xfund-fr/xfund-fr_val_20.jpg"
+  },
+  {
+   "id": "xfund-fr_val_21",
+   "member": "fr_val_21",
+   "split": "test",
+   "sha256": "11394c56744c84b8b53a8eacfae0d536576aaf3910fa26e15eb5503f3131e09c",
+   "bytes": 588269,
+   "file": "xfund-fr/xfund-fr_val_21.jpg"
+  },
+  {
+   "id": "xfund-fr_val_22",
+   "member": "fr_val_22",
+   "split": "test",
+   "sha256": "fc02d8fc0f47d241890076e369b5fe10ffdabcfe054edfdd0cfde6a4d2df055f",
+   "bytes": 559827,
+   "file": "xfund-fr/xfund-fr_val_22.jpg"
+  },
+  {
+   "id": "xfund-fr_val_23",
+   "member": "fr_val_23",
+   "split": "dev",
+   "sha256": "912bf04308c32875b05af953828e6cb435c6b1fa77b808ea109b2b70ca88a83f",
+   "bytes": 456757,
+   "file": "xfund-fr/xfund-fr_val_23.jpg"
+  },
+  {
+   "id": "xfund-fr_val_24",
+   "member": "fr_val_24",
+   "split": "test",
+   "sha256": "f29f08deded8e3b3337af221baa8ee0076a1294900d21662a2f5dff9c07a89f8",
+   "bytes": 349455,
+   "file": "xfund-fr/xfund-fr_val_24.jpg"
+  },
+  {
+   "id": "xfund-fr_val_25",
+   "member": "fr_val_25",
+   "split": "test",
+   "sha256": "590a004d4b9708543de0d770fbd19943366c48652684046c130d22ca4fca044d",
+   "bytes": 702093,
+   "file": "xfund-fr/xfund-fr_val_25.jpg"
+  },
+  {
+   "id": "xfund-fr_val_26",
+   "member": "fr_val_26",
+   "split": "test",
+   "sha256": "b7623c4c0e5c21629ab34be5390d752f68cdc9c878885b1ae8a60d6c7caf0e97",
+   "bytes": 438029,
+   "file": "xfund-fr/xfund-fr_val_26.jpg"
+  },
+  {
+   "id": "xfund-fr_val_27",
+   "member": "fr_val_27",
+   "split": "test",
+   "sha256": "576a150003704e1439e013adee66e7fd29827c098b5f77155dfc4dbe0d041c41",
+   "bytes": 535868,
+   "file": "xfund-fr/xfund-fr_val_27.jpg"
+  },
+  {
+   "id": "xfund-fr_val_28",
+   "member": "fr_val_28",
+   "split": "test",
+   "sha256": "a16b57adbf62a1d32adb9d5dac7a3bfa05975ae8f7cb7509df70343eeb07dfeb",
+   "bytes": 530873,
+   "file": "xfund-fr/xfund-fr_val_28.jpg"
+  },
+  {
+   "id": "xfund-fr_val_29",
+   "member": "fr_val_29",
+   "split": "test",
+   "sha256": "aad8a678be139d7f41b8b90be946751e0b2bebf7245e86a1f5c60a994651823b",
+   "bytes": 586967,
+   "file": "xfund-fr/xfund-fr_val_29.jpg"
+  },
+  {
+   "id": "xfund-fr_val_3",
+   "member": "fr_val_3",
+   "split": "test",
+   "sha256": "3381c558628ccc6e1b3aaa683c6c74d0cde44011c4601dbcd4817837b0c55338",
+   "bytes": 652778,
+   "file": "xfund-fr/xfund-fr_val_3.jpg"
+  },
+  {
+   "id": "xfund-fr_val_30",
+   "member": "fr_val_30",
+   "split": "test",
+   "sha256": "4dfa23f92ef280ea42bd98b3e894e4cb0c05d6f02151ffbd5ced2592bf3b5569",
+   "bytes": 520602,
+   "file": "xfund-fr/xfund-fr_val_30.jpg"
+  },
+  {
+   "id": "xfund-fr_val_31",
+   "member": "fr_val_31",
+   "split": "test",
+   "sha256": "dcc9755f832be8ceaa2c28d531443163803ee47ea4d134bad309ec72c53e3a5a",
+   "bytes": 502436,
+   "file": "xfund-fr/xfund-fr_val_31.jpg"
+  },
+  {
+   "id": "xfund-fr_val_32",
+   "member": "fr_val_32",
+   "split": "test",
+   "sha256": "6996d8ba0f4de7ad7d11dd1a58239d77ef03492637d7b07e1187e68283a46dc1",
+   "bytes": 860078,
+   "file": "xfund-fr/xfund-fr_val_32.jpg"
+  },
+  {
+   "id": "xfund-fr_val_33",
+   "member": "fr_val_33",
+   "split": "test",
+   "sha256": "4e87f93405f4072d9a249c41910f2b35ea0be7376a53c32d72265959a630f437",
+   "bytes": 643918,
+   "file": "xfund-fr/xfund-fr_val_33.jpg"
+  },
+  {
+   "id": "xfund-fr_val_34",
+   "member": "fr_val_34",
+   "split": "dev",
+   "sha256": "6b696da0c3df2d5c2b32f4e0fc2202a7f29214301cee5ae33dfddce3ab30c16f",
+   "bytes": 441671,
+   "file": "xfund-fr/xfund-fr_val_34.jpg"
+  },
+  {
+   "id": "xfund-fr_val_35",
+   "member": "fr_val_35",
+   "split": "test",
+   "sha256": "2b5054e8afea524b73b898b253bbb5b9616766ceee3bb71d8a165eada5132ee3",
+   "bytes": 639643,
+   "file": "xfund-fr/xfund-fr_val_35.jpg"
+  },
+  {
+   "id": "xfund-fr_val_36",
+   "member": "fr_val_36",
+   "split": "test",
+   "sha256": "621375372b39468eebe615731e8bf59dac7bcde3185b99f006202fb023098d61",
+   "bytes": 441671,
+   "file": "xfund-fr/xfund-fr_val_36.jpg"
+  },
+  {
+   "id": "xfund-fr_val_37",
+   "member": "fr_val_37",
+   "split": "dev",
+   "sha256": "811bac6b2582b3899c84685cc4404e745d02cbd852d9bcc682f9dc718767023e",
+   "bytes": 700863,
+   "file": "xfund-fr/xfund-fr_val_37.jpg"
+  },
+  {
+   "id": "xfund-fr_val_38",
+   "member": "fr_val_38",
+   "split": "test",
+   "sha256": "d0865fedca82704b03fa2e9a0853db75ec43aeda5c4c1eb0c0f2b919caeebf03",
+   "bytes": 606035,
+   "file": "xfund-fr/xfund-fr_val_38.jpg"
+  },
+  {
+   "id": "xfund-fr_val_39",
+   "member": "fr_val_39",
+   "split": "test",
+   "sha256": "f8b2cfea1ebf0db805626c50f907f15813f04a32a6b6d6af8936d274b9351fcd",
+   "bytes": 566060,
+   "file": "xfund-fr/xfund-fr_val_39.jpg"
+  },
+  {
+   "id": "xfund-fr_val_4",
+   "member": "fr_val_4",
+   "split": "dev",
+   "sha256": "76d9177bf1e175aa6ae506e53aa15a849136225e30675ff3efc210e96bb4523a",
+   "bytes": 402891,
+   "file": "xfund-fr/xfund-fr_val_4.jpg"
+  },
+  {
+   "id": "xfund-fr_val_40",
+   "member": "fr_val_40",
+   "split": "test",
+   "sha256": "ec0417221d1acfe4cbe00d3abd647768e2d6763ac725b2d00a7efcabf6916dce",
+   "bytes": 525415,
+   "file": "xfund-fr/xfund-fr_val_40.jpg"
+  },
+  {
+   "id": "xfund-fr_val_41",
+   "member": "fr_val_41",
+   "split": "test",
+   "sha256": "94809e5c5a35e3e5f346bc78ef25dbf28d02eb64dc6a59056584464d0b52fbc2",
+   "bytes": 548943,
+   "file": "xfund-fr/xfund-fr_val_41.jpg"
+  },
+  {
+   "id": "xfund-fr_val_42",
+   "member": "fr_val_42",
+   "split": "test",
+   "sha256": "796f3e779a4796e01751b904e89b8f56df7e2a0b7831c127d5c4a8ded1a4fcd1",
+   "bytes": 721177,
+   "file": "xfund-fr/xfund-fr_val_42.jpg"
+  },
+  {
+   "id": "xfund-fr_val_43",
+   "member": "fr_val_43",
+   "split": "dev",
+   "sha256": "873c6c021437b3b945cb32956cb7e0965cc3b7af673f78ac5dffc2a97b7bfdbf",
+   "bytes": 641404,
+   "file": "xfund-fr/xfund-fr_val_43.jpg"
+  },
+  {
+   "id": "xfund-fr_val_44",
+   "member": "fr_val_44",
+   "split": "test",
+   "sha256": "a6dc0a7625641c3be188a301f748d3efdee4943c28f47820dc683a38832ae13c",
+   "bytes": 725208,
+   "file": "xfund-fr/xfund-fr_val_44.jpg"
+  },
+  {
+   "id": "xfund-fr_val_45",
+   "member": "fr_val_45",
+   "split": "dev",
+   "sha256": "f298e2cb0c6b639205a8fa2202de1e64b71d9d112cb6ed0b6e6b18f99efc743e",
+   "bytes": 795900,
+   "file": "xfund-fr/xfund-fr_val_45.jpg"
+  },
+  {
+   "id": "xfund-fr_val_46",
+   "member": "fr_val_46",
+   "split": "test",
+   "sha256": "aac0bce7763950a3726060949cb53e8cf61462480dcbad5344e963d98bd21b84",
+   "bytes": 481141,
+   "file": "xfund-fr/xfund-fr_val_46.jpg"
+  },
+  {
+   "id": "xfund-fr_val_47",
+   "member": "fr_val_47",
+   "split": "test",
+   "sha256": "cf47b9803f90ff729695437534c3678ee36447b87a702a12ffaec0de6bd69dc0",
+   "bytes": 284421,
+   "file": "xfund-fr/xfund-fr_val_47.jpg"
+  },
+  {
+   "id": "xfund-fr_val_48",
+   "member": "fr_val_48",
+   "split": "test",
+   "sha256": "49a4932220ddf18ca25c9eef71dd0258a1a32f253ae121fc1da5f3d68f897ec8",
+   "bytes": 600071,
+   "file": "xfund-fr/xfund-fr_val_48.jpg"
+  },
+  {
+   "id": "xfund-fr_val_49",
+   "member": "fr_val_49",
+   "split": "test",
+   "sha256": "847fb441e61315db804e0a312a5cd3c5ad79cbf09574908fd43e510239c64f50",
+   "bytes": 430160,
+   "file": "xfund-fr/xfund-fr_val_49.jpg"
+  },
+  {
+   "id": "xfund-fr_val_5",
+   "member": "fr_val_5",
+   "split": "dev",
+   "sha256": "0b3a00f9f15e970aaf499171ba2362ac0653737d19700714bc103f368b732bcc",
+   "bytes": 409998,
+   "file": "xfund-fr/xfund-fr_val_5.jpg"
+  },
+  {
+   "id": "xfund-fr_val_6",
+   "member": "fr_val_6",
+   "split": "test",
+   "sha256": "8fb7048075efebd2db057dbbdffcde2adf6341ef4090425c77995399d62a9773",
+   "bytes": 395020,
+   "file": "xfund-fr/xfund-fr_val_6.jpg"
+  },
+  {
+   "id": "xfund-fr_val_7",
+   "member": "fr_val_7",
+   "split": "dev",
+   "sha256": "da0e7f5c745ad043863523b3a85d7dad20ae7d919bd985aa1739a5ea7af75c29",
+   "bytes": 452204,
+   "file": "xfund-fr/xfund-fr_val_7.jpg"
+  },
+  {
+   "id": "xfund-fr_val_8",
+   "member": "fr_val_8",
+   "split": "test",
+   "sha256": "6b788eaa499a14a4ade5bb41f63ba97de08a6e87b990de89fb62766b0e600d59",
+   "bytes": 579608,
+   "file": "xfund-fr/xfund-fr_val_8.jpg"
+  },
+  {
+   "id": "xfund-fr_val_9",
+   "member": "fr_val_9",
+   "split": "dev",
+   "sha256": "9a823946ddac361f923d2d43323ab75b41012ce315e8636f41b51e3fee66d6da",
+   "bytes": 363342,
+   "file": "xfund-fr/xfund-fr_val_9.jpg"
+  }
+ ]
+}
