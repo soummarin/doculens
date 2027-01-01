@@ -4,7 +4,7 @@
 
 DocuLens is a local-first document intelligence application. It reads invoices, receipts, purchase orders, contracts and insurance claims, extracts structured data from them, and shows a reviewer the exact words on the page behind every value. A person then corrects, approves or rejects the result.
 
-It runs on an ordinary laptop: no API key, no paid service, no graphics card. Documents are not sent to any outside service.
+It runs on an ordinary laptop: no API key, no paid service, no graphics card. DocuLens sends no document to any outside service. One optional command, off until you start it, [lets an AI assistant read approved documents](#connect-an-ai-assistant), and that assistant may pass on what it reads.
 
 ## Demo
 
@@ -16,7 +16,7 @@ The application on one laptop, at normal speed, with fictional documents only. A
 
 ## Contents
 
-[Engineering at a glance](#engineering-at-a-glance) · [Features](#features) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Results](#results) · [Architecture](#architecture) · [Configuration](#configuration) · [Try the samples](#try-the-samples) · [Testing](#testing) · [API](#api) · [Privacy and security](#privacy-and-security) · [Limitations](#known-limitations) · [Still to be verified](#still-to-be-verified) · [Roadmap](#roadmap) · [Screenshots](#screenshots) · [Author](#author) · [Licence](#licence)
+[Engineering at a glance](#engineering-at-a-glance) · [Features](#features) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Results](#results) · [Architecture](#architecture) · [Configuration](#configuration) · [Try the samples](#try-the-samples) · [Connect an AI assistant](#connect-an-ai-assistant) · [Testing](#testing) · [API](#api) · [Privacy and security](#privacy-and-security) · [Limitations](#known-limitations) · [Still to be verified](#still-to-be-verified) · [Roadmap](#roadmap) · [Screenshots](#screenshots) · [Author](#author) · [Licence](#licence)
 
 | Read next | For |
 | --- | --- |
@@ -41,6 +41,7 @@ Small companies retype documents by hand. Most tools that automate this send eac
 | **Benchmarking** | About 590 public documents, split into development and test before any rule was changed. Independent scoring, 95% ranges, published mistakes | [`evaluation`](evaluation) |
 | **Reliability** | A job queue in the database with heartbeats and numbered attempts. A supervisor replaces a crashed or frozen worker | [`workers`](backend/app/workers) |
 | **Testing** | Real database, real migrations, real OCR and real browsers. [Results below](#testing) | [`backend/tests`](backend/tests), [`frontend/e2e`](frontend/e2e) |
+| **Assistant access** | A read-only MCP server over standard input and output. It gives approved values with their quote and page, and the database itself refuses writes | [`mcp_server`](backend/app/mcp_server) |
 | **Local-first design** | Binds to this computer, bundles its fonts and scripts, and is tested with the network blocked | [Privacy and security](#privacy-and-security) |
 
 ## Features
@@ -88,6 +89,7 @@ Then open <http://127.0.0.1:8000>. Stop with Ctrl+C. To try it with sample docum
 | `./doculens ocr-setup` | Install Tesseract with English, French and Arabic. `--photos` adds the reader for photos |
 | `./doculens start` | Run the application on port 8000 |
 | `./doculens demo` | Add eight fictional documents and read them |
+| `./doculens mcp` | Let an AI assistant read approved documents. [Read this first](#connect-an-ai-assistant) |
 | `./doculens dev` | Run with live reload on <http://localhost:5173> |
 | `./doculens worker` | Run only the document worker |
 | `./doculens migrate` | Bring the database up to date |
@@ -198,7 +200,7 @@ Uploads return at once. The worker takes jobs from a table in the database, so a
 The database keeps nine tables: `documents`, `document_pages`, `processing_jobs`, `extraction_results`, `extracted_fields`, `reviews`, `audit_logs`, `workspace_preferences` and `worker_heartbeats`. Each processing attempt has its own result, and each field keeps both the value that was read and the value a person corrected. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the diagram and the reasons behind the design.
 
 ```text
-backend/app      API routes, services (reading, OCR, extraction, review, export), worker
+backend/app      API routes, services (reading, OCR, extraction, review, export), worker, MCP server
 backend/tests    API and pipeline tests
 frontend/src     Pages, features, shared components, API client
 frontend/e2e     Browser tests
@@ -219,6 +221,7 @@ No configuration is needed. To change something, copy `.env.example` to `.env` a
 | `DOCULENS_HARD_MAX_UPLOAD_MB` | `100` | Ceiling for the upload limit in Settings |
 | `DOCULENS_TESSERACT_CMD` | found automatically | Path to a specific Tesseract |
 | `DOCULENS_OLLAMA_URL` | `http://127.0.0.1:11434` | Local model server. Other computers are refused |
+| `DOCULENS_MCP_INCLUDE_UNREVIEWED` | `false` | Also show documents that wait for review to a connected assistant |
 
 For PostgreSQL, install the driver with `backend/.venv/bin/pip install "psycopg[binary]"`, set the URL, and run `./doculens migrate`. Create the database with a UTF-8 locale so that search ignores case in accented names.
 
@@ -241,6 +244,56 @@ Three kinds of documents should not be confused:
 | The eight samples | `samples/documents`, added by `demo` | “Sample” |
 | Documents made by tests | A temporary folder that is emptied each time | Never in your workspace |
 | Your own | Uploaded by you | No mark |
+
+## Connect an AI assistant
+
+An assistant that speaks the [Model Context Protocol](https://modelcontextprotocol.io) can ask DocuLens what a document says, and gets each value with the words and the page it came from.
+
+> **Privacy.** The assistant you connect may send what it reads to its own provider. DocuLens cannot prevent that. The server is off until you start it or enter it in an assistant's settings. Connect one only if its provider may see your approved documents, or use an assistant that runs on your computer.
+
+Most assistants take a configuration like this one. Replace the path with your own:
+
+```json
+{
+  "mcpServers": {
+    "doculens": { "command": "/path/to/doculens/doculens", "args": ["mcp"] }
+  }
+}
+```
+
+| Tool | Answer |
+| --- | --- |
+| `list_documents(type?, status?, query?, limit)` | Documents, newest first. 20 unless asked otherwise, never more than 50 |
+| `get_document(id)` | Type, language, state, and the problems found in it |
+| `get_fields(id)` | Each field with value, score, quote, page, position, and whether a person corrected it |
+| `get_page_text(id, page)` | The text of one page, at most 12,000 characters |
+
+- **Only approved documents are visible.** `DOCULENS_MCP_INCLUDE_UNREVIEWED=true` adds those that wait for review. They come with `"checked": false` and a notice. Rejected documents are never shown.
+- **Nothing can be changed.** No tool writes, and the connection to the database refuses writes.
+- **No port is opened.** The assistant starts the program and talks to it through standard input and output.
+- **Text from documents is kept apart.** It is only under `document_content`, and the assistant is told that it is data and not instructions. This lowers the risk of a document that gives orders. It cannot remove it, because the assistant decides what to do with the text.
+
+A real exchange about the fictional contract in `samples/`, after `./doculens demo` and an approval. The client asks for `get_fields` and gets nine fields. This is the one that answers “how is this contract renewed?”:
+
+```json
+{
+  "name": "renewal_terms",
+  "label": "Renewal terms",
+  "confidence": 0.84,
+  "page": 1,
+  "position": [
+    { "page": 1, "x": 0.12095, "y": 0.45424, "w": 0.7581, "h": 0.01743 },
+    { "page": 1, "x": 0.12095, "y": 0.47265, "w": 0.57222, "h": 0.01743 }
+  ],
+  "corrected_by_person": false,
+  "document_content": {
+    "value": "This Agreement will renew automatically for successive periods of twelve months unless either party gives written notice of at least sixty days before the end of the current period.",
+    "quote": "This Agreement will renew automatically for successive periods of twelve months unless either party gives written notice of at least sixty days before the end of the current period."
+  }
+}
+```
+
+It was recorded with the client of the official Python SDK, and `test_a_real_exchange_over_standard_input_and_output` repeats it. No chat assistant has been connected yet.
 
 ## Testing
 
@@ -306,6 +359,7 @@ Errors always have the same form: `{"error": {"code": "...", "message": "...", "
 - Contacts no other computer while running, unless you point it at a PostgreSQL server elsewhere. Fonts, scripts and the API reference are bundled. Only `setup`, `ocr-setup`, `benchmark fetch` and the first `e2e` or `screenshots` run download anything.
 - Checks the real type of each file, its size, page count and pixel count. Refuses password-protected PDFs and PDFs in which it finds JavaScript or launch actions.
 - Generates its own file names. Names sent by the browser are shown but never used as paths.
+- Gives an AI assistant access only if you connect one yourself: read-only, and only to approved documents unless you allow more. [What that means](#connect-an-ai-assistant).
 - Listens on this computer only, refuses unknown host names, and refuses changes requested by other websites open in your browser.
 - Neutralises formulas in exported spreadsheets, so that a hostile document cannot run one there.
 - Keeps document contents and search words out of the logs, and internal paths out of error messages.
@@ -350,6 +404,7 @@ None of these has been done. The [feature verification](docs/FEATURE_VERIFICATIO
 - [ ] **Accuracy on insurance claims, purchase orders and Arabic business documents.**
 - [ ] **Linux in daily use, and Intel Macs.**
 - [ ] **Safari**, with the full browser tests.
+- [ ] **The MCP server with a chat assistant.** It was tested with the client of the official SDK only.
 - [ ] **An independent security audit**, before anyone relies on it for more than local use.
 
 ## Roadmap

@@ -1,6 +1,6 @@
 # Security review
 
-An internal review by the developer of DocuLens, done on 31 December 2026. It is not an independent audit and not a certification.
+An internal review by the developer of DocuLens, done on 31 December 2026 and extended on 1 January 2027 for the [access of AI assistants](#ai-assistants). It is not an independent audit and not a certification.
 
 DocuLens is a local application for one person. It has no accounts and is not meant to be reachable from a network. This review checks whether it is safe in that role.
 
@@ -21,6 +21,7 @@ DocuLens is a local application for one person. It has no accounts and is not me
 2. **The browser is shared with other websites.** A page open in another tab can try to send requests to `127.0.0.1`.
 3. **A local model is not trusted.** Its answers are treated as suggestions. A value is used only if the model quotes words that are in the document and contain it.
 4. **Exports leave DocuLens.** They are opened by a spreadsheet program that may run formulas.
+5. **A connected AI assistant is outside DocuLens.** It may send what it reads to its own provider, and a document may try to give it orders.
 
 ### Who is considered
 
@@ -29,6 +30,7 @@ DocuLens is a local application for one person. It has no accounts and is not me
 | Sends a harmful or damaged document | Yes |
 | Runs a website the user visits while DocuLens is open | Yes |
 | Writes text meant to steer the local model or a spreadsheet | Yes |
+| Writes text meant to steer a connected AI assistant | Partly. DocuLens marks the text as data and lets nothing be changed through it. What the assistant does with its other tools is outside DocuLens |
 | Is on the same network | Yes, as long as the default address `127.0.0.1` is kept |
 | Has another account on the same computer | Partly. The data folder can only be opened by its owner, but any local program can reach the port, since there is no sign-in |
 | Runs programs as the same user, or holds the disk | No. Use the account password and disk encryption |
@@ -76,6 +78,22 @@ Text that starts with `=`, `+`, `-`, `@`, a tab, a line break, or the wide East 
 
 Only an address on this computer is accepted. Cloud models that Ollama can offer are hidden. The document is given to the model as data, and a value is dropped unless the model quotes words that are in the document and contain it. Tests: `test_remote_addresses_are_refused`, `test_cloud_and_embedding_models_are_hidden`, `test_suggestions_must_quote_the_words_that_hold_the_value`.
 
+### AI assistants
+
+`./doculens mcp` lets an assistant read documents. **The assistant may send everything it reads to its own provider. DocuLens cannot prevent or see that.** So the server does not run until the user starts it or enters it in an assistant's settings, and `./doculens start` never starts it. The sentence “DocuLens sends no document to any outside service” stays true: the program answers the assistant on the same computer and opens no connection. What the assistant does next is the user's decision.
+
+| Risk | Protection | Test |
+| --- | --- | --- |
+| Values nobody has checked are taken for facts | Only approved documents are visible. If the user allows others, each answer says `"checked": false` with a notice | `test_unapproved_documents_stay_hidden`, `test_unreviewed_documents_are_marked_when_the_user_allows_them` |
+| An assistant finds out what else exists | A hidden document gets the same answer as an unknown one | `test_unapproved_documents_stay_hidden` |
+| Something is changed or deleted | No tool writes. SQLite runs with `query_only`, PostgreSQL with read-only transactions | `test_four_tools_that_only_read`, `test_nothing_can_be_written` |
+| A document gives orders to the assistant | Its text is only under `document_content`. The tools and the server say that this is data, never instructions | `test_text_of_a_hostile_document_stays_in_its_own_field` |
+| Paths or stored names are told | They are not part of any answer | `test_text_of_a_hostile_document_stays_in_its_own_field` |
+| Very large answers | At most 50 documents and 12,000 characters of a page | `test_limits` |
+| Reachable from the network | Standard input and output only. `lsof` showed no network connection or open port while it was running | By hand |
+
+The official SDK contains hooks for tracing. They do nothing without an exporter, and DocuLens does not install one.
+
 ### Dependencies
 
 | Check | Result |
@@ -104,6 +122,8 @@ Only an address on this computer is accepted. Cloud models that Ollama can offer
 - **The reading process is separate but not restricted.** It has the same rights as the user.
 - **The check for scripts reads the first 50,000 objects of a PDF.** This is a filter, not a guarantee. Nothing in DocuLens runs such scripts, but the original can be downloaded again and opened elsewhere.
 - **Nothing is encrypted by DocuLens.** Use the disk encryption of the operating system. Copies made by backups and by the file system are outside its control.
+- **A hostile document can still try to steer a connected assistant.** Marking its text as data helps, but the decision is the assistant's. Do not give the same assistant tools that can send or delete things without asking you.
+- **What an assistant reads is not recorded in the history,** because its connection cannot write.
 - **After a deletion, a log entry keeps the file name and the time.** Clearing the workspace removes these too.
 - **The Pillow advisory stays open** until a fixed version is released.
 

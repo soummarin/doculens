@@ -13,9 +13,11 @@ flowchart LR
   W --> T["tesseract<br/>one process per reading"]
   W -.-> P["Photo reader<br/>optional, in the same process"]
   W -.->|"127.0.0.1:11434"| O["Ollama<br/>optional"]
+  A["AI assistant<br/>optional, started by the user"] -.->|"standard input and output"| M["MCP server<br/>mcp_server"]
+  M -.->|"only reads"| DB
 ```
 
-The browser never talks to the worker. The API and the worker share nothing but the database and the data folder.
+The browser never talks to the worker. The API and the worker share nothing but the database and the data folder. The MCP server is a separate program that runs only while an assistant uses it.
 
 ## From upload to export
 
@@ -118,6 +120,8 @@ Times: a heartbeat every 5 seconds, and a job counts as abandoned after 45 secon
 **A score is a sum of reasons.** `services/extraction/confidence.py` holds the whole scoring model in one file. The reasons are stored with the field and always add up to the number shown.
 
 **A model may suggest, never decide.** Answers must match a schema. For each value the model must quote words that are in the document and contain the value, or the value is dropped. What remains is capped at 65%, named as a model suggestion, and shown with the document's own words. Only addresses on the same computer are accepted, and Ollama's cloud models are hidden.
+
+**An assistant reads, and only what was approved.** `mcp_server/` offers four questions over the Model Context Protocol. It uses the same queries as the API (`repositories/documents.py`, `build_workspace`), so a value and its evidence cannot differ between the two. It runs over standard input and output, because a network port would need accounts first. Its database connection is read-only, so a mistake in a tool cannot change anything. Answers keep text from documents under one key, `document_content`, apart from what DocuLens says itself.
 
 **Deleted means deleted.** SQLite keeps old text in its journal and in free pages. DocuLens empties the first after each deletion and has the second overwritten.
 

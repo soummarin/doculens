@@ -49,6 +49,8 @@ The other packages below do not stand in the way: their licences are permissive,
 | NumPy | BSD-3-Clause, with parts under 0BSD, MIT, Zlib and CC0 |
 | Pillow | MIT-CMU |
 | pytesseract, python-multipart | Apache-2.0 |
+| MCP Python SDK, for `./doculens mcp` | MIT |
+| Packages required by the MCP SDK: HTTPX2, jsonschema, PyJWT, cryptography, OpenTelemetry API, sse-starlette and others | MIT, MIT-0, BSD-3-Clause or Apache-2.0 |
 | ONNX Runtime, NetworkX, psutil, PyYAML, tabulate, protobuf, FlatBuffers. All required by PyMuPDF. DocuLens itself uses only ONNX Runtime, for the photo reader | MIT, BSD or Apache-2.0 |
 | Other packages required by the ones above | MIT, BSD, Apache-2.0 or PSF-2.0. One, certifi, is under MPL-2.0 |
 | React, React Router, TanStack Query, Recharts, clsx, Tailwind CSS | MIT |
