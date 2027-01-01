@@ -33,5 +33,5 @@ def configure_logging(level: str) -> None:
     root.handlers = [handler]
     root.setLevel(level)
     logging.getLogger("uvicorn.access").disabled = True
-    for noisy in ("httpx", "httpcore", "PIL", "pytesseract", "multipart"):
+    for noisy in ("httpx", "httpcore", "PIL", "pytesseract", "multipart", "mcp"):
         logging.getLogger(noisy).setLevel(logging.WARNING)

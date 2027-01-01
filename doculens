@@ -25,6 +25,8 @@ DocuLens. Turn documents into decisions.
   ./doculens demo        Add eight fictional documents and read them
   ./doculens start       Run DocuLens on http://127.0.0.1:8000
 
+  ./doculens mcp         Let an AI assistant read approved documents (read-only, see the README first)
+
   ./doculens dev         Run with live reload on http://localhost:5173
   ./doculens worker      Run only the document worker
   ./doculens migrate     Bring the database up to date
@@ -287,7 +289,7 @@ case "${1:-help}" in
   setup) setup ;;
   ocr-setup) ocr_setup "${2:-}" ;;
   help | --help | -h) usage ;;
-  start | dev | worker | migrate | demo | samples | test | e2e | screenshots | benchmark)
+  start | dev | worker | migrate | demo | samples | test | e2e | screenshots | benchmark | mcp)
     need_setup
     command="$1"
     shift
@@ -299,6 +301,8 @@ case "${1:-help}" in
       worker) cd "$BACKEND" && exec "$PYTHON" -m app.workers ;;
       migrate) migrate && say "The database is up to date." ;;
       demo) demo ;;
+      # An assistant starts this itself. Nothing else may be printed: standard output carries the protocol.
+      mcp) cd "$BACKEND" && exec "$PYTHON" -m app.mcp_server ;;
       samples) "$PYTHON" "$ROOT/samples/generate.py" ;;
       test) need_node && run_tests ;;
       e2e) need_node && browser_tests "$@" ;;

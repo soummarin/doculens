@@ -60,9 +60,11 @@ def _lower(text: str | None) -> str | None:
     return text.lower() if isinstance(text, str) else text
 
 
-def build_engine(url: str) -> Engine:
+def build_engine(url: str, *, read_only: bool = False) -> Engine:
+    """With ``read_only`` the database itself refuses every change, whatever the code above it does."""
     if not url.startswith("sqlite"):
-        return create_engine(url, pool_pre_ping=True, json_serializer=_to_json)
+        options = {"postgresql_readonly": True} if read_only else {}
+        return create_engine(url, pool_pre_ping=True, json_serializer=_to_json, execution_options=options)
 
     engine = create_engine(url, connect_args={"check_same_thread": False, "timeout": 15}, json_serializer=_to_json)
 
@@ -78,6 +80,8 @@ def build_engine(url: str) -> Engine:
         cursor.execute(f"PRAGMA busy_timeout={BUSY_TIMEOUT_MS}")
         # Deleted rows are overwritten with zeros instead of being left in the free pages of the file.
         cursor.execute("PRAGMA secure_delete=ON")
+        if read_only:
+            cursor.execute("PRAGMA query_only=ON")
         cursor.close()
 
     return engine

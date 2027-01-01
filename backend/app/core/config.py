@@ -58,6 +58,9 @@ class Settings(BaseSettings):
     # A worker that gets no further with a document for this long is replaced. One page may need three OCR runs.
     worker_stuck_seconds: int = Field(600, ge=10)
 
+    # What ./doculens mcp shows to an assistant: approved documents, and with this also those nobody has checked yet.
+    mcp_include_unreviewed: bool = False
+
     samples_dir: Path = PROJECT_ROOT / "samples" / "documents"
 
     @field_validator("data_dir", "samples_dir", "frontend_dist", mode="after")
