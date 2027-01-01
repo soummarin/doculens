@@ -1,4 +1,4 @@
-"""python -m evaluation <fetch | run | robustness | performance | model | publish | report>"""
+"""python -m evaluation <fetch | run | classify | robustness | performance | model | publish | report>"""
 
 import argparse
 import hashlib
@@ -177,6 +177,66 @@ def run(args) -> int:
     return 0
 
 
+def _read_for_types(record: truth.Truth):
+    """Read one document like the application does, and note what its rules say about the type."""
+    from app.core.errors import ProcessingError
+    from app.services.classification.rules import classify as by_rules
+    from evaluation.classify import Reading
+
+    try:
+        content = _BENCH._read(record)[0]
+    except ProcessingError:
+        return Reading(record, None, "not read", False, 0.0)
+    started = time.perf_counter()
+    said = by_rules(content)
+    return Reading(record, content.text, str(said.type), said.uncertain, time.perf_counter() - started)
+
+
+def classify(args) -> int:
+    from evaluation import classify as types
+
+    try:
+        import sklearn
+    except ImportError:
+        print(
+            "This comparison needs scikit-learn, which DocuLens itself does not use. Install it with:\n"
+            "  backend/.venv/bin/pip install -r evaluation/requirements-classify.txt",
+            file=sys.stderr,
+        )
+        return 1
+    # Training always uses the development documents, so they are read for both splits.
+    wanted = {"dev", args.split}
+    records = [item for item in load_truths([*types.SOURCES, types.FORMS], "all") if item.split in wanted]
+    if {item.source for item in records} != {*types.SOURCES, types.FORMS}:
+        return 1
+    with ProcessPoolExecutor(args.workers, initializer=_start, initargs=(None, True, args.ocr)) as pool:
+        readings = list(pool.map(_read_for_types, records))
+    forms = [item for item in readings if item.truth.source == types.FORMS and item.truth.split == args.split]
+    readings = [item for item in readings if item.truth.source != types.FORMS]
+    found = types.compare(readings, args.split)
+    everything = types.train([item for item in readings if item.truth.split == "dev"])
+    found |= {
+        "strongest_words": types.strongest_words(everything, readings),
+        "forms_of_no_known_type": types.unknown_kinds(everything, forms),
+    }
+    environment = _environment(args) | {"split": args.split, "scikit-learn": sklearn.__version__, "seed": types.SEED}
+    target = paths.RUNS / f"classify-{args.split}.json"
+    paths.RUNS.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps({"environment": environment} | found, indent=1, ensure_ascii=False) + "\n")
+    for item in found["scenarios"].values():
+        print(f"\n{item['title']}\n{'':8}{'right':>12}{'macro F1':>10}{'wrong type':>12}{'to a person':>13}{'ms':>8}")
+        for method in types.METHODS:
+            row = item[method]
+            right = f"{sum(hits for hits, _ in row['right_by_source'].values())}/{row['documents']}"
+            print(
+                f"{method:8}{right:>12}{row['macro_f1']:10.3f}{row['wrong_type']:12}{row['left_to_a_person']:13}{row['median_ms']:8.2f}"
+            )
+        print(f"against the rules: {item['against_rules']}")
+    print(f"\nForms of no known type: {found['forms_of_no_known_type']}")
+    print(f"Clearly better than the rules: {found['clearly_better']}\nDetails: {target.relative_to(paths.PROJECT)}")
+    return 0
+
+
 def _environment(args) -> dict:
     return {
         "date": date.today().isoformat(),
@@ -303,6 +363,7 @@ def main() -> int:
     for name, action, text in (
         ("fetch", fetch, "Download the documents listed in the manifests and check them"),
         ("run", run, "Process them and write the figures"),
+        ("classify", classify, "Compare the rules with a trained model for choosing the type of a document"),
         ("robustness", robustness, "Damage known documents step by step and see what is still read"),
         ("performance", performance, "Measure time and memory on this computer"),
         ("model", model, "Compare the rules alone with the rules and a local Ollama model"),
@@ -325,9 +386,11 @@ def main() -> int:
             sub.add_argument("--per-source", type=int, default=10, metavar="N")
             sub.add_argument("--split", choices=["dev", "test"], default="test")
             sub.add_argument("--skip", type=int, default=0, metavar="N", help="leave out the first N of each source")
-        if name in {"run", "robustness", "performance", "model"}:
+        if name == "classify":
+            sub.add_argument("--split", choices=["dev", "test"], default="dev", help="which documents to ask about")
+        if name in {"run", "robustness", "performance", "model", "classify"}:
             sub.add_argument("--ocr", choices=["tesseract", "photos"], default="tesseract", help="how scans are read")
-        if name == "robustness":
+        if name in {"robustness", "classify"}:
             sub.add_argument("--workers", type=int, default=4)
         if name not in {"run", "fetch"}:
             continue

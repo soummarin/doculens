@@ -41,7 +41,8 @@ jobs:
         if: runner.os == 'macOS'
         run: brew install tesseract tesseract-lang
       - run: tesseract --list-langs
-      - run: python -m pip install -r requirements-dev.txt
+      # The second file is optional for users. Here it lets the tests of the classifier comparison run.
+      - run: python -m pip install -r requirements-dev.txt -r ../evaluation/requirements-classify.txt
       - run: ruff check . ../evaluation ../samples && ruff format --check . ../evaluation ../samples
       - run: python -m pytest -q
       - run: python -m pytest -q evaluation/tests
