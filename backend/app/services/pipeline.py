@@ -34,6 +34,7 @@ from app.services.local_llm.client import LocalModelError, OllamaClient
 from app.services.ocr.engine import OcrEngine, image_frame_count, read_image_frame
 from app.services.pdf_extraction import reader
 from app.services.preferences import Preferences, load_preferences
+from app.services.splitting import split_warning
 from app.services.validation.rules import validate
 
 logger = logging.getLogger("doculens.pipeline")
@@ -210,6 +211,8 @@ class Pipeline:
         self._progress(job_id, worker_id, JobStage.CLASSIFYING)
         model = self._usable_model(preferences, content)
         classification, model_used = self._classify(content, requested_type, model, job_id, worker_id)
+        if several := split_warning(content.pages):
+            content.warnings.append(several)
 
         self._progress(job_id, worker_id, JobStage.EXTRACTING)
         ctx = Context(content, content.language, preferences.default_currency, preferences.day_first)
