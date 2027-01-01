@@ -14,7 +14,7 @@ Checked on 31 December 2026, and for version 1.1.0 on 1 January 2027, on a MacBo
 | **R** | The API and pipeline tests of T, with the photo reader, Python 3.13, in a fresh clone | 469 passed, none skipped |
 | **V** | The API and pipeline tests of T, Python 3.14 | 462 passed, 7 skipped for the photo reader |
 | **E** | `./doculens e2e` | 46 browser tests passed in Chromium |
-| **F** | `DOCULENS_E2E_DEVICE="Desktop Firefox" npx playwright test` | 46 browser tests passed in Firefox, with version 1.0.0. Not repeated since: no screen was changed |
+| **F** | `DOCULENS_E2E_DEVICE="Desktop Firefox" npx playwright test` | 46 browser tests passed in Firefox 162 |
 | **P** | T against PostgreSQL 14.21, see the README | 461 passed, 8 skipped: 7 for the photo reader, 1 about the files of SQLite |
 | **B** | `./doculens benchmark run --split test`, once with each reader | [Benchmark report](BENCHMARK_REPORT.md) |
 | **C** | Setup in an empty copy, see [Delivery](#delivery) | All commands worked |

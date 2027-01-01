@@ -29,8 +29,8 @@ Python, FastAPI, Pydantic, SQLAlchemy, Alembic, PyMuPDF, Tesseract, NumPy, Pillo
 
 | What | Result |
 | --- | --- |
-| API and pipeline tests | 441 passed on SQLite with every optional part installed, 440 of them also on PostgreSQL |
-| Benchmark, interface and browser tests | 34, 57 and 46 passed. Browser tests in Chromium and in Firefox |
+| API and pipeline tests | 469 passed on SQLite with the photo reader installed. Without it, 462 on SQLite and 461 on PostgreSQL |
+| Benchmark, interface and browser tests | 53, 57 and 46 passed. Browser tests in Chromium and in Firefox |
 | CUAD, 80 unseen real contracts | F1 0.772, from 0.617 |
 | FATURA, 80 generated invoices in unseen layouts | F1 0.875 with Tesseract and 0.903 with the photo reader, from 0.742. The second figure is less independent: a result of the test half led to a correction |
 | CORU, 100 unseen photos of Egyptian receipts | F1 0.553 with Tesseract and 0.781 with the photo reader, from 0.377 |

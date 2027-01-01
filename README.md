@@ -337,8 +337,7 @@ Last run on 1 January 2027 with version 1.1.0, on an Apple M2 with macOS 14.7. A
 | API and pipeline, PostgreSQL 14, Python 3.11 | 461 | 7, for the photo reader, and 1 about the files of SQLite |
 | Scoring rules of the benchmark | 52 | 1, for scikit-learn. With it, 53 pass |
 | Interface (Vitest) | 57 | 0 |
-| Browser tests, in Chromium | 46 | 0 |
-| Browser tests, in Firefox, last run with version 1.0.0 | 46 | 0 |
+| Browser tests, in Chromium and again in Firefox | 46 | 0 |
 
 The browser tests start a real API and worker on an empty folder, upload documents, correct and approve them, open the exported files, restart the application, and read a document while the network is blocked. They fail on any console error and on any request that leaves the computer. [docs/FEATURE_VERIFICATION.md](docs/FEATURE_VERIFICATION.md) lists every feature with its evidence.
 
