@@ -49,6 +49,7 @@ Small companies retype documents by hand. Most tools that automate this send eac
 - **Upload** PDF, PNG, JPG and TIFF files, several at a time, by browsing or dropping them on any page. Files are checked by content, not by name, and duplicates are caught.
 - **Read** the text inside digital PDFs directly. Scans and photos go through local OCR, which also straightens tilted and rotated pages. An optional second reader handles photographed receipts.
 - **Classify** each document into one of five types, or "other", and show the cues that led there.
+- **Suggest** the pages where another document seems to start in the same file, with the reasons. DocuLens does not divide the file.
 - **Extract** typed fields, tables and clauses in English, French and Arabic.
 - **Explain** every value: a confidence score with the reasons behind it, and the words on the page it was read from.
 - **Validate** required fields, dates, currencies and arithmetic, such as a total that does not match its lines.
@@ -172,6 +173,16 @@ What this covers, and what it does not:
 | Forms of none of the five types, rightly left as “other” | 31 of 35 | 0 of 35 |
 
 The hybrid files more receipts correctly, but it calls visa and grant applications receipts too. “Other” is what sends an unfamiliar document to a person, so the rules stay. [Figures, mistakes and what speaks against this](docs/BENCHMARK_REPORT.md#why-rules-and-not-a-model).
+
+**Where does another document start in one file?** Measured on 120 files composed from development documents, which are easier than real scans. DocuLens only suggests, and a person decides.
+
+| Composed files | Never split | Split at every page | DocuLens |
+| --- | ---: | ---: | ---: |
+| Precision of the places | – | 32.6% | 97.4% |
+| Recall of the places | 0.0% | 100.0% | 84.8% |
+| Files split perfectly | 40 of 120 | 72 of 120 | 92 of 120 |
+
+For a stack of single receipts, splitting at every page is better. [How it was measured](docs/BENCHMARK_REPORT.md#where-a-file-could-be-divided).
 
 The [benchmark report](docs/BENCHMARK_REPORT.md) has every field, the 95% ranges, OCR error rates, evidence checks and examples of mistakes. [evaluation/README.md](evaluation/README.md) explains the method and how to measure your own documents.
 
@@ -390,7 +401,7 @@ Errors always have the same form: `{"error": {"code": "...", "message": "...", "
 - **Confidence scores are heuristics,** not calibrated probabilities. A high score was mostly right in the benchmark, but a wrong value can have a good score.
 - **OCR depends on the scan.** Handwriting is not supported. Strong blur and heavy grain leave fields empty with Tesseract.
 - **Arabic is basic.** The clean, printed sample works with the Tesseract that `ocr-setup` installs. The one packaged by Ubuntu misread two words of its customer name. Accuracy on real Arabic documents is not established, and Arabic receipt lines have many misread letters.
-- **One file is one document.** Several receipts in one scan are not separated.
+- **One file is one document.** DocuLens tells the reviewer on which page another document seems to start, but it cannot divide the file, and fields are read from the whole file. The signals were only measured on [files composed for the benchmark](docs/BENCHMARK_REPORT.md#where-a-file-could-be-divided), which are easier than real scans. They miss many receipts. Several receipts on one page are not noticed.
 - **No editing locks.** If two people change the same field at the same time, the last save wins. Both changes are in the history.
 - **Search ignores case but not spelling.** It finds text as printed or corrected, not similar words.
 - **Windows is not supported.** The script needs a Unix shell. WSL may work and was never tried.
@@ -414,6 +425,7 @@ None of these has been done. The [feature verification](docs/FEATURE_VERIFICATIO
 - [ ] **Accuracy on insurance claims, purchase orders and Arabic business documents.**
 - [ ] **Linux in daily use, and Intel Macs.**
 - [ ] **Safari**, with the full browser tests.
+- [ ] **Split suggestions on real scans that hold several documents.**
 - [ ] **The MCP server with a chat assistant.** It was tested with the client of the official SDK only.
 - [ ] **An independent security audit**, before anyone relies on it for more than local use.
 
@@ -422,7 +434,7 @@ None of these has been done. The [feature verification](docs/FEATURE_VERIFICATIO
 1. A labelled set of real supplier invoices, with permission, to measure and improve what matters most.
 2. Checking uploads in a separate, restricted process.
 3. Learning a supplier's layout from corrections, still on the computer.
-4. Splitting a scan that holds several documents.
+4. Dividing a file in the application, after a person has confirmed the places. Today they are only suggested.
 5. Accounts and roles for a team, together with a security design for them.
 
 ## Screenshots

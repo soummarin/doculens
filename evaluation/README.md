@@ -82,6 +82,14 @@ backend/.venv/bin/pip install -r evaluation/requirements-classify.txt
 
 [classify.py](classify.py) compares the rules with a trained model and with both together. DocuLens itself does not use scikit-learn. The [report](../docs/BENCHMARK_REPORT.md#why-rules-and-not-a-model) has the figures and the decision. The test documents were scored for it once, on 1 January 2027, and had been seen before.
 
+## Finding where documents begin in one file
+
+```bash
+./doculens benchmark split
+```
+
+[split.py](split.py) joins development documents into composed files and counts how many of their beginnings are found. Composed files are easier than real scans. The [report](../docs/BENCHMARK_REPORT.md#where-a-file-could-be-divided) compares this with never splitting and with splitting at every page.
+
 ## Scoring
 
 [normalise.py](normalise.py) decides when two values are the same and [score.py](score.py) counts. Neither uses DocuLens's own parsers. A parser that misreads a number would otherwise misread the label in the same way and call it right. [tests](tests) check both.

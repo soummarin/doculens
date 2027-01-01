@@ -1,7 +1,7 @@
 """Where does a new document start in a scan that holds several?
 
-There is no public set of such scans with a clear licence. So files are composed here: development documents
-are read by DocuLens, and their pages are put one after the other. **These composed files are easier than real
+The benchmark has no real scans of this kind. So files are composed here: development documents are read by
+DocuLens, and their pages are put one after the other. **These composed files are easier than real
 scans.** Pages of different datasets differ in ways the pages of one scanner do not, and apart from the contracts
 every document in them has a single page.
 

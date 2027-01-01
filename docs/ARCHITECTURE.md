@@ -28,6 +28,7 @@ The browser never talks to the worker. The API and the worker share nothing but 
 | Read | `services/pdf_extraction`, `services/ocr` | Each page gives words with positions, from the PDF itself or from OCR after the page is prepared. |
 | Arrange | `services/layout.py` | Words become lines, segments and blocks. Arabic is put in reading order. This one model feeds everything after it. |
 | Classify | `services/classification` | Weighted cues choose a type. The cues are stored. |
+| Suggest | `services/splitting.py` | Notes the pages where another document seems to start, as a warning for the reviewer. Nothing is divided. |
 | Extract | `services/extraction` | One module per document type, built on shared finders for labels, tables, dates and amounts. |
 | Assist | `services/local_llm` | Optional. Fills gaps, only with values that exist in the document. |
 | Validate | `services/validation` | Required fields, formats, arithmetic and date order. The same rules run on corrections. |

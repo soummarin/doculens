@@ -117,5 +117,5 @@ What it caught in this phase, among others:
 1. A labelled set of real supplier invoices, with permission.
 2. Checking uploads in a separate, restricted process.
 3. Learning a supplier's layout from corrections, on the computer.
-4. Splitting a scan that holds several documents.
+4. Dividing a file that holds several documents. Version 1.1 only suggests the places.
 5. Accounts and roles, only together with a security design for them.

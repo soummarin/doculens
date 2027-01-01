@@ -56,7 +56,7 @@ def _title(source: str) -> str:
 def build() -> str:
     rules, photos, before = _load(RULES), _load(PHOTOS), _load(BEFORE)
     parts = [_opening(rules), _summary(before, rules, photos), _label_fault(photos, _load(OLD_LABELS)), _datasets(), _reading_the_tables(), _fields(before, rules, photos),
-             _by_type_and_language(rules, photos), _classification(rules, photos), _rules_or_model(), _ocr(before, rules, photos), _evidence(rules, photos),
+             _by_type_and_language(rules, photos), _classification(rules, photos), _rules_or_model(), _splitting(), _ocr(before, rules, photos), _evidence(rules, photos),
              _confidence(rules, photos), _robustness(), _performance(), _model(), _errors(), _limits(), _reproduce()]  # fmt: skip
     return "\n\n".join(part for part in parts if part) + "\n"
 
@@ -365,6 +365,84 @@ def _rules_or_model() -> str:
     ])  # fmt: skip
 
 
+def _splitting() -> str:
+    found = _load("split-dev")
+    if not found:
+        return ""
+    names = {
+        "never": "Never split",
+        "every_page": "Split at every page",
+        "signals": "**Signals of DocuLens**",
+        "signals_without_shape": "Signals, page shape hidden",
+    }
+    groups = {
+        "single": "One document, nothing to split",
+        "mixed": "2 to 5 documents, neighbours of different types",
+        "alike": "2 to 5 documents of one type",
+    }
+
+    def overall(half: dict) -> list[list]:
+        return [
+            [
+                names[method],
+                _range(row["precision"], row["precision_95"]),
+                _range(row["recall"], row["recall_95"]),
+                _f1(row["f1"]),
+                f"{row['perfect']} of {row['files']}",
+                _range(row["perfect_share"], row["perfect_95"]),
+            ]
+            for method, row in half["groups"]["all"].items()
+        ]
+
+    counted, written = found["only_counted"], found["written_with"]
+    by_group = [
+        [
+            groups[group],
+            *(
+                f"{counted['groups'][group][method]['perfect']} of {counted['groups'][group][method]['files']}"
+                for method in names
+            ),
+        ]
+        for group in groups
+    ]
+    types = ["contract", "invoice", "receipt", "purchase_order"]
+    misses = [
+        [
+            TYPES[kind],
+            *(
+                "{} of {}".format(*half["missed_by_type"][kind]) if kind in half["missed_by_type"] else "–"
+                for half in (counted, written)
+            ),
+        ]
+        for kind in types
+    ]
+    everything, real = counted["groups"]["all"]["signals"], counted["real_files"]
+    orders = counted["missed_by_type"]["purchase_order"]
+    others = everything["split_points"] - orders[1]
+    alike = counted["groups"]["alike"]
+    header = ["Method", "Precision", "Recall", "F1", "Files split perfectly", "Share"]
+    return "\n\n".join([
+        "## Where a file could be divided",
+        "DocuLens looks at each page after the first and asks: does a new document start here? Named signals add up, such as a title, another document number, “page 1”, another type, a second total or another page shape. Others speak against it, such as “page 2”, the same number, a schedule or a sentence that goes on. **It only tells the reviewer. Nothing is divided.** Repeat the figures with `./doculens benchmark split`.",
+        f"**These are composed files, and they are easier than real scans.** This benchmark has no real scans of this kind, so development documents were joined, with a fixed seed ({found['environment']['seed']}). Pages of different datasets differ in ways that pages from one scanner do not. Only the contracts have more than one page, and those of more than {found['environment']['longest_document']} pages were left out. No test document was used.",
+        f"The development documents were divided in two halves first, with layouts and companies kept together. The signals were written by looking at composed files from one half ({written['documents']} documents). The other half ({counted['documents']} documents) was counted once, after the code was final:",
+        _table(header, overall(counted), right_from=1),
+        f"{everything['files']} composed files with {everything['pages']} pages and {everything['split_points']} places to find. The rules for the type of a document, which the signals use, had been written with all development documents in view, so this half is not entirely new to DocuLens.",
+        "The half the signals were written with:",
+        _table(header, overall(written), right_from=1),
+        "**How much is the page shape?** In composed files it gives away a change of dataset. The last row hides it, as if one scanner had made every page.",
+        "### Files split perfectly, by kind",
+        "The half that was only counted:",
+        _table(["Composed file", *(names[method].replace("*", "") for method in names)], by_group, right_from=1),
+        f"**For a stack of similar single pages, splitting at every page is better**: {alike['every_page']['perfect']} of {alike['every_page']['files']} files against {alike['signals']['perfect']}. Somebody who scans only receipts needs no signals. Splitting at every page fails on contracts.",
+        "### Starts that were missed",
+        _table(["Document that begins", "Half only counted", "Half written with"], misses, right_from=1),
+        f"Receipts are missed most often: a photographed till slip rarely has a title, and its total cannot always be read. The purchase orders share one layout, which prints “Page 1”, so they raise the figures of this half. Without them, recall is {_percent((everything['right'] - orders[1] + orders[0]) / others)}.",
+        "### Real files of several pages",
+        f"The contracts as they were published, long ones included. Each holds one document, so every suggestion is false. In the half that was only counted, {real['without_false_suggestion']} of {real['documents']} contracts ({_range(real['without_false_suggestion'] / real['documents'], real['without_false_suggestion_95'])}) had none, and {real['false_suggestions']} false ones stood on {real['pages']} pages. In the other half it was {written['real_files']['without_false_suggestion']} of {written['real_files']['documents']}. The signals take about {counted['ms_per_page']:.0f} ms for a page.",
+    ])  # fmt: skip
+
+
 def _ocr(before, rules, photos) -> str:
     rows = []
     for key, item in rules["ocr_by_source_and_language"].items():
@@ -590,6 +668,7 @@ def _reproduce() -> str:
 ./doculens benchmark robustness
 ./doculens benchmark performance
 ./doculens benchmark classify --split test   # needs evaluation/requirements-classify.txt
+./doculens benchmark split
 ```
 
 `fetch` downloads about 320 MB and compares every file with its recorded checksum. The runs write JSON, CSV and every single prediction to `evaluation/runs`. To measure your own documents, see [evaluation/README.md](../evaluation/README.md#your-own-documents)."""

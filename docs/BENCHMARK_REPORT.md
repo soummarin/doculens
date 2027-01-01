@@ -373,6 +373,61 @@ It was not adopted all the same, and this is a departure from that condition. Th
 
 **What speaks against this decision:** with Tesseract the rules leave many photographed receipts as “other”, and the hybrid would file most of them correctly. Better reading closes much of that gap without a model: see the photo reader under [Recognising the type of document](#recognising-the-type-of-document). To adopt the hybrid, the model would need examples of “other” documents that may be used for it. The XFUND forms may not be used commercially.
 
+## Where a file could be divided
+
+DocuLens looks at each page after the first and asks: does a new document start here? Named signals add up, such as a title, another document number, “page 1”, another type, a second total or another page shape. Others speak against it, such as “page 2”, the same number, a schedule or a sentence that goes on. **It only tells the reviewer. Nothing is divided.** Repeat the figures with `./doculens benchmark split`.
+
+**These are composed files, and they are easier than real scans.** This benchmark has no real scans of this kind, so development documents were joined, with a fixed seed (20270101). Pages of different datasets differ in ways that pages from one scanner do not. Only the contracts have more than one page, and those of more than 12 pages were left out. No test document was used.
+
+The development documents were divided in two halves first, with layouts and companies kept together. The signals were written by looking at composed files from one half (84 documents). The other half (93 documents) was counted once, after the code was final:
+
+| Method | Precision | Recall | F1 | Files split perfectly | Share |
+|---|---:|---:|---:|---:|---:|
+| Never split | – | 0.0% (0 to 2) | 0.000 | 40 of 120 | 33.3% (26 to 42) |
+| Split at every page | 32.6% (29 to 36) | 100.0% (98 to 100) | 0.491 | 72 of 120 | 60.0% (51 to 68) |
+| **Signals of DocuLens** | 97.4% (94 to 99) | 84.8% (79 to 89) | 0.906 | 92 of 120 | 76.7% (68 to 83) |
+| Signals, page shape hidden | 97.2% (94 to 99) | 77.6% (72 to 83) | 0.863 | 86 of 120 | 71.7% (63 to 79) |
+
+120 composed files with 805 pages and 223 places to find. The rules for the type of a document, which the signals use, had been written with all development documents in view, so this half is not entirely new to DocuLens.
+
+The half the signals were written with:
+
+| Method | Precision | Recall | F1 | Files split perfectly | Share |
+|---|---:|---:|---:|---:|---:|
+| Never split | – | 0.0% (0 to 2) | 0.000 | 40 of 120 | 33.3% (26 to 42) |
+| Split at every page | 28.0% (25 to 31) | 100.0% (98 to 100) | 0.438 | 59 of 120 | 49.2% (40 to 58) |
+| **Signals of DocuLens** | 98.9% (96 to 100) | 80.6% (75 to 85) | 0.888 | 88 of 120 | 73.3% (65 to 80) |
+| Signals, page shape hidden | 98.7% (95 to 100) | 69.0% (63 to 75) | 0.812 | 75 of 120 | 62.5% (54 to 71) |
+
+**How much is the page shape?** In composed files it gives away a change of dataset. The last row hides it, as if one scanner had made every page.
+
+### Files split perfectly, by kind
+
+The half that was only counted:
+
+| Composed file | Never split | Split at every page | Signals of DocuLens | Signals, page shape hidden |
+|---|---:|---:|---:|---:|
+| One document, nothing to split | 40 of 40 | 30 of 40 | 40 of 40 | 40 of 40 |
+| 2 to 5 documents, neighbours of different types | 0 of 40 | 11 of 40 | 28 of 40 | 23 of 40 |
+| 2 to 5 documents of one type | 0 of 40 | 31 of 40 | 24 of 40 | 23 of 40 |
+
+**For a stack of similar single pages, splitting at every page is better**: 31 of 40 files against 24. Somebody who scans only receipts needs no signals. Splitting at every page fails on contracts.
+
+### Starts that were missed
+
+| Document that begins | Half only counted | Half written with |
+|---|---:|---:|
+| Contract | 1 of 50 | 9 of 79 |
+| Invoice | 10 of 69 | 5 of 69 |
+| Receipt | 23 of 57 | 28 of 68 |
+| Purchase order | 0 of 47 | – |
+
+Receipts are missed most often: a photographed till slip rarely has a title, and its total cannot always be read. The purchase orders share one layout, which prints “Page 1”, so they raise the figures of this half. Without them, recall is 80.7%.
+
+### Real files of several pages
+
+The contracts as they were published, long ones included. Each holds one document, so every suggestion is false. In the half that was only counted, 16 of 19 contracts (84.2% (62 to 94)) had none, and 3 false ones stood on 275 pages. In the other half it was 20 of 21. The signals take about 3 ms for a page.
+
 ## Text recognition (OCR)
 
 | Documents | Version | Lines | CER | CER, letters folded | WER | Words found | Lines not found |
@@ -601,6 +656,7 @@ A part of them are mistakes in the published labels. They were left as they are,
 ./doculens benchmark robustness
 ./doculens benchmark performance
 ./doculens benchmark classify --split test   # needs evaluation/requirements-classify.txt
+./doculens benchmark split
 ```
 
 `fetch` downloads about 320 MB and compares every file with its recorded checksum. The runs write JSON, CSV and every single prediction to `evaluation/runs`. To measure your own documents, see [evaluation/README.md](../evaluation/README.md#your-own-documents).
