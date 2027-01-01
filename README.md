@@ -163,6 +163,16 @@ What this covers, and what it does not:
 | Insurance claims | None. Only a fictional sample and tests | **Accuracy on any real claim** |
 | Arabic | Egyptian receipts, 15 of them labelled as Arabic, and 198 single lines | **Arabic invoices, contracts, orders and claims** |
 
+**Why rules and not a model?** A small trained model, and a hybrid of rules and model, were compared with the rules for choosing the type of a document. Receipts came from a country the model had not seen.
+
+| Test documents, seen before | Rules | Hybrid |
+| --- | ---: | ---: |
+| Right, receipts learned from CORD and asked from CORU | 227 of 264 | 257 of 264 |
+| Right, receipts learned from CORU and asked from CORD | 195 of 264 | 261 of 264 |
+| Forms of none of the five types, rightly left as “other” | 31 of 35 | 0 of 35 |
+
+The hybrid files more receipts correctly, but it calls visa and grant applications receipts too. “Other” is what sends an unfamiliar document to a person, so the rules stay. [Figures, mistakes and what speaks against this](docs/BENCHMARK_REPORT.md#why-rules-and-not-a-model).
+
 The [benchmark report](docs/BENCHMARK_REPORT.md) has every field, the 95% ranges, OCR error rates, evidence checks and examples of mistakes. [evaluation/README.md](evaluation/README.md) explains the method and how to measure your own documents.
 
 ## Architecture

@@ -72,6 +72,16 @@ Ollama must be running and must already have the model. `--split dev` shows how 
 
 `code` in the result files is a fingerprint of the code that reads documents. The published figures of both readers and the robustness figures were measured with `cc1b9195bab1`. That version corrects a fault in the label rules, described in the [report](../docs/BENCHMARK_REPORT.md#a-fault-this-benchmark-found). It changed 2 of 2,323 compared values with Tesseract and 72 of 2,346 with the photo reader. Figures from earlier versions are kept for comparison: `test-before`, `test-tesseract-first` and `test-photos-old-labels`. The comparison with a local model and the time and memory figures were not repeated. They come from `3b168130c966` and `3ce948f25eee`.
 
+## Comparing ways to choose the type
+
+```bash
+backend/.venv/bin/pip install -r evaluation/requirements-classify.txt
+./doculens benchmark classify                # development documents, in five parts
+./doculens benchmark classify --split test   # trained on development documents
+```
+
+[classify.py](classify.py) compares the rules with a trained model and with both together. DocuLens itself does not use scikit-learn. The [report](../docs/BENCHMARK_REPORT.md#why-rules-and-not-a-model) has the figures and the decision. The test documents were scored for it once, on 1 January 2027, and had been seen before.
+
 ## Scoring
 
 [normalise.py](normalise.py) decides when two values are the same and [score.py](score.py) counts. Neither uses DocuLens's own parsers. A parser that misreads a number would otherwise misread the label in the same way and call it right. [tests](tests) check both.

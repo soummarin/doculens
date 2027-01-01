@@ -1,0 +1,1851 @@
+{
+ "environment": {
+  "date": "2027-01-01",
+  "computer": "Apple M2, 8 cores, 8 GB",
+  "system": "Darwin 14.7 arm64",
+  "python": "3.11.14",
+  "tesseract": "5.5.6",
+  "ocr": "tesseract",
+  "code": "cc1b9195bab1",
+  "split": "dev",
+  "scikit-learn": "1.9.1",
+  "seed": 20270101
+ },
+ "scenarios": {
+  "same_sources": {
+   "title": "Receipts of both sets in training",
+   "rules": {
+    "documents": 167,
+    "accuracy": 0.8443,
+    "accuracy_95": [
+     0.7817,
+     0.8915
+    ],
+    "macro_f1": 0.9318,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 0.9792,
+      "recall": 1.0,
+      "f1": 0.9895,
+      "precision_95": [
+       0.891,
+       0.9963
+      ],
+      "recall_95": [
+       0.9244,
+       1.0
+      ]
+     },
+     "receipt": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 0.675,
+      "f1": 0.806,
+      "precision_95": [
+       0.9336,
+       1.0
+      ],
+      "recall_95": [
+       0.5664,
+       0.7676
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 47
+     },
+     "receipt": {
+      "other": 25,
+      "receipt": 54,
+      "invoice": 1
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 1,
+    "left_to_a_person": 25,
+    "right_by_source": {
+     "cord": [
+      22,
+      40
+     ],
+     "coru": [
+      32,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      7,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 1.711
+   },
+   "model": {
+    "documents": 167,
+    "accuracy": 0.982,
+    "accuracy_95": [
+     0.9485,
+     0.9939
+    ],
+    "macro_f1": 0.9829,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 1.0,
+      "recall": 0.9362,
+      "f1": 0.967,
+      "precision_95": [
+       0.9197,
+       1.0
+      ],
+      "recall_95": [
+       0.8284,
+       0.9781
+      ]
+     },
+     "receipt": {
+      "documents": 80,
+      "precision": 0.9639,
+      "recall": 1.0,
+      "f1": 0.9816,
+      "precision_95": [
+       0.899,
+       0.9876
+      ],
+      "recall_95": [
+       0.9542,
+       1.0
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 44,
+      "receipt": 3
+     },
+     "receipt": {
+      "receipt": 80
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 3,
+    "left_to_a_person": 0,
+    "right_by_source": {
+     "cord": [
+      40,
+      40
+     ],
+     "coru": [
+      40,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      4,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 0.394
+   },
+   "hybrid": {
+    "documents": 167,
+    "accuracy": 0.994,
+    "accuracy_95": [
+     0.9669,
+     0.9989
+    ],
+    "macro_f1": 0.9944,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 0.9792,
+      "recall": 1.0,
+      "f1": 0.9895,
+      "precision_95": [
+       0.891,
+       0.9963
+      ],
+      "recall_95": [
+       0.9244,
+       1.0
+      ]
+     },
+     "receipt": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 0.9875,
+      "f1": 0.9937,
+      "precision_95": [
+       0.9536,
+       1.0
+      ],
+      "recall_95": [
+       0.9325,
+       0.9978
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 47
+     },
+     "receipt": {
+      "receipt": 79,
+      "invoice": 1
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 1,
+    "left_to_a_person": 0,
+    "right_by_source": {
+     "cord": [
+      40,
+      40
+     ],
+     "coru": [
+      39,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      7,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 1.774
+   },
+   "against_rules": {
+    "model": {
+     "gained": 26,
+     "lost": 3,
+     "p": 2e-05
+    },
+    "hybrid": {
+     "gained": 25,
+     "lost": 0,
+     "p": 0.0
+    }
+   }
+  },
+  "cord_to_coru": {
+   "title": "Learn receipts from CORD, be asked about CORU",
+   "rules": {
+    "documents": 127,
+    "accuracy": 0.937,
+    "accuracy_95": [
+     0.8806,
+     0.9677
+    ],
+    "macro_f1": 0.9595,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 0.9792,
+      "recall": 1.0,
+      "f1": 0.9895,
+      "precision_95": [
+       0.891,
+       0.9963
+      ],
+      "recall_95": [
+       0.9244,
+       1.0
+      ]
+     },
+     "receipt": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "precision_95": [
+       0.8928,
+       1.0
+      ],
+      "recall_95": [
+       0.6524,
+       0.895
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 47
+     },
+     "receipt": {
+      "receipt": 32,
+      "other": 7,
+      "invoice": 1
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 1,
+    "left_to_a_person": 7,
+    "right_by_source": {
+     "coru": [
+      32,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      7,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 2.054
+   },
+   "model": {
+    "documents": 127,
+    "accuracy": 0.937,
+    "accuracy_95": [
+     0.8806,
+     0.9677
+    ],
+    "macro_f1": 0.9381,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 0.898,
+      "recall": 0.9362,
+      "f1": 0.9167,
+      "precision_95": [
+       0.7824,
+       0.9556
+      ],
+      "recall_95": [
+       0.8284,
+       0.9781
+      ]
+     },
+     "receipt": {
+      "documents": 40,
+      "precision": 0.9211,
+      "recall": 0.875,
+      "f1": 0.8975,
+      "precision_95": [
+       0.792,
+       0.9728
+      ],
+      "recall_95": [
+       0.7389,
+       0.9454
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 44,
+      "receipt": 3
+     },
+     "receipt": {
+      "receipt": 35,
+      "invoice": 5
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 8,
+    "left_to_a_person": 0,
+    "right_by_source": {
+     "coru": [
+      35,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      4,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 0.381
+   },
+   "hybrid": {
+    "documents": 127,
+    "accuracy": 0.9685,
+    "accuracy_95": [
+     0.9218,
+     0.9877
+    ],
+    "macro_f1": 0.9689,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 0.9216,
+      "recall": 1.0,
+      "f1": 0.9592,
+      "precision_95": [
+       0.815,
+       0.9691
+      ],
+      "recall_95": [
+       0.9244,
+       1.0
+      ]
+     },
+     "receipt": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9474,
+      "precision_95": [
+       0.9036,
+       1.0
+      ],
+      "recall_95": [
+       0.7695,
+       0.9604
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 47
+     },
+     "receipt": {
+      "receipt": 36,
+      "invoice": 4
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 4,
+    "left_to_a_person": 0,
+    "right_by_source": {
+     "coru": [
+      36,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      7,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 2.058
+   },
+   "against_rules": {
+    "model": {
+     "gained": 6,
+     "lost": 6,
+     "p": 1.0
+    },
+    "hybrid": {
+     "gained": 6,
+     "lost": 2,
+     "p": 0.28906
+    }
+   },
+   "certainty_on_unseen_receipts": [
+    0.45,
+    0.49,
+    0.55
+   ]
+  },
+  "coru_to_cord": {
+   "title": "Learn receipts from CORU, be asked about CORD",
+   "rules": {
+    "documents": 127,
+    "accuracy": 0.8583,
+    "accuracy_95": [
+     0.7871,
+     0.9084
+    ],
+    "macro_f1": 0.9032,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9244,
+       1.0
+      ],
+      "recall_95": [
+       0.9244,
+       1.0
+      ]
+     },
+     "receipt": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 0.55,
+      "f1": 0.7097,
+      "precision_95": [
+       0.8513,
+       1.0
+      ],
+      "recall_95": [
+       0.3983,
+       0.6929
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 47
+     },
+     "receipt": {
+      "other": 18,
+      "receipt": 22
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 0,
+    "left_to_a_person": 18,
+    "right_by_source": {
+     "cord": [
+      22,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      7,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 1.698
+   },
+   "model": {
+    "documents": 127,
+    "accuracy": 0.9606,
+    "accuracy_95": [
+     0.9111,
+     0.9831
+    ],
+    "macro_f1": 0.9615,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 0.9565,
+      "recall": 0.9362,
+      "f1": 0.9462,
+      "precision_95": [
+       0.8547,
+       0.988
+      ],
+      "recall_95": [
+       0.8284,
+       0.9781
+      ]
+     },
+     "receipt": {
+      "documents": 40,
+      "precision": 0.9268,
+      "recall": 0.95,
+      "f1": 0.9383,
+      "precision_95": [
+       0.8057,
+       0.9748
+      ],
+      "recall_95": [
+       0.835,
+       0.9862
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 44,
+      "receipt": 3
+     },
+     "receipt": {
+      "receipt": 38,
+      "invoice": 2
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 5,
+    "left_to_a_person": 0,
+    "right_by_source": {
+     "cord": [
+      38,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      4,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 0.7
+   },
+   "hybrid": {
+    "documents": 127,
+    "accuracy": 0.9843,
+    "accuracy_95": [
+     0.9444,
+     0.9957
+    ],
+    "macro_f1": 0.9845,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 47,
+      "precision": 0.9592,
+      "recall": 1.0,
+      "f1": 0.9792,
+      "precision_95": [
+       0.8629,
+       0.9887
+      ],
+      "recall_95": [
+       0.9244,
+       1.0
+      ]
+     },
+     "receipt": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9744,
+      "precision_95": [
+       0.9082,
+       1.0
+      ],
+      "recall_95": [
+       0.835,
+       0.9862
+      ]
+     },
+     "contract": {
+      "documents": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9124,
+       1.0
+      ],
+      "recall_95": [
+       0.9124,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 47
+     },
+     "receipt": {
+      "receipt": 38,
+      "invoice": 2
+     },
+     "contract": {
+      "contract": 40
+     }
+    },
+    "wrong_type": 2,
+    "left_to_a_person": 0,
+    "right_by_source": {
+     "cord": [
+      38,
+      40
+     ],
+     "cuad": [
+      40,
+      40
+     ],
+     "digital": [
+      7,
+      7
+     ],
+     "fatura": [
+      40,
+      40
+     ]
+    },
+    "median_ms": 1.711
+   },
+   "against_rules": {
+    "model": {
+     "gained": 16,
+     "lost": 3,
+     "p": 0.00443
+    },
+    "hybrid": {
+     "gained": 16,
+     "lost": 0,
+     "p": 3e-05
+    }
+   },
+   "certainty_on_unseen_receipts": [
+    0.47,
+    0.52,
+    0.58
+   ]
+  }
+ },
+ "mistakes": {
+  "same_sources": {
+   "rules": [
+    {
+     "id": "cord-dev-010",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-019",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-035",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-020",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-022",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-023",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-025",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-027",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-029",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-039",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-012",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-026",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-037",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-038",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-029",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-004",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-007",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-016",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-036",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-018",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-021",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-034",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-005",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-019",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-026",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-033",
+     "true": "receipt",
+     "said": "other"
+    }
+   ],
+   "model": [
+    {
+     "id": "digital-avoir_fr_type381_basic",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "digital-facture_dom_basicwl",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "digital-facture_fr_basicwl",
+     "true": "invoice",
+     "said": "receipt"
+    }
+   ],
+   "hybrid": [
+    {
+     "id": "coru-021",
+     "true": "receipt",
+     "said": "invoice"
+    }
+   ]
+  },
+  "cord_to_coru": {
+   "rules": [
+    {
+     "id": "coru-039",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-029",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-018",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-021",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-034",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-019",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-026",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-033",
+     "true": "receipt",
+     "said": "other"
+    }
+   ],
+   "model": [
+    {
+     "id": "coru-035",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-018",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-021",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-022",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-031",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "digital-avoir_fr_type381_basic",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "digital-facture_dom_basicwl",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "digital-facture_fr_basicwl",
+     "true": "invoice",
+     "said": "receipt"
+    }
+   ],
+   "hybrid": [
+    {
+     "id": "coru-035",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-018",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-021",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-031",
+     "true": "receipt",
+     "said": "invoice"
+    }
+   ]
+  },
+  "coru_to_cord": {
+   "rules": [
+    {
+     "id": "cord-dev-010",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-019",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-035",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-020",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-022",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-023",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-025",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-027",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-029",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-012",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-026",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-037",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-038",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-004",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-007",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-016",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-036",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-dev-005",
+     "true": "receipt",
+     "said": "other"
+    }
+   ],
+   "model": [
+    {
+     "id": "cord-dev-027",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "cord-dev-029",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "digital-avoir_fr_type381_basic",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "digital-facture_dom_basicwl",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "digital-facture_fr_basicwl",
+     "true": "invoice",
+     "said": "receipt"
+    }
+   ],
+   "hybrid": [
+    {
+     "id": "cord-dev-027",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "cord-dev-029",
+     "true": "receipt",
+     "said": "invoice"
+    }
+   ]
+  }
+ },
+ "clearly_better": {
+  "model": false,
+  "hybrid": false
+ },
+ "strongest_words": {
+  "contract": [
+   {
+    "word": "agreement",
+    "weight": 0.58,
+    "sources": {
+     "cuad": 1.0,
+     "digital": 0.14
+    }
+   },
+   {
+    "word": "shall",
+    "weight": 0.57,
+    "sources": {
+     "cuad": 1.0
+    }
+   },
+   {
+    "word": "the",
+    "weight": 0.53,
+    "sources": {
+     "coru": 0.33,
+     "cuad": 1.0,
+     "digital": 0.43,
+     "fatura": 0.2
+    }
+   },
+   {
+    "word": "any",
+    "weight": 0.52,
+    "sources": {
+     "cuad": 1.0,
+     "fatura": 0.03
+    }
+   },
+   {
+    "word": "by",
+    "weight": 0.52,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.07,
+     "cuad": 1.0,
+     "digital": 0.29,
+     "fatura": 0.07
+    }
+   },
+   {
+    "word": "its",
+    "weight": 0.48,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 1.0
+    }
+   },
+   {
+    "word": "or",
+    "weight": 0.45,
+    "sources": {
+     "cord": 0.07,
+     "coru": 0.15,
+     "cuad": 0.97,
+     "digital": 0.29
+    }
+   },
+   {
+    "word": "this",
+    "weight": 0.43,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 1.0,
+     "digital": 0.14,
+     "fatura": 0.2
+    }
+   },
+   {
+    "word": "such",
+    "weight": 0.41,
+    "sources": {
+     "cuad": 0.95
+    }
+   },
+   {
+    "word": "be",
+    "weight": 0.4,
+    "sources": {
+     "cord": 0.05,
+     "coru": 0.07,
+     "cuad": 1.0,
+     "digital": 0.14,
+     "fatura": 0.28
+    }
+   },
+   {
+    "word": "party",
+    "weight": 0.4,
+    "sources": {
+     "cuad": 0.93
+    }
+   },
+   {
+    "word": "that",
+    "weight": 0.39,
+    "sources": {
+     "cord": 0.03,
+     "cuad": 1.0,
+     "digital": 0.14
+    }
+   },
+   {
+    "word": "which",
+    "weight": 0.39,
+    "sources": {
+     "cuad": 1.0,
+     "digital": 0.14
+    }
+   },
+   {
+    "word": "parties",
+    "weight": 0.38,
+    "sources": {
+     "cuad": 0.97
+    }
+   },
+   {
+    "word": "with",
+    "weight": 0.38,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.12,
+     "cuad": 0.97,
+     "digital": 0.14,
+     "fatura": 0.03
+    }
+   }
+  ],
+  "invoice": [
+   {
+    "word": "invoice",
+    "weight": 1.25,
+    "sources": {
+     "coru": 0.07,
+     "cuad": 0.4,
+     "digital": 0.57,
+     "fatura": 1.0
+    }
+   },
+   {
+    "word": "us",
+    "weight": 1.06,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.1,
+     "cuad": 0.35,
+     "digital": 0.29,
+     "fatura": 1.0
+    }
+   },
+   {
+    "word": "example",
+    "weight": 0.88,
+    "sources": {
+     "cuad": 0.28,
+     "digital": 0.14,
+     "fatura": 0.9
+    }
+   },
+   {
+    "word": "email",
+    "weight": 0.76,
+    "sources": {
+     "coru": 0.12,
+     "cuad": 0.35,
+     "fatura": 0.9
+    }
+   },
+   {
+    "word": "tel",
+    "weight": 0.69,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.07,
+     "fatura": 0.85
+    }
+   },
+   {
+    "word": "com",
+    "weight": 0.67,
+    "sources": {
+     "coru": 0.23,
+     "cuad": 0.28,
+     "digital": 0.43,
+     "fatura": 0.72
+    }
+   },
+   {
+    "word": "site",
+    "weight": 0.61,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.25,
+     "fatura": 0.82
+    }
+   },
+   {
+    "word": "bank",
+    "weight": 0.55,
+    "sources": {
+     "cuad": 0.33,
+     "digital": 0.29,
+     "fatura": 0.28
+    }
+   },
+   {
+    "word": "eur",
+    "weight": 0.54,
+    "sources": {
+     "cuad": 0.03,
+     "fatura": 0.3
+    }
+   },
+   {
+    "word": "address",
+    "weight": 0.52,
+    "sources": {
+     "coru": 0.1,
+     "cuad": 0.8,
+     "digital": 0.29,
+     "fatura": 0.8
+    }
+   },
+   {
+    "word": "http",
+    "weight": 0.51,
+    "sources": {
+     "cuad": 0.05,
+     "digital": 0.71,
+     "fatura": 0.45
+    }
+   },
+   {
+    "word": "bill",
+    "weight": 0.5,
+    "sources": {
+     "cuad": 0.1,
+     "digital": 0.29,
+     "fatura": 0.47
+    }
+   },
+   {
+    "word": "suite",
+    "weight": 0.5,
+    "sources": {
+     "cuad": 0.35,
+     "digital": 0.14,
+     "fatura": 0.53
+    }
+   },
+   {
+    "word": "due",
+    "weight": 0.5,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.42,
+     "cuad": 0.75,
+     "digital": 0.43,
+     "fatura": 0.7
+    }
+   },
+   {
+    "word": "org",
+    "weight": 0.49,
+    "sources": {
+     "fatura": 0.4
+    }
+   }
+  ],
+  "purchase_order": [
+   {
+    "word": "id",
+    "weight": 1.67,
+    "sources": {
+     "coru": 0.17,
+     "cuad": 0.07,
+     "digital": 0.14,
+     "fatura": 0.3,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "product",
+    "weight": 1.43,
+    "sources": {
+     "coru": 0.3,
+     "cuad": 0.65,
+     "digital": 0.14,
+     "fatura": 0.03,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "order",
+    "weight": 1.34,
+    "sources": {
+     "coru": 0.35,
+     "cuad": 0.65,
+     "digital": 0.14,
+     "fatura": 0.1,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "orders",
+    "weight": 1.1,
+    "sources": {
+     "cuad": 0.42,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "purchase",
+    "weight": 0.96,
+    "sources": {
+     "coru": 0.07,
+     "cuad": 0.6,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "products",
+    "weight": 0.96,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.6,
+     "digital": 0.29,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "page",
+    "weight": 0.94,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.5,
+     "digital": 0.86,
+     "fatura": 0.03,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "customer",
+    "weight": 0.91,
+    "sources": {
+     "coru": 0.25,
+     "cuad": 0.4,
+     "digital": 0.29,
+     "fatura": 0.05,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "unit",
+    "weight": 0.86,
+    "sources": {
+     "coru": 0.07,
+     "cuad": 0.3,
+     "digital": 0.71,
+     "fatura": 0.3,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "quantity",
+    "weight": 0.83,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.35,
+     "digital": 0.43,
+     "fatura": 0.45,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "name",
+    "weight": 0.68,
+    "sources": {
+     "coru": 0.15,
+     "cuad": 0.9,
+     "fatura": 0.3,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "pavlova",
+    "weight": 0.55,
+    "sources": {
+     "northwind": 0.3
+    }
+   },
+   {
+    "word": "gorgonzola",
+    "weight": 0.54,
+    "sources": {
+     "northwind": 0.3
+    }
+   },
+   {
+    "word": "telino",
+    "weight": 0.54,
+    "sources": {
+     "northwind": 0.3
+    }
+   },
+   {
+    "word": "price",
+    "weight": 0.5,
+    "sources": {
+     "coru": 0.57,
+     "cuad": 0.6,
+     "digital": 0.43,
+     "fatura": 0.78,
+     "northwind": 1.0
+    }
+   }
+  ],
+  "receipt": [
+   {
+    "word": "cash",
+    "weight": 0.73,
+    "sources": {
+     "cord": 0.45,
+     "coru": 0.5,
+     "cuad": 0.33,
+     "fatura": 0.07
+    }
+   },
+   {
+    "word": "egp",
+    "weight": 0.72,
+    "sources": {
+     "coru": 0.47
+    }
+   },
+   {
+    "word": "le",
+    "weight": 0.68,
+    "sources": {
+     "cord": 0.2,
+     "coru": 0.5,
+     "cuad": 0.03,
+     "digital": 0.29
+    }
+   },
+   {
+    "word": "ee",
+    "weight": 0.61,
+    "sources": {
+     "cord": 0.33,
+     "coru": 0.28,
+     "cuad": 0.03,
+     "fatura": 0.05
+    }
+   },
+   {
+    "word": "total",
+    "weight": 0.46,
+    "sources": {
+     "cord": 0.65,
+     "coru": 0.9,
+     "cuad": 0.42,
+     "digital": 1.0,
+     "fatura": 0.9
+    }
+   },
+   {
+    "word": "change",
+    "weight": 0.44,
+    "sources": {
+     "cord": 0.33,
+     "coru": 0.4,
+     "cuad": 0.68
+    }
+   },
+   {
+    "word": "subtotal",
+    "weight": 0.4,
+    "sources": {
+     "cord": 0.23,
+     "coru": 0.45,
+     "digital": 0.29
+    }
+   },
+   {
+    "word": "ae",
+    "weight": 0.4,
+    "sources": {
+     "cord": 0.23,
+     "coru": 0.28,
+     "cuad": 0.03
+    }
+   },
+   {
+    "word": "tea",
+    "weight": 0.36,
+    "sources": {
+     "cord": 0.2,
+     "coru": 0.03
+    }
+   },
+   {
+    "word": "bread",
+    "weight": 0.35,
+    "sources": {
+     "cord": 0.12,
+     "coru": 0.1
+    }
+   },
+   {
+    "word": "breadfast",
+    "weight": 0.33,
+    "sources": {
+     "coru": 0.25
+    }
+   },
+   {
+    "word": "pm",
+    "weight": 0.31,
+    "sources": {
+     "coru": 0.35,
+     "cuad": 0.05,
+     "fatura": 0.03
+    }
+   },
+   {
+    "word": "lc",
+    "weight": 0.29,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.12
+    }
+   },
+   {
+    "word": "card",
+    "weight": 0.28,
+    "sources": {
+     "cord": 0.05,
+     "coru": 0.35,
+     "cuad": 0.15,
+     "digital": 0.14
+    }
+   },
+   {
+    "word": "te",
+    "weight": 0.28,
+    "sources": {
+     "cord": 0.23,
+     "coru": 0.07
+    }
+   }
+  ]
+ },
+ "forms_of_no_known_type": {
+  "rules": {
+   "other": 15
+  },
+  "model": {
+   "receipt": 15
+  },
+  "hybrid": {
+   "receipt": 15
+  },
+  "certainty": [
+   0.54,
+   0.56,
+   0.6
+  ]
+ }
+}

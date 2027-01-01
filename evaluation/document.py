@@ -56,7 +56,7 @@ def _title(source: str) -> str:
 def build() -> str:
     rules, photos, before = _load(RULES), _load(PHOTOS), _load(BEFORE)
     parts = [_opening(rules), _summary(before, rules, photos), _label_fault(photos, _load(OLD_LABELS)), _datasets(), _reading_the_tables(), _fields(before, rules, photos),
-             _by_type_and_language(rules, photos), _classification(rules, photos), _ocr(before, rules, photos), _evidence(rules, photos),
+             _by_type_and_language(rules, photos), _classification(rules, photos), _rules_or_model(), _ocr(before, rules, photos), _evidence(rules, photos),
              _confidence(rules, photos), _robustness(), _performance(), _model(), _errors(), _limits(), _reproduce()]  # fmt: skip
     return "\n\n".join(part for part in parts if part) + "\n"
 
@@ -236,6 +236,133 @@ def _classification(rules, photos) -> str:
         "Most groups hold one type of document, so precision there is high by construction. What these tables show is how often a type is *missed*. Insurance claims are not covered: no public set with a clear licence was found."
     )
     return "\n\n".join(parts)
+
+
+METHODS = {"rules": "Rules", "model": "Model", "hybrid": "Hybrid"}
+
+
+def _rules_or_model() -> str:
+    test, dev = _load("classify-test"), _load("classify-dev")
+    if not test or not dev:
+        return ""
+    crossed = ("cord_to_coru", "coru_to_cord")
+
+    def overview(found: dict) -> list[list]:
+        return [
+            [
+                item["title"],
+                METHODS[method],
+                f"{sum(right for right, _ in item[method]['right_by_source'].values())} of {item[method]['documents']}",
+                _range(item[method]["accuracy"], item[method]["accuracy_95"]),
+                _f1(item[method]["macro_f1"]),
+                item[method]["wrong_type"],
+                item[method]["left_to_a_person"],
+                f"{item[method]['median_ms']:.1f} ms",
+            ]
+            for item in found["scenarios"].values()
+            for method in METHODS
+        ]
+
+    def by_type(name: str) -> list[list]:
+        return [
+            [
+                TYPES[kind],
+                METHODS[method],
+                row["documents"],
+                _range(row["precision"], row["precision_95"]),
+                _range(row["recall"], row["recall_95"]),
+                _f1(row["f1"]),
+            ]
+            for kind in ("invoice", "receipt", "contract")
+            for method in METHODS
+            for row in [test["scenarios"][name][method]["per_class"][kind]]
+        ]
+
+    said = ["invoice", "receipt", "contract", "purchase_order", "insurance_claim", "other", "not read"]
+
+    def matrix(name: str) -> str:
+        item = test["scenarios"][name]
+        columns = [kind for kind in said if any(kind in row for m in METHODS for row in item[m]["confusion"].values())]
+        rows = [
+            [METHODS[method], f"**{TYPES[kind]}**", *(row.get(column, 0) for column in columns)]
+            for method in METHODS
+            for kind, row in item[method]["confusion"].items()
+        ]
+        return _table(["Method", "True type", *(TYPES[column] for column in columns)], rows, right_from=2)
+
+    words = []
+    for kind, found in test["strongest_words"].items():
+        named = [f"*{item['word']}*" if len(item["sources"]) == 1 else item["word"] for item in found]
+        words.append([TYPES[kind], ", ".join(named)])
+    mistakes = []
+    for method in METHODS:
+        listed = {}
+        for name in crossed:
+            for item in dev["mistakes"][name][method]:
+                listed.setdefault(item["id"], item)
+        mistakes += [
+            [METHODS[method], item["id"], TYPES[item["true"]], TYPES[item["said"]]]
+            for item in list(listed.values())[:5]
+        ]
+    forms = [
+        [
+            METHODS[method],
+            *(
+                f"{found['forms_of_no_known_type'][method].get('other', 0)} of {sum(found['forms_of_no_known_type'][method].values())}"
+                for found in (dev, test)
+            ),
+            ", ".join(
+                f"{count} {TYPES[kind].lower()}"
+                for kind, count in test["forms_of_no_known_type"][method].items()
+                if kind != "other"
+            )
+            or "–",
+        ]
+        for method in METHODS
+    ]
+    same, orders = test["scenarios"]["same_sources"], dev["strongest_words"]["purchase_order"]
+    sure_forms, sure_receipts = (
+        test["forms_of_no_known_type"]["certainty"],
+        test["scenarios"]["cord_to_coru"]["certainty_on_unseen_receipts"],
+    )
+    hybrid = (
+        test["scenarios"]["cord_to_coru"]["against_rules"]["hybrid"],
+        test["scenarios"]["coru_to_cord"]["against_rules"]["hybrid"],
+    )
+    wrong_forms = sum(test["forms_of_no_known_type"]["hybrid"].values()) - test["forms_of_no_known_type"]["hybrid"].get(
+        "other", 0
+    )
+    header = ["Receipts", "Method", "Right", "Share", "Macro F1", "Wrong type", "Other or not read", "Time"]
+    return "\n\n".join([
+        "## Why rules and not a model",
+        f"Three ways to choose the type, on the same text from the same reader (Tesseract). **Rules**: the weighted cues of DocuLens. **Model**: TF-IDF and logistic regression (scikit-learn {test['environment']['scikit-learn']}), trained on development documents only, seed {test['environment']['seed']}. **Hybrid**: the rules, and the model where the rules call themselves unsure. Repeat it with `./doculens benchmark classify --split test`.",
+        "**These test documents had been seen before.** Their figures and mistakes were published with version 1.0. Nothing was changed because of them since, and they were scored once for this comparison, after the code was final.",
+        _table(header, overview(test), right_from=2),
+        f"**The first three rows prove little.** In these sources the type is nearly the same thing as the dataset: every contract comes from CUAD, most invoices from FATURA. A model that learned both receipt sets files {_percent(same['model']['accuracy'])} correctly, and may only have learned the sets. The other rows ask about receipts of a country it has never seen, and it holds up well there. Yet such a receipt can also be recognised as “neither a FATURA invoice nor a contract”. The [forms below](#documents-that-are-none-of-these-types) show that this is what happens.",
+        "“Wrong type” is a document filed under a false type. “Other” is no such mistake: it asks a person. The time is what follows the reading of the text, which takes one to three seconds for a scan.",
+        "### Each type, with receipts the model had not seen",
+        "Learned from CORD, asked about CORU:", _table(["Type", "Method", "Documents", "Precision", "Recall", "F1"], by_type("cord_to_coru"), right_from=2),
+        "Learned from CORU, asked about CORD:", _table(["Type", "Method", "Documents", "Precision", "Recall", "F1"], by_type("coru_to_cord"), right_from=2),
+        "Columns are what each method said, CORU first, then CORD:", matrix("cord_to_coru"), matrix("coru_to_cord"),
+        "**Insurance claims have no public documents here, and the ten purchase orders share one layout.** Nothing can be concluded for these two types, so they are not in the tables. The orders were used for training only.",
+        "### What the model learned",
+        "The 15 words that speak most for each type, strongest first. *Italics*: the word occurs in the development documents of one source only.",
+        _table(["Type", "Words"], words, right_from=2),
+        f"**They partly reveal the datasets.** “egp” is the Egyptian currency, and “breadfast” and “lc” belong to shops of the Egyptian set. “example”, “com”, “email” and “tel” are the placeholder addresses of the FATURA generator. For purchase orders, “{orders[11]['word']}”, “{orders[12]['word']}” and “{orders[13]['word']}” are products of the one shop. For contracts it is mostly the wording of any long legal text, and with a single source nobody can tell the type from the dataset.",
+        "### Documents that are none of these types",
+        "French forms, such as visa or grant applications (XFUND). The right answer is “other”.",
+        _table(["Method", "“Other”, development", "“Other”, test", "What it said instead, test"], forms, right_from=1),
+        f"**A limit on how sure the model must be would not help.** Its middle half of certainties is {sure_forms[0]} to {sure_forms[2]} for these forms and {sure_receipts[0]} to {sure_receipts[2]} for real receipts of the unseen set, so the two cannot be told apart.",
+        "### Examples of mistakes",
+        "The first five of each method on development documents, with unseen receipts, in file order, not selected. Test documents were not opened.",
+        _table(["Method", "Document", "True type", "Said"], mistakes, right_from=4),
+        "`coru-021` is an online order whose heading is the word “Invoice”. Further down its list, the model also calls three French invoices from `digital` receipts. Almost all the invoices it learned from are generated and in English.",
+        "Development documents, for comparison. They favour the rules, which were written with them in view:", _table(header, overview(dev), right_from=2),
+        "### Decision: the rules stay",
+        f"Before the first measurement, a condition for changing DocuLens was written into [`classify.py`](../evaluation/classify.py): in both directions significantly more documents right, and not more under a wrong type. The model alone fails it. **The hybrid meets it on the test documents** ({hybrid[0]['gained']} gained and {hybrid[0]['lost']} lost, then {hybrid[1]['gained']} and {hybrid[1]['lost']}). On development documents it did not.",
+        f"It was not adopted all the same, and this is a departure from that condition. The condition had a gap: it only asked about documents that *are* one of the types. Of the {sum(test['forms_of_no_known_type']['hybrid'].values())} forms that are none, the hybrid files {wrong_forms} under a type. In DocuLens “other” is what sends an unfamiliar document to a person without false fields, and the hybrid removes it. It gains by calling nearly everything a receipt that the rules do not know.",
+        "**What speaks against this decision:** with Tesseract the rules leave many photographed receipts as “other”, and the hybrid would file most of them correctly. Better reading closes much of that gap without a model: see the photo reader under [Recognising the type of document](#recognising-the-type-of-document). To adopt the hybrid, the model would need examples of “other” documents that may be used for it. The XFUND forms may not be used commercially.",
+    ])  # fmt: skip
 
 
 def _ocr(before, rules, photos) -> str:
@@ -462,6 +589,7 @@ def _reproduce() -> str:
 ./doculens benchmark run --split test --ocr photos --name mine-photos
 ./doculens benchmark robustness
 ./doculens benchmark performance
+./doculens benchmark classify --split test   # needs evaluation/requirements-classify.txt
 ```
 
 `fetch` downloads about 320 MB and compares every file with its recorded checksum. The runs write JSON, CSV and every single prediction to `evaluation/runs`. To measure your own documents, see [evaluation/README.md](../evaluation/README.md#your-own-documents)."""

@@ -74,6 +74,8 @@ The Python side was read from the metadata of the installed packages, the interf
 
 [Ollama](https://ollama.com) (MIT) and its models are installed by you. Every model has its own terms. Gemma, used in one comparison, is under the Gemma Terms of Use.
 
+[scikit-learn](https://scikit-learn.org) (BSD-3-Clause) is needed only for `./doculens benchmark classify`. You install it from `evaluation/requirements-classify.txt`. It brings SciPy, joblib and threadpoolctl (BSD-3-Clause) and narwhals (MIT). The SciPy package for macOS also contains runtime libraries of GCC, under the GPL with its runtime exception and the LGPL. All of these are compatible with the AGPL.
+
 ## Benchmark documents
 
 None of these are in the repository. `./doculens benchmark fetch` downloads them from their publishers.

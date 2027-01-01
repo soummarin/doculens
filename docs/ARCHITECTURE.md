@@ -113,7 +113,7 @@ Times: a heartbeat every 5 seconds, and a job counts as abandoned after 45 secon
 
 **A separate worker process.** OCR can take seconds and use a whole core. Keeping it out of the API keeps the interface responsive, and a file that crashes the reader cannot take the interface down. One limit remains: uploads are checked, and page pictures drawn, inside the API.
 
-**Rules before models.** For labelled business documents, rules are fast, repeatable and explainable, and they run on any laptop. On an M2 laptop a digital invoice takes about 0.03 seconds, a contract of 106 pages 1.6 seconds and a scan 1 to 3 seconds. The cost is coverage: unusual layouts leave gaps, which the review step exists to catch.
+**Rules before models.** For labelled business documents, rules are fast, repeatable and explainable, and they run on any laptop. On an M2 laptop a digital invoice takes about 0.03 seconds, a contract of 106 pages 1.6 seconds and a scan 1 to 3 seconds. The cost is coverage: unusual layouts leave gaps, which the review step exists to catch. For the type of a document this was [measured against a trained model](BENCHMARK_REPORT.md#why-rules-and-not-a-model): the model files more receipts correctly, but never says that it does not know.
 
 **Evidence is part of the value.** Every field stores the words it came from and their boxes, as fractions of the page. That is what allows the viewer to highlight them at any zoom, and it is also a discipline: a value that cannot be pointed to is not stored.
 

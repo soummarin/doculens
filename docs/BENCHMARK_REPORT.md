@@ -222,6 +222,157 @@ Rows are the true type, columns what DocuLens said:
 
 Most groups hold one type of document, so precision there is high by construction. What these tables show is how often a type is *missed*. Insurance claims are not covered: no public set with a clear licence was found.
 
+## Why rules and not a model
+
+Three ways to choose the type, on the same text from the same reader (Tesseract). **Rules**: the weighted cues of DocuLens. **Model**: TF-IDF and logistic regression (scikit-learn 1.9.1), trained on development documents only, seed 20270101. **Hybrid**: the rules, and the model where the rules call themselves unsure. Repeat it with `./doculens benchmark classify --split test`.
+
+**These test documents had been seen before.** Their figures and mistakes were published with version 1.0. Nothing was changed because of them since, and they were scored once for this comparison, after the code was final.
+
+| Receipts | Method | Right | Share | Macro F1 | Wrong type | Other or not read | Time |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Receipts of both sets in training | Rules | 268 of 364 | 73.6% (69 to 78) | 0.878 | 7 | 89 | 1.1 ms |
+| Receipts of both sets in training | Model | 359 of 364 | 98.6% (97 to 99) | 0.990 | 3 | 2 | 0.3 ms |
+| Receipts of both sets in training | Hybrid | 357 of 364 | 98.1% (96 to 99) | 0.984 | 5 | 2 | 1.2 ms |
+| Learn receipts from CORD, be asked about CORU | Rules | 227 of 264 | 86.0% (81 to 90) | 0.915 | 7 | 30 | 1.4 ms |
+| Learn receipts from CORD, be asked about CORU | Model | 255 of 264 | 96.6% (94 to 98) | 0.967 | 9 | 0 | 0.3 ms |
+| Learn receipts from CORD, be asked about CORU | Hybrid | 257 of 264 | 97.4% (95 to 99) | 0.975 | 7 | 0 | 1.4 ms |
+| Learn receipts from CORU, be asked about CORD | Rules | 195 of 264 | 73.9% (68 to 79) | 0.837 | 3 | 66 | 1.0 ms |
+| Learn receipts from CORU, be asked about CORD | Model | 261 of 264 | 98.9% (97 to 100) | 0.993 | 1 | 2 | 0.3 ms |
+| Learn receipts from CORU, be asked about CORD | Hybrid | 261 of 264 | 98.9% (97 to 100) | 0.993 | 1 | 2 | 1.0 ms |
+
+**The first three rows prove little.** In these sources the type is nearly the same thing as the dataset: every contract comes from CUAD, most invoices from FATURA. A model that learned both receipt sets files 98.6% correctly, and may only have learned the sets. The other rows ask about receipts of a country it has never seen, and it holds up well there. Yet such a receipt can also be recognised as “neither a FATURA invoice nor a contract”. The [forms below](#documents-that-are-none-of-these-types) show that this is what happens.
+
+“Wrong type” is a document filed under a false type. “Other” is no such mistake: it asks a person. The time is what follows the reading of the text, which takes one to three seconds for a scan.
+
+### Each type, with receipts the model had not seen
+
+Learned from CORD, asked about CORU:
+
+| Type | Method | Documents | Precision | Recall | F1 |
+|---|---|---:|---:|---:|---:|
+| Invoice | Rules | 83 | 94.9% (88 to 98) | 90.4% (82 to 95) | 0.926 |
+| Invoice | Model | 83 | 90.2% (82 to 95) | 100.0% (96 to 100) | 0.949 |
+| Invoice | Hybrid | 83 | 93.2% (86 to 97) | 98.8% (93 to 100) | 0.959 |
+| Receipt | Rules | 101 | 96.1% (89 to 99) | 73.3% (64 to 81) | 0.832 |
+| Receipt | Model | 101 | 100.0% (96 to 100) | 91.1% (84 to 95) | 0.953 |
+| Receipt | Hybrid | 101 | 99.0% (94 to 100) | 94.1% (88 to 97) | 0.965 |
+| Contract | Rules | 80 | 100.0% (95 to 100) | 97.5% (91 to 99) | 0.987 |
+| Contract | Model | 80 | 100.0% (95 to 100) | 100.0% (95 to 100) | 1.000 |
+| Contract | Hybrid | 80 | 100.0% (95 to 100) | 100.0% (95 to 100) | 1.000 |
+
+Learned from CORU, asked about CORD:
+
+| Type | Method | Documents | Precision | Recall | F1 |
+|---|---|---:|---:|---:|---:|
+| Invoice | Rules | 83 | 100.0% (95 to 100) | 90.4% (82 to 95) | 0.949 |
+| Invoice | Model | 83 | 98.8% (94 to 100) | 100.0% (96 to 100) | 0.994 |
+| Invoice | Hybrid | 83 | 100.0% (96 to 100) | 98.8% (93 to 100) | 0.994 |
+| Receipt | Rules | 101 | 93.3% (82 to 98) | 41.6% (32 to 51) | 0.575 |
+| Receipt | Model | 101 | 100.0% (96 to 100) | 97.0% (92 to 99) | 0.985 |
+| Receipt | Hybrid | 101 | 99.0% (95 to 100) | 98.0% (93 to 99) | 0.985 |
+| Contract | Rules | 80 | 100.0% (95 to 100) | 97.5% (91 to 99) | 0.987 |
+| Contract | Model | 80 | 100.0% (95 to 100) | 100.0% (95 to 100) | 1.000 |
+| Contract | Hybrid | 80 | 100.0% (95 to 100) | 100.0% (95 to 100) | 1.000 |
+
+Columns are what each method said, CORU first, then CORD:
+
+| Method | True type | Invoice | Receipt | Contract | Other |
+|---|---|---:|---:|---:|---:|
+| Rules | **Invoice** | 75 | 3 | 0 | 5 |
+| Rules | **Receipt** | 4 | 74 | 0 | 23 |
+| Rules | **Contract** | 0 | 0 | 78 | 2 |
+| Model | **Invoice** | 83 | 0 | 0 | 0 |
+| Model | **Receipt** | 9 | 92 | 0 | 0 |
+| Model | **Contract** | 0 | 0 | 80 | 0 |
+| Hybrid | **Invoice** | 82 | 1 | 0 | 0 |
+| Hybrid | **Receipt** | 6 | 95 | 0 | 0 |
+| Hybrid | **Contract** | 0 | 0 | 80 | 0 |
+
+| Method | True type | Invoice | Receipt | Contract | Other | Not read |
+|---|---|---:|---:|---:|---:|---:|
+| Rules | **Invoice** | 75 | 3 | 0 | 5 | 0 |
+| Rules | **Receipt** | 0 | 42 | 0 | 57 | 2 |
+| Rules | **Contract** | 0 | 0 | 78 | 2 | 0 |
+| Model | **Invoice** | 83 | 0 | 0 | 0 | 0 |
+| Model | **Receipt** | 1 | 98 | 0 | 0 | 2 |
+| Model | **Contract** | 0 | 0 | 80 | 0 | 0 |
+| Hybrid | **Invoice** | 82 | 1 | 0 | 0 | 0 |
+| Hybrid | **Receipt** | 0 | 99 | 0 | 0 | 2 |
+| Hybrid | **Contract** | 0 | 0 | 80 | 0 | 0 |
+
+**Insurance claims have no public documents here, and the ten purchase orders share one layout.** Nothing can be concluded for these two types, so they are not in the tables. The orders were used for training only.
+
+### What the model learned
+
+The 15 words that speak most for each type, strongest first. *Italics*: the word occurs in the development documents of one source only.
+
+| Type | Words |
+|---|---|
+| Contract | agreement, *shall*, the, any, by, its, or, this, *such*, be, *party*, that, which, *parties*, with |
+| Invoice | invoice, us, example, email, tel, com, site, bank, eur, address, http, bill, suite, due, *org* |
+| Purchase order | id, product, order, orders, purchase, products, page, customer, unit, quantity, name, *pavlova*, *gorgonzola*, *telino*, price |
+| Receipt | cash, *egp*, le, ee, total, change, subtotal, ae, tea, bread, *breadfast*, pm, lc, card, te |
+
+**They partly reveal the datasets.** “egp” is the Egyptian currency, and “breadfast” and “lc” belong to shops of the Egyptian set. “example”, “com”, “email” and “tel” are the placeholder addresses of the FATURA generator. For purchase orders, “pavlova”, “gorgonzola” and “telino” are products of the one shop. For contracts it is mostly the wording of any long legal text, and with a single source nobody can tell the type from the dataset.
+
+### Documents that are none of these types
+
+French forms, such as visa or grant applications (XFUND). The right answer is “other”.
+
+| Method | “Other”, development | “Other”, test | What it said instead, test |
+|---|---:|---:|---:|
+| Rules | 15 of 15 | 31 of 35 | 2 contract, 1 receipt, 1 insurance claim |
+| Model | 0 of 15 | 0 of 35 | 35 receipt |
+| Hybrid | 0 of 15 | 0 of 35 | 33 receipt, 1 contract, 1 insurance claim |
+
+**A limit on how sure the model must be would not help.** Its middle half of certainties is 0.52 to 0.58 for these forms and 0.43 to 0.56 for real receipts of the unseen set, so the two cannot be told apart.
+
+### Examples of mistakes
+
+The first five of each method on development documents, with unseen receipts, in file order, not selected. Test documents were not opened.
+
+| Method | Document | True type | Said |
+|---|---|---|---|
+| Rules | coru-039 | Receipt | Other |
+| Rules | coru-029 | Receipt | Other |
+| Rules | coru-018 | Receipt | Other |
+| Rules | coru-021 | Receipt | Invoice |
+| Rules | coru-034 | Receipt | Other |
+| Model | coru-035 | Receipt | Invoice |
+| Model | coru-018 | Receipt | Invoice |
+| Model | coru-021 | Receipt | Invoice |
+| Model | coru-022 | Receipt | Invoice |
+| Model | coru-031 | Receipt | Invoice |
+| Hybrid | coru-035 | Receipt | Invoice |
+| Hybrid | coru-018 | Receipt | Invoice |
+| Hybrid | coru-021 | Receipt | Invoice |
+| Hybrid | coru-031 | Receipt | Invoice |
+| Hybrid | cord-dev-027 | Receipt | Invoice |
+
+`coru-021` is an online order whose heading is the word “Invoice”. Further down its list, the model also calls three French invoices from `digital` receipts. Almost all the invoices it learned from are generated and in English.
+
+Development documents, for comparison. They favour the rules, which were written with them in view:
+
+| Receipts | Method | Right | Share | Macro F1 | Wrong type | Other or not read | Time |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Receipts of both sets in training | Rules | 141 of 167 | 84.4% (78 to 89) | 0.932 | 1 | 25 | 1.7 ms |
+| Receipts of both sets in training | Model | 164 of 167 | 98.2% (95 to 99) | 0.983 | 3 | 0 | 0.4 ms |
+| Receipts of both sets in training | Hybrid | 166 of 167 | 99.4% (97 to 100) | 0.994 | 1 | 0 | 1.8 ms |
+| Learn receipts from CORD, be asked about CORU | Rules | 119 of 127 | 93.7% (88 to 97) | 0.960 | 1 | 7 | 2.1 ms |
+| Learn receipts from CORD, be asked about CORU | Model | 119 of 127 | 93.7% (88 to 97) | 0.938 | 8 | 0 | 0.4 ms |
+| Learn receipts from CORD, be asked about CORU | Hybrid | 123 of 127 | 96.9% (92 to 99) | 0.969 | 4 | 0 | 2.1 ms |
+| Learn receipts from CORU, be asked about CORD | Rules | 109 of 127 | 85.8% (79 to 91) | 0.903 | 0 | 18 | 1.7 ms |
+| Learn receipts from CORU, be asked about CORD | Model | 122 of 127 | 96.1% (91 to 98) | 0.962 | 5 | 0 | 0.7 ms |
+| Learn receipts from CORU, be asked about CORD | Hybrid | 125 of 127 | 98.4% (94 to 100) | 0.985 | 2 | 0 | 1.7 ms |
+
+### Decision: the rules stay
+
+Before the first measurement, a condition for changing DocuLens was written into [`classify.py`](../evaluation/classify.py): in both directions significantly more documents right, and not more under a wrong type. The model alone fails it. **The hybrid meets it on the test documents** (32 gained and 2 lost, then 66 and 0). On development documents it did not.
+
+It was not adopted all the same, and this is a departure from that condition. The condition had a gap: it only asked about documents that *are* one of the types. Of the 35 forms that are none, the hybrid files 35 under a type. In DocuLens “other” is what sends an unfamiliar document to a person without false fields, and the hybrid removes it. It gains by calling nearly everything a receipt that the rules do not know.
+
+**What speaks against this decision:** with Tesseract the rules leave many photographed receipts as “other”, and the hybrid would file most of them correctly. Better reading closes much of that gap without a model: see the photo reader under [Recognising the type of document](#recognising-the-type-of-document). To adopt the hybrid, the model would need examples of “other” documents that may be used for it. The XFUND forms may not be used commercially.
+
 ## Text recognition (OCR)
 
 | Documents | Version | Lines | CER | CER, letters folded | WER | Words found | Lines not found |
@@ -449,6 +600,7 @@ A part of them are mistakes in the published labels. They were left as they are,
 ./doculens benchmark run --split test --ocr photos --name mine-photos
 ./doculens benchmark robustness
 ./doculens benchmark performance
+./doculens benchmark classify --split test   # needs evaluation/requirements-classify.txt
 ```
 
 `fetch` downloads about 320 MB and compares every file with its recorded checksum. The runs write JSON, CSV and every single prediction to `evaluation/runs`. To measure your own documents, see [evaluation/README.md](../evaluation/README.md#your-own-documents).

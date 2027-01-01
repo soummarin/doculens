@@ -1,0 +1,2677 @@
+{
+ "environment": {
+  "date": "2027-01-01",
+  "computer": "Apple M2, 8 cores, 8 GB",
+  "system": "Darwin 14.7 arm64",
+  "python": "3.11.14",
+  "tesseract": "5.5.6",
+  "ocr": "tesseract",
+  "code": "cc1b9195bab1",
+  "split": "test",
+  "scikit-learn": "1.9.1",
+  "seed": 20270101
+ },
+ "scenarios": {
+  "same_sources": {
+   "title": "Receipts of both sets in training",
+   "rules": {
+    "documents": 364,
+    "accuracy": 0.7363,
+    "accuracy_95": [
+     0.6887,
+     0.7789
+    ],
+    "macro_f1": 0.8781,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 0.9494,
+      "recall": 0.9036,
+      "f1": 0.9259,
+      "precision_95": [
+       0.8769,
+       0.9801
+      ],
+      "recall_95": [
+       0.8212,
+       0.9503
+      ]
+     },
+     "receipt": {
+      "documents": 201,
+      "precision": 0.9746,
+      "recall": 0.5721,
+      "f1": 0.721,
+      "precision_95": [
+       0.9279,
+       0.9913
+      ],
+      "recall_95": [
+       0.503,
+       0.6386
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1": 0.9873,
+      "precision_95": [
+       0.9531,
+       1.0
+      ],
+      "recall_95": [
+       0.9134,
+       0.9931
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 75,
+      "receipt": 3,
+      "other": 5
+     },
+     "receipt": {
+      "receipt": 115,
+      "other": 80,
+      "not read": 2,
+      "invoice": 4
+     },
+     "contract": {
+      "contract": 78,
+      "other": 2
+     }
+    },
+    "wrong_type": 7,
+    "left_to_a_person": 89,
+    "right_by_source": {
+     "cord": [
+      41,
+      100
+     ],
+     "coru": [
+      73,
+      100
+     ],
+     "cuad": [
+      78,
+      80
+     ],
+     "digital": [
+      4,
+      4
+     ],
+     "fatura": [
+      72,
+      80
+     ]
+    },
+    "median_ms": 1.1
+   },
+   "model": {
+    "documents": 364,
+    "accuracy": 0.9863,
+    "accuracy_95": [
+     0.9683,
+     0.9941
+    ],
+    "macro_f1": 0.9898,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 0.9878,
+      "recall": 0.9759,
+      "f1": 0.9818,
+      "precision_95": [
+       0.9341,
+       0.9978
+      ],
+      "recall_95": [
+       0.9163,
+       0.9934
+      ]
+     },
+     "receipt": {
+      "documents": 201,
+      "precision": 0.99,
+      "recall": 0.9851,
+      "f1": 0.9875,
+      "precision_95": [
+       0.9643,
+       0.9973
+      ],
+      "recall_95": [
+       0.957,
+       0.9949
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9542,
+       1.0
+      ],
+      "recall_95": [
+       0.9542,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 81,
+      "receipt": 2
+     },
+     "receipt": {
+      "invoice": 1,
+      "receipt": 198,
+      "not read": 2
+     },
+     "contract": {
+      "contract": 80
+     }
+    },
+    "wrong_type": 3,
+    "left_to_a_person": 2,
+    "right_by_source": {
+     "cord": [
+      98,
+      100
+     ],
+     "coru": [
+      100,
+      100
+     ],
+     "cuad": [
+      80,
+      80
+     ],
+     "digital": [
+      1,
+      4
+     ],
+     "fatura": [
+      80,
+      80
+     ]
+    },
+    "median_ms": 0.318
+   },
+   "hybrid": {
+    "documents": 364,
+    "accuracy": 0.9808,
+    "accuracy_95": [
+     0.9608,
+     0.9907
+    ],
+    "macro_f1": 0.9842,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 0.9535,
+      "recall": 0.988,
+      "f1": 0.9704,
+      "precision_95": [
+       0.8864,
+       0.9818
+      ],
+      "recall_95": [
+       0.9349,
+       0.9979
+      ]
+     },
+     "receipt": {
+      "documents": 201,
+      "precision": 0.9949,
+      "recall": 0.9701,
+      "f1": 0.9823,
+      "precision_95": [
+       0.9717,
+       0.9991
+      ],
+      "recall_95": [
+       0.9364,
+       0.9862
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9542,
+       1.0
+      ],
+      "recall_95": [
+       0.9542,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 82,
+      "receipt": 1
+     },
+     "receipt": {
+      "receipt": 195,
+      "not read": 2,
+      "invoice": 4
+     },
+     "contract": {
+      "contract": 80
+     }
+    },
+    "wrong_type": 5,
+    "left_to_a_person": 2,
+    "right_by_source": {
+     "cord": [
+      98,
+      100
+     ],
+     "coru": [
+      96,
+      100
+     ],
+     "cuad": [
+      80,
+      80
+     ],
+     "digital": [
+      4,
+      4
+     ],
+     "fatura": [
+      79,
+      80
+     ]
+    },
+    "median_ms": 1.187
+   },
+   "against_rules": {
+    "model": {
+     "gained": 94,
+     "lost": 3,
+     "p": 0.0
+    },
+    "hybrid": {
+     "gained": 89,
+     "lost": 0,
+     "p": 0.0
+    }
+   }
+  },
+  "cord_to_coru": {
+   "title": "Learn receipts from CORD, be asked about CORU",
+   "rules": {
+    "documents": 264,
+    "accuracy": 0.8598,
+    "accuracy_95": [
+     0.8128,
+     0.8966
+    ],
+    "macro_f1": 0.9149,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 0.9494,
+      "recall": 0.9036,
+      "f1": 0.9259,
+      "precision_95": [
+       0.8769,
+       0.9801
+      ],
+      "recall_95": [
+       0.8212,
+       0.9503
+      ]
+     },
+     "receipt": {
+      "documents": 101,
+      "precision": 0.961,
+      "recall": 0.7327,
+      "f1": 0.8315,
+      "precision_95": [
+       0.8916,
+       0.9867
+      ],
+      "recall_95": [
+       0.639,
+       0.8093
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1": 0.9873,
+      "precision_95": [
+       0.9531,
+       1.0
+      ],
+      "recall_95": [
+       0.9134,
+       0.9931
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 75,
+      "receipt": 3,
+      "other": 5
+     },
+     "receipt": {
+      "receipt": 74,
+      "other": 23,
+      "invoice": 4
+     },
+     "contract": {
+      "contract": 78,
+      "other": 2
+     }
+    },
+    "wrong_type": 7,
+    "left_to_a_person": 30,
+    "right_by_source": {
+     "coru": [
+      73,
+      100
+     ],
+     "cuad": [
+      78,
+      80
+     ],
+     "digital": [
+      4,
+      4
+     ],
+     "fatura": [
+      72,
+      80
+     ]
+    },
+    "median_ms": 1.369
+   },
+   "model": {
+    "documents": 264,
+    "accuracy": 0.9659,
+    "accuracy_95": [
+     0.9365,
+     0.982
+    ],
+    "macro_f1": 0.9673,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 0.9022,
+      "recall": 1.0,
+      "f1": 0.9486,
+      "precision_95": [
+       0.8244,
+       0.9477
+      ],
+      "recall_95": [
+       0.9558,
+       1.0
+      ]
+     },
+     "receipt": {
+      "documents": 101,
+      "precision": 1.0,
+      "recall": 0.9109,
+      "f1": 0.9534,
+      "precision_95": [
+       0.9599,
+       1.0
+      ],
+      "recall_95": [
+       0.8393,
+       0.9524
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9542,
+       1.0
+      ],
+      "recall_95": [
+       0.9542,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 83
+     },
+     "receipt": {
+      "invoice": 9,
+      "receipt": 92
+     },
+     "contract": {
+      "contract": 80
+     }
+    },
+    "wrong_type": 9,
+    "left_to_a_person": 0,
+    "right_by_source": {
+     "coru": [
+      92,
+      100
+     ],
+     "cuad": [
+      80,
+      80
+     ],
+     "digital": [
+      3,
+      4
+     ],
+     "fatura": [
+      80,
+      80
+     ]
+    },
+    "median_ms": 0.324
+   },
+   "hybrid": {
+    "documents": 264,
+    "accuracy": 0.9735,
+    "accuracy_95": [
+     0.9463,
+     0.9871
+    ],
+    "macro_f1": 0.9745,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 0.9318,
+      "recall": 0.988,
+      "f1": 0.9591,
+      "precision_95": [
+       0.8591,
+       0.9684
+      ],
+      "recall_95": [
+       0.9349,
+       0.9979
+      ]
+     },
+     "receipt": {
+      "documents": 101,
+      "precision": 0.9896,
+      "recall": 0.9406,
+      "f1": 0.9645,
+      "precision_95": [
+       0.9433,
+       0.9982
+      ],
+      "recall_95": [
+       0.8764,
+       0.9725
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9542,
+       1.0
+      ],
+      "recall_95": [
+       0.9542,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 82,
+      "receipt": 1
+     },
+     "receipt": {
+      "receipt": 95,
+      "invoice": 6
+     },
+     "contract": {
+      "contract": 80
+     }
+    },
+    "wrong_type": 7,
+    "left_to_a_person": 0,
+    "right_by_source": {
+     "coru": [
+      94,
+      100
+     ],
+     "cuad": [
+      80,
+      80
+     ],
+     "digital": [
+      4,
+      4
+     ],
+     "fatura": [
+      79,
+      80
+     ]
+    },
+    "median_ms": 1.424
+   },
+   "against_rules": {
+    "model": {
+     "gained": 34,
+     "lost": 6,
+     "p": 1e-05
+    },
+    "hybrid": {
+     "gained": 32,
+     "lost": 2,
+     "p": 0.0
+    }
+   },
+   "certainty_on_unseen_receipts": [
+    0.43,
+    0.48,
+    0.56
+   ]
+  },
+  "coru_to_cord": {
+   "title": "Learn receipts from CORU, be asked about CORD",
+   "rules": {
+    "documents": 264,
+    "accuracy": 0.7386,
+    "accuracy_95": [
+     0.6825,
+     0.7879
+    ],
+    "macro_f1": 0.8373,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 1.0,
+      "recall": 0.9036,
+      "f1": 0.9494,
+      "precision_95": [
+       0.9513,
+       1.0
+      ],
+      "recall_95": [
+       0.8212,
+       0.9503
+      ]
+     },
+     "receipt": {
+      "documents": 101,
+      "precision": 0.9333,
+      "recall": 0.4158,
+      "f1": 0.5753,
+      "precision_95": [
+       0.8214,
+       0.9771
+      ],
+      "recall_95": [
+       0.3245,
+       0.5133
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1": 0.9873,
+      "precision_95": [
+       0.9531,
+       1.0
+      ],
+      "recall_95": [
+       0.9134,
+       0.9931
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 75,
+      "receipt": 3,
+      "other": 5
+     },
+     "receipt": {
+      "receipt": 42,
+      "other": 57,
+      "not read": 2
+     },
+     "contract": {
+      "contract": 78,
+      "other": 2
+     }
+    },
+    "wrong_type": 3,
+    "left_to_a_person": 66,
+    "right_by_source": {
+     "cord": [
+      41,
+      100
+     ],
+     "cuad": [
+      78,
+      80
+     ],
+     "digital": [
+      4,
+      4
+     ],
+     "fatura": [
+      72,
+      80
+     ]
+    },
+    "median_ms": 0.966
+   },
+   "model": {
+    "documents": 264,
+    "accuracy": 0.9886,
+    "accuracy_95": [
+     0.9671,
+     0.9961
+    ],
+    "macro_f1": 0.993,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 0.9881,
+      "recall": 1.0,
+      "f1": 0.994,
+      "precision_95": [
+       0.9356,
+       0.9979
+      ],
+      "recall_95": [
+       0.9558,
+       1.0
+      ]
+     },
+     "receipt": {
+      "documents": 101,
+      "precision": 1.0,
+      "recall": 0.9703,
+      "f1": 0.9849,
+      "precision_95": [
+       0.9623,
+       1.0
+      ],
+      "recall_95": [
+       0.9163,
+       0.9898
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9542,
+       1.0
+      ],
+      "recall_95": [
+       0.9542,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 83
+     },
+     "receipt": {
+      "invoice": 1,
+      "receipt": 98,
+      "not read": 2
+     },
+     "contract": {
+      "contract": 80
+     }
+    },
+    "wrong_type": 1,
+    "left_to_a_person": 2,
+    "right_by_source": {
+     "cord": [
+      98,
+      100
+     ],
+     "cuad": [
+      80,
+      80
+     ],
+     "digital": [
+      3,
+      4
+     ],
+     "fatura": [
+      80,
+      80
+     ]
+    },
+    "median_ms": 0.309
+   },
+   "hybrid": {
+    "documents": 264,
+    "accuracy": 0.9886,
+    "accuracy_95": [
+     0.9671,
+     0.9961
+    ],
+    "macro_f1": 0.993,
+    "classes_present": 3,
+    "per_class": {
+     "invoice": {
+      "documents": 83,
+      "precision": 1.0,
+      "recall": 0.988,
+      "f1": 0.994,
+      "precision_95": [
+       0.9552,
+       1.0
+      ],
+      "recall_95": [
+       0.9349,
+       0.9979
+      ]
+     },
+     "receipt": {
+      "documents": 101,
+      "precision": 0.99,
+      "recall": 0.9802,
+      "f1": 0.9851,
+      "precision_95": [
+       0.9455,
+       0.9982
+      ],
+      "recall_95": [
+       0.9307,
+       0.9946
+      ]
+     },
+     "contract": {
+      "documents": 80,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95": [
+       0.9542,
+       1.0
+      ],
+      "recall_95": [
+       0.9542,
+       1.0
+      ]
+     }
+    },
+    "confusion": {
+     "invoice": {
+      "invoice": 82,
+      "receipt": 1
+     },
+     "receipt": {
+      "receipt": 99,
+      "not read": 2
+     },
+     "contract": {
+      "contract": 80
+     }
+    },
+    "wrong_type": 1,
+    "left_to_a_person": 2,
+    "right_by_source": {
+     "cord": [
+      98,
+      100
+     ],
+     "cuad": [
+      80,
+      80
+     ],
+     "digital": [
+      4,
+      4
+     ],
+     "fatura": [
+      79,
+      80
+     ]
+    },
+    "median_ms": 1.047
+   },
+   "against_rules": {
+    "model": {
+     "gained": 67,
+     "lost": 1,
+     "p": 0.0
+    },
+    "hybrid": {
+     "gained": 66,
+     "lost": 0,
+     "p": 0.0
+    }
+   },
+   "certainty_on_unseen_receipts": [
+    0.48,
+    0.52,
+    0.56
+   ]
+  }
+ },
+ "mistakes": {
+  "same_sources": {
+   "rules": [
+    {
+     "id": "cuad-068",
+     "true": "contract",
+     "said": "other"
+    },
+    {
+     "id": "cuad-071",
+     "true": "contract",
+     "said": "other"
+    },
+    {
+     "id": "fatura-32-102",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-32-9",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-32-97",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-49-171",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-57",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-6",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-78",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-98",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-001",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-004",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-007",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-009",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-012",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-013",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-014",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-015",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-017",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-018",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-019",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-020",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "cord-test-023",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-024",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-031",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-032",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-034",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-036",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-037",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-038",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-039",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "cord-test-041",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-042",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-043",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-044",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-045",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-049",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-050",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-052",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-056",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-057",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-058",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-059",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-060",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-061",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-062",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-064",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-065",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-066",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-067",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-070",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-071",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-074",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-075",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-076",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-078",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-079",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-081",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-083",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-087",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-089",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-091",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-093",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-094",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-095",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-096",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-097",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-098",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-099",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-049",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-053",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-063",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-065",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-069",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-076",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-077",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-083",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-084",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-086",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-087",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-097",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-098",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-100",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-101",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-104",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-109",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-110",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-112",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-114",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-117",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-119",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-121",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-123",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-134",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-137",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-139",
+     "true": "receipt",
+     "said": "other"
+    }
+   ],
+   "model": [
+    {
+     "id": "digital-free_fiber",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "digital-netpresseinvoice",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "digital-oyo",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "cord-test-020",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "cord-test-039",
+     "true": "receipt",
+     "said": "not read"
+    }
+   ],
+   "hybrid": [
+    {
+     "id": "fatura-32-9",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "cord-test-020",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "cord-test-039",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "coru-084",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-114",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-123",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-134",
+     "true": "receipt",
+     "said": "invoice"
+    }
+   ]
+  },
+  "cord_to_coru": {
+   "rules": [
+    {
+     "id": "cuad-068",
+     "true": "contract",
+     "said": "other"
+    },
+    {
+     "id": "cuad-071",
+     "true": "contract",
+     "said": "other"
+    },
+    {
+     "id": "fatura-32-102",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-32-9",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-32-97",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-49-171",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-57",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-6",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-78",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-98",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "coru-049",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-053",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-063",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-065",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-069",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-076",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-077",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-083",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-084",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-086",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-087",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-097",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-098",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-100",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-101",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-104",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-109",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-110",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-112",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-114",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-117",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-119",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-121",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-123",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-134",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-137",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "coru-139",
+     "true": "receipt",
+     "said": "other"
+    }
+   ],
+   "model": [
+    {
+     "id": "digital-oyo",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-057",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-068",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-080",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-084",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-090",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-114",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-133",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-134",
+     "true": "receipt",
+     "said": "invoice"
+    }
+   ],
+   "hybrid": [
+    {
+     "id": "fatura-32-9",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "coru-057",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-068",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-084",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-114",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-123",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "coru-134",
+     "true": "receipt",
+     "said": "invoice"
+    }
+   ]
+  },
+  "coru_to_cord": {
+   "rules": [
+    {
+     "id": "cuad-068",
+     "true": "contract",
+     "said": "other"
+    },
+    {
+     "id": "cuad-071",
+     "true": "contract",
+     "said": "other"
+    },
+    {
+     "id": "fatura-32-102",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-32-9",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-32-97",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "fatura-49-171",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-57",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-6",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-78",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "fatura-49-98",
+     "true": "invoice",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-001",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-004",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-007",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-009",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-012",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-013",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-014",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-015",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-017",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-018",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-019",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-020",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "cord-test-023",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-024",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-031",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-032",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-034",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-036",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-037",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-038",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-039",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "cord-test-041",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-042",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-043",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-044",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-045",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-049",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-050",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-052",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-056",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-057",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-058",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-059",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-060",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-061",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-062",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-064",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-065",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-066",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-067",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-070",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-071",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-074",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-075",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-076",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-078",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-079",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-081",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-083",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-087",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-089",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-091",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-093",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-094",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-095",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-096",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-097",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-098",
+     "true": "receipt",
+     "said": "other"
+    },
+    {
+     "id": "cord-test-099",
+     "true": "receipt",
+     "said": "other"
+    }
+   ],
+   "model": [
+    {
+     "id": "digital-oyo",
+     "true": "receipt",
+     "said": "invoice"
+    },
+    {
+     "id": "cord-test-020",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "cord-test-039",
+     "true": "receipt",
+     "said": "not read"
+    }
+   ],
+   "hybrid": [
+    {
+     "id": "fatura-32-9",
+     "true": "invoice",
+     "said": "receipt"
+    },
+    {
+     "id": "cord-test-020",
+     "true": "receipt",
+     "said": "not read"
+    },
+    {
+     "id": "cord-test-039",
+     "true": "receipt",
+     "said": "not read"
+    }
+   ]
+  }
+ },
+ "clearly_better": {
+  "model": false,
+  "hybrid": true
+ },
+ "strongest_words": {
+  "contract": [
+   {
+    "word": "agreement",
+    "weight": 0.58,
+    "sources": {
+     "cuad": 1.0,
+     "digital": 0.14
+    }
+   },
+   {
+    "word": "shall",
+    "weight": 0.57,
+    "sources": {
+     "cuad": 1.0
+    }
+   },
+   {
+    "word": "the",
+    "weight": 0.53,
+    "sources": {
+     "coru": 0.33,
+     "cuad": 1.0,
+     "digital": 0.43,
+     "fatura": 0.2
+    }
+   },
+   {
+    "word": "any",
+    "weight": 0.52,
+    "sources": {
+     "cuad": 1.0,
+     "fatura": 0.03
+    }
+   },
+   {
+    "word": "by",
+    "weight": 0.52,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.07,
+     "cuad": 1.0,
+     "digital": 0.29,
+     "fatura": 0.07
+    }
+   },
+   {
+    "word": "its",
+    "weight": 0.48,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 1.0
+    }
+   },
+   {
+    "word": "or",
+    "weight": 0.45,
+    "sources": {
+     "cord": 0.07,
+     "coru": 0.15,
+     "cuad": 0.97,
+     "digital": 0.29
+    }
+   },
+   {
+    "word": "this",
+    "weight": 0.43,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 1.0,
+     "digital": 0.14,
+     "fatura": 0.2
+    }
+   },
+   {
+    "word": "such",
+    "weight": 0.41,
+    "sources": {
+     "cuad": 0.95
+    }
+   },
+   {
+    "word": "be",
+    "weight": 0.4,
+    "sources": {
+     "cord": 0.05,
+     "coru": 0.07,
+     "cuad": 1.0,
+     "digital": 0.14,
+     "fatura": 0.28
+    }
+   },
+   {
+    "word": "party",
+    "weight": 0.4,
+    "sources": {
+     "cuad": 0.93
+    }
+   },
+   {
+    "word": "that",
+    "weight": 0.39,
+    "sources": {
+     "cord": 0.03,
+     "cuad": 1.0,
+     "digital": 0.14
+    }
+   },
+   {
+    "word": "which",
+    "weight": 0.39,
+    "sources": {
+     "cuad": 1.0,
+     "digital": 0.14
+    }
+   },
+   {
+    "word": "parties",
+    "weight": 0.38,
+    "sources": {
+     "cuad": 0.97
+    }
+   },
+   {
+    "word": "with",
+    "weight": 0.38,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.12,
+     "cuad": 0.97,
+     "digital": 0.14,
+     "fatura": 0.03
+    }
+   }
+  ],
+  "invoice": [
+   {
+    "word": "invoice",
+    "weight": 1.25,
+    "sources": {
+     "coru": 0.07,
+     "cuad": 0.4,
+     "digital": 0.57,
+     "fatura": 1.0
+    }
+   },
+   {
+    "word": "us",
+    "weight": 1.06,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.1,
+     "cuad": 0.35,
+     "digital": 0.29,
+     "fatura": 1.0
+    }
+   },
+   {
+    "word": "example",
+    "weight": 0.88,
+    "sources": {
+     "cuad": 0.28,
+     "digital": 0.14,
+     "fatura": 0.9
+    }
+   },
+   {
+    "word": "email",
+    "weight": 0.76,
+    "sources": {
+     "coru": 0.12,
+     "cuad": 0.35,
+     "fatura": 0.9
+    }
+   },
+   {
+    "word": "tel",
+    "weight": 0.69,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.07,
+     "fatura": 0.85
+    }
+   },
+   {
+    "word": "com",
+    "weight": 0.67,
+    "sources": {
+     "coru": 0.23,
+     "cuad": 0.28,
+     "digital": 0.43,
+     "fatura": 0.72
+    }
+   },
+   {
+    "word": "site",
+    "weight": 0.61,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.25,
+     "fatura": 0.82
+    }
+   },
+   {
+    "word": "bank",
+    "weight": 0.55,
+    "sources": {
+     "cuad": 0.33,
+     "digital": 0.29,
+     "fatura": 0.28
+    }
+   },
+   {
+    "word": "eur",
+    "weight": 0.54,
+    "sources": {
+     "cuad": 0.03,
+     "fatura": 0.3
+    }
+   },
+   {
+    "word": "address",
+    "weight": 0.52,
+    "sources": {
+     "coru": 0.1,
+     "cuad": 0.8,
+     "digital": 0.29,
+     "fatura": 0.8
+    }
+   },
+   {
+    "word": "http",
+    "weight": 0.51,
+    "sources": {
+     "cuad": 0.05,
+     "digital": 0.71,
+     "fatura": 0.45
+    }
+   },
+   {
+    "word": "bill",
+    "weight": 0.5,
+    "sources": {
+     "cuad": 0.1,
+     "digital": 0.29,
+     "fatura": 0.47
+    }
+   },
+   {
+    "word": "suite",
+    "weight": 0.5,
+    "sources": {
+     "cuad": 0.35,
+     "digital": 0.14,
+     "fatura": 0.53
+    }
+   },
+   {
+    "word": "due",
+    "weight": 0.5,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.42,
+     "cuad": 0.75,
+     "digital": 0.43,
+     "fatura": 0.7
+    }
+   },
+   {
+    "word": "org",
+    "weight": 0.49,
+    "sources": {
+     "fatura": 0.4
+    }
+   }
+  ],
+  "purchase_order": [
+   {
+    "word": "id",
+    "weight": 1.67,
+    "sources": {
+     "coru": 0.17,
+     "cuad": 0.07,
+     "digital": 0.14,
+     "fatura": 0.3,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "product",
+    "weight": 1.43,
+    "sources": {
+     "coru": 0.3,
+     "cuad": 0.65,
+     "digital": 0.14,
+     "fatura": 0.03,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "order",
+    "weight": 1.34,
+    "sources": {
+     "coru": 0.35,
+     "cuad": 0.65,
+     "digital": 0.14,
+     "fatura": 0.1,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "orders",
+    "weight": 1.1,
+    "sources": {
+     "cuad": 0.42,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "purchase",
+    "weight": 0.96,
+    "sources": {
+     "coru": 0.07,
+     "cuad": 0.6,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "products",
+    "weight": 0.96,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.6,
+     "digital": 0.29,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "page",
+    "weight": 0.94,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.5,
+     "digital": 0.86,
+     "fatura": 0.03,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "customer",
+    "weight": 0.91,
+    "sources": {
+     "coru": 0.25,
+     "cuad": 0.4,
+     "digital": 0.29,
+     "fatura": 0.05,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "unit",
+    "weight": 0.86,
+    "sources": {
+     "coru": 0.07,
+     "cuad": 0.3,
+     "digital": 0.71,
+     "fatura": 0.3,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "quantity",
+    "weight": 0.83,
+    "sources": {
+     "coru": 0.03,
+     "cuad": 0.35,
+     "digital": 0.43,
+     "fatura": 0.45,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "name",
+    "weight": 0.68,
+    "sources": {
+     "coru": 0.15,
+     "cuad": 0.9,
+     "fatura": 0.3,
+     "northwind": 1.0
+    }
+   },
+   {
+    "word": "pavlova",
+    "weight": 0.55,
+    "sources": {
+     "northwind": 0.3
+    }
+   },
+   {
+    "word": "gorgonzola",
+    "weight": 0.54,
+    "sources": {
+     "northwind": 0.3
+    }
+   },
+   {
+    "word": "telino",
+    "weight": 0.54,
+    "sources": {
+     "northwind": 0.3
+    }
+   },
+   {
+    "word": "price",
+    "weight": 0.5,
+    "sources": {
+     "coru": 0.57,
+     "cuad": 0.6,
+     "digital": 0.43,
+     "fatura": 0.78,
+     "northwind": 1.0
+    }
+   }
+  ],
+  "receipt": [
+   {
+    "word": "cash",
+    "weight": 0.73,
+    "sources": {
+     "cord": 0.45,
+     "coru": 0.5,
+     "cuad": 0.33,
+     "fatura": 0.07
+    }
+   },
+   {
+    "word": "egp",
+    "weight": 0.72,
+    "sources": {
+     "coru": 0.47
+    }
+   },
+   {
+    "word": "le",
+    "weight": 0.68,
+    "sources": {
+     "cord": 0.2,
+     "coru": 0.5,
+     "cuad": 0.03,
+     "digital": 0.29
+    }
+   },
+   {
+    "word": "ee",
+    "weight": 0.61,
+    "sources": {
+     "cord": 0.33,
+     "coru": 0.28,
+     "cuad": 0.03,
+     "fatura": 0.05
+    }
+   },
+   {
+    "word": "total",
+    "weight": 0.46,
+    "sources": {
+     "cord": 0.65,
+     "coru": 0.9,
+     "cuad": 0.42,
+     "digital": 1.0,
+     "fatura": 0.9
+    }
+   },
+   {
+    "word": "change",
+    "weight": 0.44,
+    "sources": {
+     "cord": 0.33,
+     "coru": 0.4,
+     "cuad": 0.68
+    }
+   },
+   {
+    "word": "subtotal",
+    "weight": 0.4,
+    "sources": {
+     "cord": 0.23,
+     "coru": 0.45,
+     "digital": 0.29
+    }
+   },
+   {
+    "word": "ae",
+    "weight": 0.4,
+    "sources": {
+     "cord": 0.23,
+     "coru": 0.28,
+     "cuad": 0.03
+    }
+   },
+   {
+    "word": "tea",
+    "weight": 0.36,
+    "sources": {
+     "cord": 0.2,
+     "coru": 0.03
+    }
+   },
+   {
+    "word": "bread",
+    "weight": 0.35,
+    "sources": {
+     "cord": 0.12,
+     "coru": 0.1
+    }
+   },
+   {
+    "word": "breadfast",
+    "weight": 0.33,
+    "sources": {
+     "coru": 0.25
+    }
+   },
+   {
+    "word": "pm",
+    "weight": 0.31,
+    "sources": {
+     "coru": 0.35,
+     "cuad": 0.05,
+     "fatura": 0.03
+    }
+   },
+   {
+    "word": "lc",
+    "weight": 0.29,
+    "sources": {
+     "cord": 0.03,
+     "coru": 0.12
+    }
+   },
+   {
+    "word": "card",
+    "weight": 0.28,
+    "sources": {
+     "cord": 0.05,
+     "coru": 0.35,
+     "cuad": 0.15,
+     "digital": 0.14
+    }
+   },
+   {
+    "word": "te",
+    "weight": 0.28,
+    "sources": {
+     "cord": 0.23,
+     "coru": 0.07
+    }
+   }
+  ]
+ },
+ "forms_of_no_known_type": {
+  "rules": {
+   "other": 31,
+   "contract": 2,
+   "receipt": 1,
+   "insurance_claim": 1
+  },
+  "model": {
+   "receipt": 35
+  },
+  "hybrid": {
+   "receipt": 33,
+   "contract": 1,
+   "insurance_claim": 1
+  },
+  "certainty": [
+   0.52,
+   0.56,
+   0.58
+  ]
+ }
+}
