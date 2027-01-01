@@ -1,4 +1,4 @@
-"""python -m evaluation <fetch | run | classify | robustness | performance | model | publish | report>"""
+"""python -m evaluation <fetch | run | classify | split | robustness | performance | model | publish | report>"""
 
 import argparse
 import hashlib
@@ -237,6 +237,39 @@ def classify(args) -> int:
     return 0
 
 
+def _read_pages(record: truth.Truth):
+    from app.core.errors import ProcessingError
+
+    try:
+        return record, _BENCH._read(record)[0].pages
+    except ProcessingError:
+        return record, None
+
+
+def split(args) -> int:
+    from evaluation import split as splits
+    from evaluation.classify import SOURCES as joined
+
+    records = load_truths(joined, "dev")
+    if {item.source for item in records} != set(joined):
+        return 1
+    with ProcessPoolExecutor(args.workers, initializer=_start, initargs=(None, True, args.ocr)) as pool:
+        documents = [(record, pages) for record, pages in pool.map(_read_pages, records) if pages]
+    found = splits.compare(documents)
+    environment = _environment(args) | {"split": "dev", "seed": splits.SEED, "longest_document": splits.LONGEST}
+    target = paths.RUNS / "split-dev.json"
+    paths.RUNS.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps({"environment": environment} | found, indent=1) + "\n")
+    for name, half in found.items():
+        print(f"\n{name}: composed files\n{'':24}{'precision':>10}{'recall':>8}{'F1':>7}{'perfect':>12}")
+        for method, row in half["groups"]["all"].items():
+            shown = [f"{row[key]:.3f}" if row[key] is not None else "-" for key in ("precision", "recall", "f1")]
+            print(f"{method:24}{shown[0]:>10}{shown[1]:>8}{shown[2]:>7}{row['perfect']:>8}/{row['files']}")
+        print(f"missed starts: {half['missed_by_type']}\nreal files of several pages: {half['real_files']}")
+    print(f"\nDetails: {target.relative_to(paths.PROJECT)}")
+    return 0
+
+
 def _environment(args) -> dict:
     return {
         "date": date.today().isoformat(),
@@ -364,6 +397,7 @@ def main() -> int:
         ("fetch", fetch, "Download the documents listed in the manifests and check them"),
         ("run", run, "Process them and write the figures"),
         ("classify", classify, "Compare the rules with a trained model for choosing the type of a document"),
+        ("split", split, "Join development documents and see whether the places where they begin are found"),
         ("robustness", robustness, "Damage known documents step by step and see what is still read"),
         ("performance", performance, "Measure time and memory on this computer"),
         ("model", model, "Compare the rules alone with the rules and a local Ollama model"),
@@ -388,9 +422,9 @@ def main() -> int:
             sub.add_argument("--skip", type=int, default=0, metavar="N", help="leave out the first N of each source")
         if name == "classify":
             sub.add_argument("--split", choices=["dev", "test"], default="dev", help="which documents to ask about")
-        if name in {"run", "robustness", "performance", "model", "classify"}:
+        if name in {"run", "robustness", "performance", "model", "classify", "split"}:
             sub.add_argument("--ocr", choices=["tesseract", "photos"], default="tesseract", help="how scans are read")
-        if name in {"robustness", "classify"}:
+        if name in {"robustness", "classify", "split"}:
             sub.add_argument("--workers", type=int, default=4)
         if name not in {"run", "fetch"}:
             continue
