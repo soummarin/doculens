@@ -12,7 +12,7 @@ It runs on an ordinary laptop: no API key, no paid service, no graphics card. Do
 
 The application on one laptop, at normal speed, with fictional documents only. An invoice is uploaded and read. Choosing the total highlights it on the page, then a field is corrected and the document approved. A scanned claim form and an Arabic invoice, read beforehand, show the same, and the approved record is exported to Excel. [Try it with the samples](#try-the-samples).
 
-> **Status:** a portfolio project, version 1.0.0. It is built and tested for one person on one computer. It is not a production service: accuracy is [measured only for some kinds of documents](#results), and [several checks are still open](#still-to-be-verified).
+> **Status:** a portfolio project, version 1.1.0. It is built and tested for one person on one computer. It is not a production service: accuracy is [measured only for some kinds of documents](#results), and [several checks are still open](#still-to-be-verified).
 
 ## Contents
 

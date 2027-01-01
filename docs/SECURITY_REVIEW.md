@@ -98,8 +98,8 @@ The official SDK contains hooks for tracing. They do nothing without an exporter
 
 | Check | Result |
 | --- | --- |
-| `pip-audit` | One advisory: CVE-2026-137940 in Pillow 13.0.0, a crash in `ImageMath`. No fixed version was available. DocuLens does not use `ImageMath`, and `test_vulnerable_pillow_module_is_not_used` keeps it that way |
-| `npm audit` | No known vulnerabilities, in the shipped or the development packages |
+| `pip-audit`, repeated on 1 January 2027 with the MCP SDK | One advisory: CVE-2026-137940 in Pillow 13.0.0, a crash in `ImageMath`. No fixed version was available. DocuLens does not use `ImageMath`, and `test_vulnerable_pillow_module_is_not_used` keeps it that way |
+| `npm audit`, repeated on the same day | No known vulnerabilities, in the shipped or the development packages |
 | `bandit` | No medium or high findings. Four low ones, read and accepted: starting Tesseract with fixed arguments, and skipping broken PDF objects |
 | Versions | Pinned exactly in `requirements.txt` and `package-lock.json` |
 | Unused packages | `pypdf` was removed |
