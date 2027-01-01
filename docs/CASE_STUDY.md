@@ -20,7 +20,7 @@ Do not replace the reviewer. Make checking fast.
 
 ## Why local
 
-- **Privacy.** No document leaves the computer. Browser tests fail if the interface contacts another address, and one test reads a document while the system blocks the network.
+- **Privacy.** DocuLens sends no document to any outside service. Browser tests fail if the interface contacts another address, and one test reads a document while the system blocks the network. One optional command, off until you start it, [lets an AI assistant read approved documents](../README.md#connect-an-ai-assistant), and that assistant may pass on what it reads.
 - **Cost.** There is no price per page, no key and no account.
 - **Repeatability.** The same document gives the same answer tomorrow. That made it possible to measure each change.
 
@@ -101,7 +101,8 @@ What it caught in this phase, among others:
 - Real supplier invoices are hardly covered. Public sets of them need registration or have no clear licence.
 - Labels are matched against known wordings. A value under another wording is left empty or can be mistaken.
 - Insurance claims, real purchase orders and handwriting have not been measured.
-- Nobody has used DocuLens with a screen reader yet, no export was opened in Microsoft Excel, and it has only run on Apple silicon Macs.
+- Nobody has used DocuLens with a screen reader yet, and no export was opened in Microsoft Excel.
+- It was used by hand on Apple silicon Macs only. On Linux (Ubuntu) the automatic tests pass on GitHub, last for version 1.0.0, but nobody has used it there by hand. It was never run on an Intel Mac.
 - The security review was made by the developer. There was no independent audit.
 - One person, one computer. There are no accounts.
 
