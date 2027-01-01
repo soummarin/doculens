@@ -25,6 +25,7 @@ The application on one laptop, at normal speed, with fictional documents only. A
 | [Architecture](docs/ARCHITECTURE.md) | Processes, data, recovery and reasons |
 | [Demonstration](docs/DEMO_SCRIPT.md) | Five minutes, step by step |
 | [Feature verification](docs/FEATURE_VERIFICATION.md) | Every feature with its evidence and status |
+| [Changelog](CHANGELOG.md) | What changed in each version |
 | [Security review](docs/SECURITY_REVIEW.md), [accessibility report](docs/ACCESSIBILITY.md) | What was checked, by the developer, and what remains |
 
 ## Engineering at a glance
@@ -326,17 +327,18 @@ It was recorded with the client of the official Python SDK, and `test_a_real_exc
 ./doculens e2e
 ```
 
-Last run on 31 December 2026, on an Apple M2 with macOS 14.7. All tests passed. A skipped test is one whose optional part is missing in that environment.
+Last run on 1 January 2027 with version 1.1.0, on an Apple M2 with macOS 14.7. All tests passed. A skipped test is one whose optional part is missing in that environment.
 
 | Suite | Passed | Skipped |
 | --- | ---: | --- |
-| API and pipeline, SQLite, Python 3.11, normal installation | 434 | 7, for the photo reader |
-| API and pipeline, SQLite, Python 3.13, with the photo reader | 441 | 0 |
-| API and pipeline, SQLite, Python 3.14, normal installation | 434 | 7, for the photo reader |
-| API and pipeline, PostgreSQL 14, Python 3.13, with the photo reader | 440 | 1, about the files of SQLite |
-| Scoring rules of the benchmark | 34 | 0 |
+| API and pipeline, SQLite, Python 3.11, normal installation | 462 | 7, for the photo reader |
+| API and pipeline, SQLite, Python 3.13, with the photo reader, in a fresh clone | 469 | 0 |
+| API and pipeline, SQLite, Python 3.14, normal installation | 462 | 7, for the photo reader |
+| API and pipeline, PostgreSQL 14, Python 3.11 | 461 | 7, for the photo reader, and 1 about the files of SQLite |
+| Scoring rules of the benchmark | 52 | 1, for scikit-learn. With it, 53 pass |
 | Interface (Vitest) | 57 | 0 |
-| Browser tests, in Chromium and again in Firefox | 46 | 0 |
+| Browser tests, in Chromium | 46 | 0 |
+| Browser tests, in Firefox, last run with version 1.0.0 | 46 | 0 |
 
 The browser tests start a real API and worker on an empty folder, upload documents, correct and approve them, open the exported files, restart the application, and read a document while the network is blocked. They fail on any console error and on any request that leaves the computer. [docs/FEATURE_VERIFICATION.md](docs/FEATURE_VERIFICATION.md) lists every feature with its evidence.
 
@@ -352,7 +354,7 @@ In Firefox:
 cd frontend && npx playwright install firefox && DOCULENS_E2E_DEVICE="Desktop Firefox" npx playwright test
 ```
 
-[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs after every push: the API tests on Linux and macOS with Python 3.11 to 3.13 and on PostgreSQL, and the interface and browser tests on Linux. [All of them passed](https://github.com/soummarin/doculens/actions/runs/53053217330) on 1 January 2027. One browser test, which blocks the network, needs macOS and is skipped there. An experimental job on Windows fails, as Windows is not supported.
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs after every push: the API tests on Linux and macOS with Python 3.11 to 3.13 and on PostgreSQL, and the interface and browser tests on Linux. [All of them passed](https://github.com/soummarin/doculens/actions/runs/53053217330) for version 1.0.0 on 1 January 2027. One browser test, which blocks the network, needs macOS and is skipped there. An experimental job on Windows fails, as Windows is not supported.
 
 ## API
 
