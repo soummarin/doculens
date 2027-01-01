@@ -325,10 +325,28 @@ def _rules_or_model() -> str:
         test["forms_of_no_known_type"]["certainty"],
         test["scenarios"]["cord_to_coru"]["certainty_on_unseen_receipts"],
     )
-    hybrid = (
-        test["scenarios"]["cord_to_coru"]["against_rules"]["hybrid"],
-        test["scenarios"]["coru_to_cord"]["against_rules"]["hybrid"],
-    )
+    dev_forms = dev["forms_of_no_known_type"]["hybrid"]
+    dev_other = dev_forms.get("other", 0)
+    all_forms = sum(test["forms_of_no_known_type"]["hybrid"].values())
+    rules_other = test["forms_of_no_known_type"]["rules"].get("other", 0)
+    condition = [
+        [
+            METHODS[method],
+            label,
+            *(
+                cell
+                for name in crossed
+                for item in [part["scenarios"][name]]
+                for cell in (
+                    f"{item['against_rules'][method]['gained']}, {item['against_rules'][method]['lost']}",
+                    f"{item[method]['wrong_type']} ({item['rules']['wrong_type']})",
+                )
+            ),
+            "**met**" if part["clearly_better"][method] else "not met",
+        ]
+        for label, part in (("test", test), ("development", dev))
+        for method in ("model", "hybrid")
+    ]
     wrong_forms = sum(test["forms_of_no_known_type"]["hybrid"].values()) - test["forms_of_no_known_type"]["hybrid"].get(
         "other", 0
     )
@@ -359,8 +377,10 @@ def _rules_or_model() -> str:
         "`coru-021` is an online order whose heading is the word “Invoice”. Further down its list, the model also calls three French invoices from `digital` receipts. Almost all the invoices it learned from are generated and in English.",
         "Development documents, for comparison. They favour the rules, which were written with them in view:", _table(header, overview(dev), right_from=2),
         "### Decision: the rules stay",
-        f"Before the first measurement, a condition for changing DocuLens was written into [`classify.py`](../evaluation/classify.py): in both directions significantly more documents right, and not more under a wrong type. The model alone fails it. **The hybrid meets it on the test documents** ({hybrid[0]['gained']} gained and {hybrid[0]['lost']} lost, then {hybrid[1]['gained']} and {hybrid[1]['lost']}). On development documents it did not.",
-        f"It was not adopted all the same, and this is a departure from that condition. The condition had a gap: it only asked about documents that *are* one of the types. Of the {sum(test['forms_of_no_known_type']['hybrid'].values())} forms that are none, the hybrid files {wrong_forms} under a type. In DocuLens “other” is what sends an unfamiliar document to a person without false fields, and the hybrid removes it. It gains by calling nearly everything a receipt that the rules do not know.",
+        "**The condition set before the measurement was met by the hybrid, and it was not followed.** It was written into [`classify.py`](../evaluation/classify.py) before the first result and not changed afterwards. In both directions with unseen receipts, a method had to file significantly more documents correctly than the rules (exact McNemar test, p < 0.05), and not more under a wrong type:",
+        _table(["Method", "Documents", "CORU: gained, lost", "CORU: wrong type (rules)", "CORD: gained, lost", "CORD: wrong type (rules)", "Condition"], condition, right_from=2),
+        f"**Why it was not followed: the hybrid leaves no unknown form as “other”.** Of the {all_forms} test forms that are none of the five types, it files {wrong_forms} under one of them. The rules leave {rules_other} as “other”. In DocuLens “other” is what sends an unfamiliar document to a person without false fields, and the hybrid removes that. It gains by calling nearly everything a receipt that the rules do not know.",
+        f"**This was a fault of the condition.** It only asked about documents that *are* one of the types. The development forms had already shown the problem ({dev_other} of {sum(dev_forms.values())} left as “other”), and the condition should have been completed before the test documents were scored. It was not, so this decision was made with the results in view. A reader who only trusts the condition would adopt the hybrid.",
         "**What speaks against this decision:** with Tesseract the rules leave many photographed receipts as “other”, and the hybrid would file most of them correctly. Better reading closes much of that gap without a model: see the photo reader under [Recognising the type of document](#recognising-the-type-of-document). To adopt the hybrid, the model would need examples of “other” documents that may be used for it. The XFUND forms may not be used commercially.",
     ])  # fmt: skip
 

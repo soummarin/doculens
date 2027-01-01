@@ -367,9 +367,18 @@ Development documents, for comparison. They favour the rules, which were written
 
 ### Decision: the rules stay
 
-Before the first measurement, a condition for changing DocuLens was written into [`classify.py`](../evaluation/classify.py): in both directions significantly more documents right, and not more under a wrong type. The model alone fails it. **The hybrid meets it on the test documents** (32 gained and 2 lost, then 66 and 0). On development documents it did not.
+**The condition set before the measurement was met by the hybrid, and it was not followed.** It was written into [`classify.py`](../evaluation/classify.py) before the first result and not changed afterwards. In both directions with unseen receipts, a method had to file significantly more documents correctly than the rules (exact McNemar test, p < 0.05), and not more under a wrong type:
 
-It was not adopted all the same, and this is a departure from that condition. The condition had a gap: it only asked about documents that *are* one of the types. Of the 35 forms that are none, the hybrid files 35 under a type. In DocuLens “other” is what sends an unfamiliar document to a person without false fields, and the hybrid removes it. It gains by calling nearly everything a receipt that the rules do not know.
+| Method | Documents | CORU: gained, lost | CORU: wrong type (rules) | CORD: gained, lost | CORD: wrong type (rules) | Condition |
+|---|---|---:|---:|---:|---:|---:|
+| Model | test | 34, 6 | 9 (7) | 67, 1 | 1 (3) | not met |
+| Hybrid | test | 32, 2 | 7 (7) | 66, 0 | 1 (3) | **met** |
+| Model | development | 6, 6 | 8 (1) | 16, 3 | 5 (0) | not met |
+| Hybrid | development | 6, 2 | 4 (1) | 16, 0 | 2 (0) | not met |
+
+**Why it was not followed: the hybrid leaves no unknown form as “other”.** Of the 35 test forms that are none of the five types, it files 35 under one of them. The rules leave 31 as “other”. In DocuLens “other” is what sends an unfamiliar document to a person without false fields, and the hybrid removes that. It gains by calling nearly everything a receipt that the rules do not know.
+
+**This was a fault of the condition.** It only asked about documents that *are* one of the types. The development forms had already shown the problem (0 of 15 left as “other”), and the condition should have been completed before the test documents were scored. It was not, so this decision was made with the results in view. A reader who only trusts the condition would adopt the hybrid.
 
 **What speaks against this decision:** with Tesseract the rules leave many photographed receipts as “other”, and the hybrid would file most of them correctly. Better reading closes much of that gap without a model: see the photo reader under [Recognising the type of document](#recognising-the-type-of-document). To adopt the hybrid, the model would need examples of “other” documents that may be used for it. The XFUND forms may not be used commercially.
 

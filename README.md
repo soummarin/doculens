@@ -438,6 +438,7 @@ None of these has been done. The [feature verification](docs/FEATURE_VERIFICATIO
 3. Learning a supplier's layout from corrections, still on the computer.
 4. Dividing a file in the application, after a person has confirmed the places. Today they are only suggested.
 5. Accounts and roles for a team, together with a security design for them.
+6. A model for the type of a document that can answer “I do not know”, [measured on new documents](docs/BENCHMARK_REPORT.md#decision-the-rules-stay) that nobody has looked at.
 
 ## Screenshots
 
